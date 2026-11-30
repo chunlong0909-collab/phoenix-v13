@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-11-23T10:16:25.538882+00:00",
+  "run_at": "2026-11-30T11:00:51.778406+00:00",
   "commit": true,
   "config": {
     "leagues": [
@@ -45,7 +45,7 @@
     "notify": "whatsapp"
   },
   "official_metadata": {
-    "checked_at": "2026-11-23T10:16:18.433814+00:00",
+    "checked_at": "2026-11-30T11:00:39.522435+00:00",
     "leagues": {
       "saudi-pro": {
         "provider": "Saudi Pro League official",
@@ -55,7 +55,7 @@
             "http_status": 200,
             "player_link_count": 27,
             "coach_field_found": true,
-            "content_sha256": "119e990832920458e2a9575224e87aa77029a069ccaed5769dc517ecb75c8842",
+            "content_sha256": "7c2eadf54210b24ddcfe35b81889ac6a5c6738ae75fb728252037c6cb4c08e3c",
             "source_url": "https://www.spl.com.sa/en/teams/diriyah/squad"
           },
           "NEOM (Sau)": {
@@ -63,7 +63,7 @@
             "http_status": 200,
             "player_link_count": 28,
             "coach_field_found": true,
-            "content_sha256": "b137057170a20d32566db6f6b9511eb9a683916b7516ae05c026eaaa1f44c7e8",
+            "content_sha256": "121855ba7fb134f9bbad664899386a9e636b93329830160fa7303badd7163456",
             "source_url": "https://www.spl.com.sa/en/teams/neom/squad"
           }
         },
@@ -73,7 +73,7 @@
           "diriyah_present": null,
           "neom_present": null,
           "parser_note": "null means the page rendered standings client-side and did not expose team names in static HTML",
-          "content_sha256": "b45edde82addd499dca57657515279bcbf3c7f5c7738644fc6df336044e01a08",
+          "content_sha256": "0cf9847af8afdca578c7ffb467739be7f86dda8bcacbae985122f2ba6a7c3bf0",
           "source_url": "https://www.spl.com.sa/en/standings/index"
         }
       }
@@ -106,7 +106,7 @@
         "league": "意甲",
         "slug": "ita.1",
         "status": "accepted",
-        "ft_rows": 9,
+        "ft_rows": 7,
         "errors": []
       },
       {
@@ -130,7 +130,7 @@
         "league": "日職J1",
         "slug": "jpn.1",
         "status": "accepted",
-        "ft_rows": 7,
+        "ft_rows": 10,
         "errors": []
       },
       {
@@ -138,7 +138,7 @@
         "league": "巴甲",
         "slug": "bra.1",
         "status": "accepted",
-        "ft_rows": 6,
+        "ft_rows": 7,
         "errors": []
       },
       {
@@ -146,7 +146,7 @@
         "league": "墨超",
         "slug": "mex.1",
         "status": "accepted",
-        "ft_rows": 6,
+        "ft_rows": 4,
         "errors": []
       }
     ]
@@ -649,8 +649,8 @@
   ],
   "verified_ft_rows": 43433,
   "espn_ft_rows": 61,
-  "team_snapshots": 1543,
-  "written_snapshots": 1543,
+  "team_snapshots": 1542,
+  "written_snapshots": 1542,
   "al_hazem_directory_added": false,
   "al_hazem_stats_added": 1,
   "status": "committed"
