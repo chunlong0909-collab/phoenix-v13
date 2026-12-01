@@ -1,10 +1,10 @@
 {
   "league_id": "a-league",
   "name_zh": "澳職",
-  "updated_at": "2026-11-14T23:40:22.094609+00:00",
+  "updated_at": "2026-12-01T09:20:24.939791+00:00",
   "fixtures": 513,
   "teams": 13,
-  "players": 363,
+  "players": 367,
   "corner_fixtures": 0,
   "sources": [
     "ESPN scoreboard"

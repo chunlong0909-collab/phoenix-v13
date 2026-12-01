@@ -62,7 +62,7 @@
 393,Nottingham Forest,179497,Matz Sels,G,1992-02-26T08:00Z,,ESPN roster,2025
 393,Nottingham Forest,233241,John Victor,G,1996-02-13T08:00Z,,ESPN roster,2025
 393,Nottingham Forest,266846,Steven Benda,G,1998-10-01T07:00Z,,ESPN roster,2025
-393,Nottingham Forest,146679,Daniel Muñoz,D,1996-05-26T07:00Z,,ESPN roster,2025
+393,Nottingham Forest,146679,Daniel Muñoz,D,2006-07-19T07:00Z,,ESPN roster,2025
 393,Nottingham Forest,206227,Ola Aina,D,1996-10-08T07:00Z,,ESPN roster,2025
 393,Nottingham Forest,238990,Nikola Milenkovic,D,1997-10-12T07:00Z,,ESPN roster,2025
 393,Nottingham Forest,291638,Neco Williams,D,2001-04-13T07:00Z,,ESPN roster,2025
@@ -157,7 +157,7 @@
 364,Liverpool,323110,Milos Kerkez,D,2003-11-07T08:00Z,,ESPN roster,2025
 364,Liverpool,355980,Jérémy Jacquet,D,2005-07-13T07:00Z,,ESPN roster,2025
 364,Liverpool,379855,Wellity Lucky,D,2006-01-12T08:00Z,,ESPN roster,2025
-364,Liverpool,380082,Giovanni Leoni,G,2006-12-21T08:00Z,,ESPN roster,2025
+364,Liverpool,380082,Giovanni Leoni,D,2006-12-21T08:00Z,,ESPN roster,2025
 364,Liverpool,152479,Wataru Endo,M,1993-02-09T08:00Z,,ESPN roster,2025
 364,Liverpool,249299,Alexis Mac Allister,M,1998-12-24T08:00Z,,ESPN roster,2025
 364,Liverpool,257206,Dominik Szoboszlai,M,2000-10-25T07:00Z,,ESPN roster,2025
@@ -179,6 +179,7 @@
 359,Arsenal,169532,Kepa Arrizabalaga,G,1994-10-03T07:00Z,,ESPN roster,2025
 359,Arsenal,196176,David Raya,G,1995-09-15T07:00Z,,ESPN roster,2025
 359,Arsenal,265921,Illan Meslier,G,2000-03-02T08:00Z,,ESPN roster,2025
+359,Arsenal,390095,Jack Porter,G,2008-07-15T07:00Z,,ESPN roster,2025
 359,Arsenal,231859,Ezri Konsa,D,1997-10-23T07:00Z,,ESPN roster,2025
 359,Arsenal,236322,Gabriel Magalhães,D,1997-12-19T08:00Z,,ESPN roster,2025
 359,Arsenal,241077,Ben White,D,1997-10-08T07:00Z,,ESPN roster,2025
@@ -190,6 +191,7 @@
 359,Arsenal,352758,Myles Lewis-Skelly,D,2006-09-26T07:00Z,,ESPN roster,2025
 359,Arsenal,399893,Marcell Washington,D,2007-08-21T07:00Z,,ESPN roster,2025
 359,Arsenal,400284,Marli Salmon,D,2009-08-29T07:00Z,,ESPN roster,2025
+359,Arsenal,400750,Josh Ogunnaike,D,2008-04-04T07:00Z,,ESPN roster,2025
 359,Arsenal,203669,Martin Ødegaard,M,1998-12-17T08:00Z,,ESPN roster,2025
 359,Arsenal,209581,Mikel Merino,M,1996-06-22T07:00Z,,ESPN roster,2025
 359,Arsenal,218522,Bruno Guimarães,M,1997-11-16T08:00Z,,ESPN roster,2025
@@ -211,7 +213,7 @@
 361,Newcastle United,161715,Nick Pope,G,1992-04-19T07:00Z,,ESPN roster,2025
 361,Newcastle United,319267,Lukás Hornícek,G,2002-07-13T07:00Z,,ESPN roster,2025
 361,Newcastle United,347523,Ewen Jaouen,G,2005-12-29T08:00Z,,ESPN roster,2025
-361,Newcastle United,106139,Lewis Hall,M,1999-12-07T08:00Z,,ESPN roster,2025
+361,Newcastle United,106139,Lewis Hall,D,2004-09-08T07:00Z,,ESPN roster,2025
 361,Newcastle United,179233,Fabian Schär,D,1991-12-20T08:00Z,,ESPN roster,2025
 361,Newcastle United,198138,Dan Burn,D,1992-05-09T07:00Z,,ESPN roster,2025
 361,Newcastle United,274633,Sven Botman,D,2000-01-12T08:00Z,,ESPN roster,2025
@@ -257,7 +259,7 @@
 368,Everton,392052,Harvey Foster,M,2007-02-22T08:00Z,,ESPN roster,2025
 368,Everton,410322,Malik Olayiwola,M,2009-01-08T08:00Z,,ESPN roster,2025
 368,Everton,291307,Brennan Johnson,F,2001-05-23T07:00Z,,ESPN roster,2025
-368,Everton,301166,Thierno Barry,F,2000-01-12T08:00Z,,ESPN roster,2025
+368,Everton,301166,Thierno Barry,F,2002-10-21T07:00Z,,ESPN roster,2025
 368,Everton,340640,Tyler Dibling,F,2006-02-17T08:00Z,,ESPN roster,2025
 368,Everton,367559,Braiden Graham,F,2007-11-07T08:00Z,,ESPN roster,2025
 368,Everton,368864,Tyrique George,F,2006-02-04T08:00Z,,ESPN roster,2025
@@ -332,6 +334,7 @@
 370,Fulham,149517,Benjamin Lecomte,G,1991-04-26T07:00Z,,ESPN roster,2025
 370,Fulham,153765,Bernd Leno,G,1992-03-04T08:00Z,,ESPN roster,2025
 370,Fulham,362553,Alex Borto,G,2003-11-06T08:00Z,,ESPN roster,2025
+370,Fulham,379392,Dino Kaiser,G,2007-02-09T08:00Z,,ESPN roster,2025
 370,Fulham,190974,Kenny Tete,D,1995-10-09T07:00Z,,ESPN roster,2025
 370,Fulham,196081,Joachim Andersen,D,1996-05-31T07:00Z,,ESPN roster,2025
 370,Fulham,197163,Timothy Castagne,D,1995-12-05T08:00Z,,ESPN roster,2025
@@ -558,6 +561,7 @@
 384,Crystal Palace,388605,Honest Ahanor,D,2008-02-23T08:00Z,,ESPN roster,2025
 384,Crystal Palace,400110,George King,D,2007-03-20T07:00Z,,ESPN roster,2025
 384,Crystal Palace,403867,Dean Benamar,D,2008-05-31T07:00Z,,ESPN roster,2025
+384,Crystal Palace,409810,Charlie Walker-Smith,D,2007-09-19T07:00Z,,ESPN roster,2025
 384,Crystal Palace,3141489,Nathanael James Kalembo,D,,,ESPN roster,2025
 384,Crystal Palace,168421,Will Hughes,M,1995-04-17T07:00Z,,ESPN roster,2025
 384,Crystal Palace,197399,Jefferson Lerma,M,1994-10-25T07:00Z,,ESPN roster,2025
@@ -724,7 +728,7 @@
 373,Ipswich Town,291174,Jacob Greaves,D,2000-09-12T07:00Z,,ESPN roster,2025
 373,Ipswich Town,336794,Abdoul Ouattara,D,2005-10-22T07:00Z,,ESPN roster,2025
 373,Ipswich Town,20975,Julio Enciso,M,2004-01-23T08:00Z,,ESPN roster,2025
-373,Ipswich Town,139744,Jack Taylor,M,1998-06-23T07:00Z,,ESPN roster,2025
+373,Ipswich Town,139744,Jack Taylor,D,2005-04-12T07:00Z,,ESPN roster,2025
 373,Ipswich Town,222300,Sasa Lukic,M,1996-08-13T07:00Z,,ESPN roster,2025
 373,Ipswich Town,228393,Exequiel Palacios,M,1998-10-05T07:00Z,,ESPN roster,2025
 373,Ipswich Town,246825,Azor Matusiwa,M,1998-04-28T07:00Z,,ESPN roster,2025
@@ -742,6 +746,7 @@
 373,Ipswich Town,322654,Emersonn,F,2004-07-16T07:00Z,,ESPN roster,2025
 373,Ipswich Town,330045,Sindre Walle Egeli,F,2006-06-21T07:00Z,,ESPN roster,2025
 366,Sunderland,138481,Simon Moore,G,1990-05-19T07:00Z,,ESPN roster,2025
+366,Sunderland,289988,Joseph Cowan,G,1999-10-12T07:00Z,,ESPN roster,2025
 366,Sunderland,301449,Robin Roefs,G,2003-01-17T08:00Z,,ESPN roster,2025
 366,Sunderland,307800,Melker Ellborg,G,2003-05-22T07:00Z,,ESPN roster,2025
 366,Sunderland,166473,Thomas Meunier,D,1991-09-12T07:00Z,,ESPN roster,2025

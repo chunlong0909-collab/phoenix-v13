@@ -1,10 +1,10 @@
 {
   "league_id": "serie-b",
   "name_zh": "巴乙",
-  "updated_at": "2026-11-14T23:41:36.015031+00:00",
+  "updated_at": "2026-12-01T09:21:21.422585+00:00",
   "fixtures": 1140,
   "teams": 34,
-  "players": 1537,
+  "players": 1468,
   "corner_fixtures": 0,
   "sources": [
     "ESPN scoreboard"

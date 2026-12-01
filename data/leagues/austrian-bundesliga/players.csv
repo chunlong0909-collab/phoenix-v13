@@ -2,9 +2,9 @@
 3746,SK Sturm Graz,305677,Ammar Helac,G,1998-06-13T07:00Z,,ESPN roster,2025
 3746,SK Sturm Graz,318018,Danill Khudiakov,G,2004-01-09T08:00Z,,ESPN roster,2025
 3746,SK Sturm Graz,329479,Adam Stejskal,G,2002-03-28T08:00Z,,ESPN roster,2025
-3746,SK Sturm Graz,366512,Elias Lorenz,G,2006-03-27T08:00Z,,ESPN roster,2025
+3746,SK Sturm Graz,366512,Elias Lorenz,M,2006-04-27T07:00Z,,ESPN roster,2025
 3746,SK Sturm Graz,377693,Christoph Wiener-Pucher,G,2006-10-08T07:00Z,,ESPN roster,2025
-3746,SK Sturm Graz,187877,Petar Petrovic,M,1995-09-15T07:00Z,,ESPN roster,2025
+3746,SK Sturm Graz,187877,Petar Petrović,D,1995-09-15T07:00Z,,ESPN roster,2025
 3746,SK Sturm Graz,274923,Albert Vallci,D,1995-07-02T07:00Z,,ESPN roster,2025
 3746,SK Sturm Graz,283951,Paul-Friedrich Koller,D,2002-02-22T08:00Z,,ESPN roster,2025
 3746,SK Sturm Graz,302669,Niklas Geyrhofer,D,2000-02-11T08:00Z,,ESPN roster,2025
@@ -70,7 +70,7 @@
 2790,RB Salzburg,3102178,Teo Hupfauf,G,,,ESPN roster,2025
 2790,RB Salzburg,136597,Dominik Schmid,D,1998-03-10T08:00Z,,ESPN roster,2025
 2790,RB Salzburg,214635,Stefan Lainer,D,1992-08-27T07:00Z,,ESPN roster,2025
-2790,RB Salzburg,268019,Lassina Traoré,F,2001-01-12T08:00Z,,ESPN roster,2025
+2790,RB Salzburg,268019,Lassina Traoré,D,2007-01-10T08:00Z,,ESPN roster,2025
 2790,RB Salzburg,306030,Kévin Boma,D,2002-11-20T08:00Z,,ESPN roster,2025
 2790,RB Salzburg,325526,Leandro Morgalla,D,2004-09-13T07:00Z,,ESPN roster,2025
 2790,RB Salzburg,334198,Nikolas Veratschnig,D,2003-01-24T08:00Z,,ESPN roster,2025
@@ -94,6 +94,7 @@
 2790,RB Salzburg,326475,Karim Konaté,F,2004-03-21T08:00Z,,ESPN roster,2025
 2790,RB Salzburg,336346,Sota Kitano,F,2004-08-13T07:00Z,,ESPN roster,2025
 2790,RB Salzburg,380383,Gaoussou Diakité,F,2005-09-26T07:00Z,,ESPN roster,2025
+2790,RB Salzburg,388067,Oghenetejiri Adejenughure,F,2007-02-04T08:00Z,,ESPN roster,2025
 2790,RB Salzburg,392712,Edmund Baidoo,F,2006-01-30T08:00Z,,ESPN roster,2025
 2790,RB Salzburg,394700,Enrique Aguilar,F,2007-01-27T08:00Z,,ESPN roster,2025
 2790,RB Salzburg,398314,Yerwin Sulbaran,F,2008-03-03T08:00Z,,ESPN roster,2025
@@ -109,12 +110,13 @@
 21540,Austria Lustenau,340555,Robin Voisine,D,2002-04-07T08:00Z,,ESPN roster,2025
 21540,Austria Lustenau,404715,Emmanuel Chukwu,D,2006-11-07T08:00Z,,ESPN roster,2025
 21540,Austria Lustenau,3099566,Novak Rajic,D,,,ESPN roster,2025
+21540,Austria Lustenau,5334946,Emir Tuna,D,,,ESPN roster,2025
 21540,Austria Lustenau,319434,Sacha Delaye,M,2002-04-23T07:00Z,,ESPN roster,2025
 21540,Austria Lustenau,330409,Dion Kacuri,M,2004-02-11T08:00Z,,ESPN roster,2025
 21540,Austria Lustenau,344000,Pius Grabher,M,1993-08-11T07:00Z,,ESPN roster,2025
 21540,Austria Lustenau,3099559,Haris Ismailcebioglu,M,,,ESPN roster,2025
 21540,Austria Lustenau,3099565,Lord Afrifa,M,,,ESPN roster,2025
-21540,Austria Lustenau,238298,Albin Gashi,D,2006-06-15T07:00Z,,ESPN roster,2025
+21540,Austria Lustenau,238298,Albin Gashi,F,1997-01-25T08:00Z,,ESPN roster,2025
 21540,Austria Lustenau,327166,Lenn Jastremski,F,2001-01-24T08:00Z,,ESPN roster,2025
 21540,Austria Lustenau,342103,Dominik Weixelbraun,F,2003-12-17T08:00Z,,ESPN roster,2025
 21540,Austria Lustenau,404716,Precious Benjamin,F,2006-10-01T07:00Z,,ESPN roster,2025
@@ -126,7 +128,7 @@
 13294,Wolfsberger,305865,David Skubl,G,2001-09-18T07:00Z,,ESPN roster,2025
 13294,Wolfsberger,340729,Lior Gliklich,G,2003-01-02T08:00Z,,ESPN roster,2025
 13294,Wolfsberger,359853,Elias Müller,G,2005-08-31T07:00Z,,ESPN roster,2025
-13294,Wolfsberger,74694,Cheick Diabate,D,2002-01-21T08:00Z,,ESPN roster,2025
+13294,Wolfsberger,74694,Cheick Diabaté,D,2004-01-01T08:00Z,,ESPN roster,2025
 13294,Wolfsberger,258898,René Renner,D,1993-11-29T08:00Z,,ESPN roster,2025
 13294,Wolfsberger,274019,Raffael Behounek,D,1997-04-16T07:00Z,,ESPN roster,2025
 13294,Wolfsberger,299924,Fabian Wohlmuth,D,2002-06-25T07:00Z,,ESPN roster,2025
@@ -146,6 +148,8 @@
 13294,Wolfsberger,386374,Boris Matic,M,2004-08-19T07:00Z,,ESPN roster,2025
 13294,Wolfsberger,3099555,Luca Hassler,M,,,ESPN roster,2025
 13294,Wolfsberger,3104202,Michael Leon Schweiger,M,,,ESPN roster,2025
+13294,Wolfsberger,3121382,Niklas Ramsbacher,M,,,ESPN roster,2025
+13294,Wolfsberger,3121391,Aboubacar Drabo,M,,,ESPN roster,2025
 13294,Wolfsberger,134018,Markus Pink,F,1991-02-24T08:00Z,,ESPN roster,2025
 13294,Wolfsberger,250685,Giacomo Vrioni,F,1998-10-15T07:00Z,,ESPN roster,2025
 13294,Wolfsberger,272151,Jack Lahne,F,2001-10-24T07:00Z,,ESPN roster,2025
@@ -234,6 +238,7 @@
 4411,LASK Linz,341760,Art Smakaj,M,2003-02-04T08:00Z,,ESPN roster,2025
 4411,LASK Linz,343993,Daniel Elfadli,M,1997-04-06T08:00Z,,ESPN roster,2025
 4411,LASK Linz,345469,Mate Ivkovic,M,2006-01-04T08:00Z,,ESPN roster,2025
+4411,LASK Linz,108977,Amin Ibrahim,F,2004-10-19T07:00Z,,ESPN roster,2025
 4411,LASK Linz,258894,Florian Flecker,F,1995-10-29T07:00Z,,ESPN roster,2025
 4411,LASK Linz,259131,Sasa Kalajdzic,F,1997-07-07T07:00Z,,ESPN roster,2025
 4411,LASK Linz,318956,Samuel Adeniran,F,1998-09-30T07:00Z,,ESPN roster,2025
@@ -271,7 +276,7 @@
 3759,SV Josko Ried,408118,Joris Boguo,F,2007-10-17T07:00Z,,ESPN roster,2025
 3759,SV Josko Ried,422278,Raphael Pesu,F,2008-10-18T07:00Z,,ESPN roster,2025
 3759,SV Josko Ried,3104525,Sefiwu Abubakar,F,,,ESPN roster,2025
-6907,TSV Hartberg,190314,Luka Maric,G,2002-07-19T07:00Z,,ESPN roster,2025
+6907,TSV Hartberg,190314,Luka Maric,D,1987-04-25T07:00Z,,ESPN roster,2025
 6907,TSV Hartberg,345673,Ármin Pécsi,G,2005-02-24T08:00Z,,ESPN roster,2025
 6907,TSV Hartberg,365866,Harald Postl,G,2005-09-29T07:00Z,,ESPN roster,2025
 6907,TSV Hartberg,186199,Lukas Spendlhofer,D,1993-06-02T07:00Z,,ESPN roster,2025
@@ -325,6 +330,7 @@
 1382,Austria Vienna,413716,Vasilije Markovic,M,2008-05-12T07:00Z,,ESPN roster,2025
 1382,Austria Vienna,415456,Marijan Österreicher,M,2006-01-11T08:00Z,,ESPN roster,2025
 1382,Austria Vienna,419662,Romeo Mörth,M,2007-03-02T08:00Z,,ESPN roster,2025
+1382,Austria Vienna,3115096,Bruno Jerabek,M,,,ESPN roster,2025
 1382,Austria Vienna,225580,Johannes Eggestein,F,1998-05-08T07:00Z,,ESPN roster,2025
 1382,Austria Vienna,232681,Abdoulaye Kanté,M,2000-03-04T08:00Z,,ESPN roster,2025
 1382,Austria Vienna,266313,Manprit Sarkaria,F,1996-08-26T07:00Z,,ESPN roster,2025
@@ -427,3 +433,4 @@
 21846,Grazer AK,421301,Felix Baumgartner,F,2009-09-07T07:00Z,,ESPN roster,2025
 21846,Grazer AK,3117371,Nicky Fatayi Brown Ugo,F,,,ESPN roster,2025
 21846,Grazer AK,3131368,Maximilian Jus,F,,,ESPN roster,2025
+21846,Grazer AK,5334101,Jonas Ulbel,F,,,ESPN roster,2025

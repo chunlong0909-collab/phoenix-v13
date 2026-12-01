@@ -52,6 +52,7 @@
 7116,Yokohama F. Marinos,404022,Shota Fujii,D,2008-08-11T07:00Z,,ESPN roster,2025
 7116,Yokohama F. Marinos,410764,Sekitomi Kanta,D,2005-10-23T07:00Z,,ESPN roster,2025
 7116,Yokohama F. Marinos,414512,Kanata Hirano,D,2008-09-23T07:00Z,,ESPN roster,2025
+7116,Yokohama F. Marinos,5334028,Riku Kusano,D,,,ESPN roster,2025
 7116,Yokohama F. Marinos,159344,Takuya Kida,M,1994-08-23T07:00Z,,ESPN roster,2025
 7116,Yokohama F. Marinos,238074,Jun Amano,M,1991-07-19T07:00Z,,ESPN roster,2025
 7116,Yokohama F. Marinos,253172,Kei Chinen,M,1995-03-17T08:00Z,,ESPN roster,2025
@@ -279,7 +280,7 @@
 7115,Kashima Antlers,376453,Homare Tokuda,F,2007-02-18T08:00Z,,ESPN roster,2025
 7115,Kashima Antlers,403274,Minato Yoshida,F,2008-07-15T07:00Z,,ESPN roster,2025
 7115,Kashima Antlers,422306,Eito Takaki,F,2009-08-08T07:00Z,,ESPN roster,2025
-7114,Sanfrecce Hiroshima,175860,Yudai Tanaka,G,1995-11-17T08:00Z,,ESPN roster,2025
+7114,Sanfrecce Hiroshima,175860,Yudai Tanaka,M,1999-12-14T08:00Z,,ESPN roster,2025
 7114,Sanfrecce Hiroshima,255723,Keisuke Osako,G,1999-07-28T07:00Z,,ESPN roster,2025
 7114,Sanfrecce Hiroshima,313860,Issei Ouchi,G,2000-09-08T07:00Z,,ESPN roster,2025
 7114,Sanfrecce Hiroshima,392171,Hikaru Ogawa,G,2007-06-24T07:00Z,,ESPN roster,2025
@@ -289,7 +290,7 @@
 7114,Sanfrecce Hiroshima,266752,Taichi Yamasaki,D,2001-01-08T08:00Z,,ESPN roster,2025
 7114,Sanfrecce Hiroshima,286272,Hayato Araki,D,1996-08-07T07:00Z,,ESPN roster,2025
 7114,Sanfrecce Hiroshima,313217,Naoto Arai,D,1996-10-07T07:00Z,,ESPN roster,2025
-7114,Sanfrecce Hiroshima,336049,Shuto Nakano,D,2000-06-27T07:00Z,,ESPN roster,2025
+7114,Sanfrecce Hiroshima,336049,Shuto Nakano,M,2000-06-27T07:00Z,,ESPN roster,2025
 7114,Sanfrecce Hiroshima,410713,Hiroto Ota,D,2008-04-08T07:00Z,,ESPN roster,2025
 7114,Sanfrecce Hiroshima,185533,Hayao Kawabe,M,1995-09-08T07:00Z,,ESPN roster,2025
 7114,Sanfrecce Hiroshima,253580,Daiki Suga,M,1998-09-10T07:00Z,,ESPN roster,2025
@@ -502,7 +503,7 @@
 7108,Nagoya Grampus,3133592,Ayumu Ikeda,M,,,ESPN roster,2025
 7108,Nagoya Grampus,143699,Kensuke Nagai,F,1989-03-05T08:00Z,,ESPN roster,2025
 7108,Nagoya Grampus,218929,Mateus,F,1994-09-11T07:00Z,,ESPN roster,2025
-7108,Nagoya Grampus,240558,Marcus Índio,F,1998-01-24T08:00Z,,ESPN roster,2025
+7108,Nagoya Grampus,240558,Marcus Índio,M,1998-01-24T08:00Z,,ESPN roster,2025
 7108,Nagoya Grampus,312623,Yuya Yamagishi,F,1993-08-29T07:00Z,,ESPN roster,2025
 7108,Nagoya Grampus,336046,Yudai Kimura,F,2001-02-28T08:00Z,,ESPN roster,2025
 7108,Nagoya Grampus,371601,Shungo Sugiura,F,2006-05-14T07:00Z,,ESPN roster,2025
@@ -569,7 +570,6 @@
 7102,Gamba Osaka,417717,Ginjiro Ikegaya,D,2004-06-19T07:00Z,,ESPN roster,2025
 7102,Gamba Osaka,419573,Kaita Maruoka,D,2008-12-03T08:00Z,,ESPN roster,2025
 7102,Gamba Osaka,3126243,Uta Okamoto,D,,,ESPN roster,2025
-7102,Gamba Osaka,3127019,Haruki Ozawa,D,,,ESPN roster,2025
 7102,Gamba Osaka,3141174,Badra Ali Camara,D,,,ESPN roster,2025
 7102,Gamba Osaka,117024,Shu Kurata,M,1988-11-26T08:00Z,,ESPN roster,2025
 7102,Gamba Osaka,195097,Tokuma Suzuki,M,1997-03-12T08:00Z,,ESPN roster,2025
@@ -699,7 +699,7 @@
 7106,Jubilo Iwata,252434,Shota Kaneko,M,1995-05-02T07:00Z,,ESPN roster,2025
 7106,Jubilo Iwata,253639,Kotaro Fujikawa,M,1998-07-24T07:00Z,,ESPN roster,2025
 7106,Jubilo Iwata,265949,Rei Hirakawa,M,2000-04-20T07:00Z,,ESPN roster,2025
-7106,Jubilo Iwata,278562,Léo Gomes,M,1997-04-30T07:00Z,,ESPN roster,2025
+7106,Jubilo Iwata,278562,Léo Gomes,D,1995-06-20T07:00Z,,ESPN roster,2025
 7106,Jubilo Iwata,285371,Bruno José,M,1998-03-31T08:00Z,,ESPN roster,2025
 7106,Jubilo Iwata,297238,Kohshiro Sumi,M,2002-08-13T07:00Z,,ESPN roster,2025
 7106,Jubilo Iwata,347979,Hiroto Uemura,M,2001-08-26T07:00Z,,ESPN roster,2025
@@ -722,6 +722,7 @@
 22167,Machida Zelvia,312662,Daihachi Okamura,D,1997-02-15T08:00Z,,ESPN roster,2025
 22167,Machida Zelvia,312886,Takahiro Akimoto,D,1998-01-31T08:00Z,,ESPN roster,2025
 22167,Machida Zelvia,379755,Henry Mochizuki,D,2001-09-20T07:00Z,,ESPN roster,2025
+22167,Machida Zelvia,5333354,Futo Nishikawa,D,,,ESPN roster,2025
 22167,Machida Zelvia,175878,Ryohei Shirasaki,M,1993-05-18T07:00Z,,ESPN roster,2025
 22167,Machida Zelvia,202073,Hokuto Shimoda,M,1991-11-07T08:00Z,,ESPN roster,2025
 22167,Machida Zelvia,236617,Neta Lavi,M,1996-08-25T07:00Z,,ESPN roster,2025

@@ -189,6 +189,8 @@
 2533,Zenit St Petersburg,408122,Kirill Obonin,D,2006-07-05T07:00Z,,ESPN roster,2025
 2533,Zenit St Petersburg,3119645,Stanislav Karelin,D,,,ESPN roster,2025
 2533,Zenit St Petersburg,3119652,Dmitri Shumikhin,D,,,ESPN roster,2025
+2533,Zenit St Petersburg,5333366,Timofey Khotulev,D,,,ESPN roster,2025
+2533,Zenit St Petersburg,5333367,Maksim Sergeev,D,,,ESPN roster,2025
 2533,Zenit St Petersburg,162263,Aleksandr Erokhin,M,1989-10-13T07:00Z,,ESPN roster,2025
 2533,Zenit St Petersburg,182018,Wilmar Barrios,M,1993-10-16T07:00Z,,ESPN roster,2025
 2533,Zenit St Petersburg,253305,Wendel,M,1997-08-28T07:00Z,,ESPN roster,2025
@@ -203,6 +205,8 @@
 2533,Zenit St Petersburg,315626,Felipe,F,2004-02-18T08:00Z,,ESPN roster,2025
 2533,Zenit St Petersburg,338896,Pedro Henrique,F,2006-02-05T08:00Z,,ESPN roster,2025
 2533,Zenit St Petersburg,407632,Vadim Shilov,F,2008-03-15T07:00Z,,ESPN roster,2025
+2533,Zenit St Petersburg,5333368,Ivan Shatalov,F,,,ESPN roster,2025
+2533,Zenit St Petersburg,5333369,Yaroslav Vladimirov,F,,,ESPN roster,2025
 13150,Nizhny Novgorod,234733,Nikita Medvedev,G,1994-12-17T08:00Z,,ESPN roster,2025
 13150,Nizhny Novgorod,303303,Vadim Lukyanov,G,2002-12-16T08:00Z,,ESPN roster,2025
 13150,Nizhny Novgorod,401016,Egor Koshkin,G,2006-05-02T07:00Z,,ESPN roster,2025
@@ -252,6 +256,7 @@
 3852,Rostov,401091,Maksim Radchenko,D,2007-06-15T07:00Z,,ESPN roster,2025
 3852,Rostov,403287,Nikita Babakin,D,2006-01-05T08:00Z,,ESPN roster,2025
 3852,Rostov,3130325,Vladislav Khukhrovskiy,D,,,ESPN roster,2025
+3852,Rostov,5334425,Maksim Zhukov,D,,,ESPN roster,2025
 3852,Rostov,228337,Konstantin Kuchaev,M,1998-03-18T08:00Z,,ESPN roster,2025
 3852,Rostov,276821,Alexey Mironov,M,2000-01-01T08:00Z,,ESPN roster,2025
 3852,Rostov,296537,Maksim Mukhin,M,2001-11-04T08:00Z,,ESPN roster,2025
@@ -272,7 +277,7 @@
 442,Lokomotiv Moscow,211895,Ilya Lantratov,G,1995-11-11T08:00Z,,ESPN roster,2025
 442,Lokomotiv Moscow,362902,Daniil Veselov,G,2005-01-30T08:00Z,,ESPN roster,2025
 442,Lokomotiv Moscow,408271,Bogdan Sheyko,G,2006-04-26T07:00Z,,ESPN roster,2025
-442,Lokomotiv Moscow,182100,Cristian Ramírez,M,2003-08-21T07:00Z,,ESPN roster,2025
+442,Lokomotiv Moscow,182100,Cristian Ramírez,D,1994-08-12T07:00Z,,ESPN roster,2025
 442,Lokomotiv Moscow,222554,Georgi Dzhikiya,D,1993-11-21T08:00Z,,ESPN roster,2025
 442,Lokomotiv Moscow,224323,César Montes,D,1997-02-24T08:00Z,,ESPN roster,2025
 442,Lokomotiv Moscow,264519,Gerzino Nyamsi,D,1997-01-22T08:00Z,,ESPN roster,2025
@@ -282,7 +287,9 @@
 442,Lokomotiv Moscow,345329,Evgeny Morozov,D,2001-02-14T08:00Z,,ESPN roster,2025
 442,Lokomotiv Moscow,346574,Egor Pogostnov,D,2004-03-01T08:00Z,,ESPN roster,2025
 442,Lokomotiv Moscow,419965,Daniil Chevardin,D,2006-08-22T07:00Z,,ESPN roster,2025
+442,Lokomotiv Moscow,3109108,Igor Telelyaev,D,,,ESPN roster,2025
 442,Lokomotiv Moscow,3140796,Gleb Belotelov,D,,,ESPN roster,2025
+442,Lokomotiv Moscow,5334424,Mikhail Samorokovskiy,D,,,ESPN roster,2025
 442,Lokomotiv Moscow,195667,Lucas Vera,M,1997-04-18T07:00Z,,ESPN roster,2025
 442,Lokomotiv Moscow,227225,Zelimkhan Bakaev,M,1996-07-01T07:00Z,,ESPN roster,2025
 442,Lokomotiv Moscow,289432,Andrei Mostovoy,M,1997-11-05T08:00Z,,ESPN roster,2025
@@ -293,6 +300,7 @@
 442,Lokomotiv Moscow,346956,Mikhail Shchetinin,M,2005-07-08T07:00Z,,ESPN roster,2025
 442,Lokomotiv Moscow,400723,Danila Godyaev,M,2004-04-20T07:00Z,,ESPN roster,2025
 442,Lokomotiv Moscow,3109109,Ilya Eremeev,M,,,ESPN roster,2025
+442,Lokomotiv Moscow,5334153,Ilya Dronov,M,,,ESPN roster,2025
 442,Lokomotiv Moscow,205724,Nikolay Komlichenko,F,1995-06-29T07:00Z,,ESPN roster,2025
 442,Lokomotiv Moscow,240505,Aleksandr Rudenko,F,1999-03-15T08:00Z,,ESPN roster,2025
 442,Lokomotiv Moscow,346957,Vadim Rakov,F,2005-01-09T08:00Z,,ESPN roster,2025
@@ -357,10 +365,12 @@
 3850,Krylia Sovetov,3138053,Shodibek Sharipov,M,,,ESPN roster,2025
 3850,Krylia Sovetov,331068,Vladislav Shitov,F,2003-05-07T07:00Z,,ESPN roster,2025
 3850,Krylia Sovetov,409252,Kazbek Mukailov,F,2007-06-01T07:00Z,,ESPN roster,2025
+3850,Krylia Sovetov,5334369,Petr Salasin,F,,,ESPN roster,2025
 11336,Krasnodar,304017,Stanislav Agkatsev,G,2002-01-09T08:00Z,,ESPN roster,2025
 11336,Krasnodar,364419,Aleksandr Koryakin,G,2002-03-10T08:00Z,,ESPN roster,2025
 11336,Krasnodar,419582,Andrey Karpenko,G,2008-07-28T07:00Z,,ESPN roster,2025
 11336,Krasnodar,3137556,Arseniy Urbin,G,,,ESPN roster,2025
+11336,Krasnodar,5334124,Dmitriy Shalenko,G,,,ESPN roster,2025
 11336,Krasnodar,136454,Sergei Petrov,D,1991-01-02T08:00Z,,ESPN roster,2025
 11336,Krasnodar,171508,Lucas Olaza,D,1994-07-21T07:00Z,,ESPN roster,2025
 11336,Krasnodar,198563,Jubal,D,1993-08-29T07:00Z,,ESPN roster,2025
@@ -442,7 +452,7 @@
 1963,CSKA Moscow,359659,Matvey Kislyak,M,2005-07-26T07:00Z,,ESPN roster,2025
 1963,CSKA Moscow,359735,Danila Kozlov,M,2005-01-19T08:00Z,,ESPN roster,2025
 1963,CSKA Moscow,366479,Artyom Bandikyan,M,2005-09-20T07:00Z,,ESPN roster,2025
-1963,CSKA Moscow,379720,Matija Popovic,D,2007-01-08T08:00Z,,ESPN roster,2025
+1963,CSKA Moscow,379720,Matija Popovic,M,2006-01-08T08:00Z,,ESPN roster,2025
 1963,CSKA Moscow,381160,Henrique Carmo,M,2006-11-09T08:00Z,,ESPN roster,2025
 1963,CSKA Moscow,383043,Matheus Alves,M,2005-03-05T08:00Z,,ESPN roster,2025
 1963,CSKA Moscow,400717,Artem Ponomarchuk,M,2007-01-27T08:00Z,,ESPN roster,2025

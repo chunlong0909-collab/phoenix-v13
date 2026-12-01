@@ -2,10 +2,10 @@
   {
     "league_id": "epl",
     "name_zh": "英超",
-    "updated_at": "2026-11-14T23:31:33.752245+00:00",
+    "updated_at": "2026-12-01T09:12:14.489771+00:00",
     "fixtures": 1140,
     "teams": 25,
-    "players": 775,
+    "players": 780,
     "corner_fixtures": 1140,
     "sources": [
       "football-data.co.uk"
@@ -16,10 +16,10 @@
   {
     "league_id": "championship",
     "name_zh": "英冠",
-    "updated_at": "2026-11-14T23:31:49.174028+00:00",
+    "updated_at": "2026-12-01T09:12:25.351550+00:00",
     "fixtures": 1656,
     "teams": 35,
-    "players": 1102,
+    "players": 1105,
     "corner_fixtures": 1656,
     "sources": [
       "football-data.co.uk"
@@ -30,7 +30,7 @@
   {
     "league_id": "league-two",
     "name_zh": "英格蘭乙組聯賽",
-    "updated_at": "2026-11-14T23:31:49.199764+00:00",
+    "updated_at": "2026-12-01T09:12:25.431540+00:00",
     "fixtures": 0,
     "teams": 0,
     "players": 0,
@@ -42,10 +42,10 @@
   {
     "league_id": "laliga",
     "name_zh": "西甲",
-    "updated_at": "2026-11-14T23:35:22.836377+00:00",
+    "updated_at": "2026-12-01T09:15:54.995029+00:00",
     "fixtures": 1140,
     "teams": 26,
-    "players": 859,
+    "players": 868,
     "corner_fixtures": 1140,
     "sources": [
       "football-data.co.uk"
@@ -56,10 +56,10 @@
   {
     "league_id": "laliga2",
     "name_zh": "西乙",
-    "updated_at": "2026-11-14T23:35:40.135347+00:00",
+    "updated_at": "2026-12-01T09:16:06.225398+00:00",
     "fixtures": 1386,
     "teams": 37,
-    "players": 1113,
+    "players": 1117,
     "corner_fixtures": 1386,
     "sources": [
       "football-data.co.uk"
@@ -70,10 +70,10 @@
   {
     "league_id": "bundesliga",
     "name_zh": "德甲",
-    "updated_at": "2026-11-14T23:39:11.686191+00:00",
+    "updated_at": "2026-12-01T09:19:35.536088+00:00",
     "fixtures": 918,
     "teams": 23,
-    "players": 703,
+    "players": 707,
     "corner_fixtures": 917,
     "sources": [
       "football-data.co.uk"
@@ -84,10 +84,10 @@
   {
     "league_id": "bundesliga2",
     "name_zh": "德乙",
-    "updated_at": "2026-11-14T23:39:24.054443+00:00",
+    "updated_at": "2026-12-01T09:19:44.718881+00:00",
     "fixtures": 918,
     "teams": 28,
-    "players": 846,
+    "players": 853,
     "corner_fixtures": 918,
     "sources": [
       "football-data.co.uk"
@@ -98,10 +98,10 @@
   {
     "league_id": "ligue2",
     "name_zh": "法乙",
-    "updated_at": "2026-11-14T23:39:40.616396+00:00",
+    "updated_at": "2026-12-01T09:19:54.996290+00:00",
     "fixtures": 990,
     "teams": 35,
-    "players": 1087,
+    "players": 1108,
     "corner_fixtures": 990,
     "sources": [
       "football-data.co.uk"
@@ -112,10 +112,10 @@
   {
     "league_id": "eredivisie",
     "name_zh": "荷甲",
-    "updated_at": "2026-11-14T23:39:52.134388+00:00",
+    "updated_at": "2026-12-01T09:20:03.284681+00:00",
     "fixtures": 918,
     "teams": 24,
-    "players": 740,
+    "players": 746,
     "corner_fixtures": 918,
     "sources": [
       "football-data.co.uk"
@@ -126,10 +126,10 @@
   {
     "league_id": "eerste",
     "name_zh": "荷乙",
-    "updated_at": "2026-11-14T23:40:00.893569+00:00",
+    "updated_at": "2026-12-01T09:20:10.320406+00:00",
     "fixtures": 1173,
     "teams": 27,
-    "players": 896,
+    "players": 902,
     "corner_fixtures": 0,
     "sources": [
       "ESPN scoreboard"
@@ -140,7 +140,7 @@
   {
     "league_id": "scottish-prem",
     "name_zh": "蘇超",
-    "updated_at": "2026-11-14T23:40:08.947985+00:00",
+    "updated_at": "2026-12-01T09:20:16.134597+00:00",
     "fixtures": 684,
     "teams": 14,
     "players": 418,
@@ -154,10 +154,10 @@
   {
     "league_id": "austrian-bundesliga",
     "name_zh": "奧甲",
-    "updated_at": "2026-11-14T23:40:12.825109+00:00",
+    "updated_at": "2026-12-01T09:20:19.178324+00:00",
     "fixtures": 591,
     "teams": 14,
-    "players": 428,
+    "players": 435,
     "corner_fixtures": 0,
     "sources": [
       "ESPN scoreboard"
@@ -168,10 +168,10 @@
   {
     "league_id": "danish-superliga",
     "name_zh": "丹超",
-    "updated_at": "2026-11-14T23:40:18.121647+00:00",
+    "updated_at": "2026-12-01T09:20:22.312158+00:00",
     "fixtures": 585,
     "teams": 16,
-    "players": 452,
+    "players": 453,
     "corner_fixtures": 0,
     "sources": [
       "ESPN scoreboard"
@@ -182,10 +182,10 @@
   {
     "league_id": "a-league",
     "name_zh": "澳職",
-    "updated_at": "2026-11-14T23:40:22.094609+00:00",
+    "updated_at": "2026-12-01T09:20:24.939791+00:00",
     "fixtures": 513,
     "teams": 13,
-    "players": 363,
+    "players": 367,
     "corner_fixtures": 0,
     "sources": [
       "ESPN scoreboard"
@@ -196,7 +196,7 @@
   {
     "league_id": "a-league-women",
     "name_zh": "女子澳職",
-    "updated_at": "2026-11-14T23:40:22.392363+00:00",
+    "updated_at": "2026-12-01T09:20:25.154524+00:00",
     "fixtures": 0,
     "teams": 0,
     "players": 0,
@@ -208,7 +208,7 @@
   {
     "league_id": "australia-cup",
     "name_zh": "澳洲盃",
-    "updated_at": "2026-11-14T23:40:22.675535+00:00",
+    "updated_at": "2026-12-01T09:20:25.314064+00:00",
     "fixtures": 0,
     "teams": 0,
     "players": 0,
@@ -220,10 +220,10 @@
   {
     "league_id": "j1",
     "name_zh": "日職J1",
-    "updated_at": "2026-11-14T23:40:28.907581+00:00",
+    "updated_at": "2026-12-01T09:20:29.834459+00:00",
     "fixtures": 1066,
     "teams": 23,
-    "players": 855,
+    "players": 856,
     "corner_fixtures": 0,
     "sources": [
       "ESPN scoreboard"
@@ -234,7 +234,7 @@
   {
     "league_id": "j2",
     "name_zh": "日乙J2",
-    "updated_at": "2026-11-14T23:40:28.933278+00:00",
+    "updated_at": "2026-12-01T09:20:29.876158+00:00",
     "fixtures": 0,
     "teams": 0,
     "players": 0,
@@ -246,7 +246,7 @@
   {
     "league_id": "k1",
     "name_zh": "韓職K1",
-    "updated_at": "2026-11-14T23:40:29.469443+00:00",
+    "updated_at": "2026-12-01T09:20:30.057403+00:00",
     "fixtures": 0,
     "teams": 0,
     "players": 0,
@@ -258,7 +258,7 @@
   {
     "league_id": "k2",
     "name_zh": "韓乙K2",
-    "updated_at": "2026-11-14T23:40:29.768219+00:00",
+    "updated_at": "2026-12-01T09:20:35.525074+00:00",
     "fixtures": 0,
     "teams": 0,
     "players": 0,
@@ -270,7 +270,7 @@
   {
     "league_id": "saudi-pro",
     "name_zh": "沙職",
-    "updated_at": "2026-11-14T23:40:30.605250+00:00",
+    "updated_at": "2026-12-01T09:20:35.717584+00:00",
     "fixtures": 0,
     "teams": 0,
     "players": 0,
@@ -282,7 +282,7 @@
   {
     "league_id": "qatar-stars",
     "name_zh": "卡塔爾",
-    "updated_at": "2026-11-14T23:40:30.899349+00:00",
+    "updated_at": "2026-12-01T09:20:35.930565+00:00",
     "fixtures": 0,
     "teams": 0,
     "players": 0,
@@ -294,7 +294,7 @@
   {
     "league_id": "uae-pro",
     "name_zh": "阿聯酋",
-    "updated_at": "2026-11-14T23:40:31.351645+00:00",
+    "updated_at": "2026-12-01T09:20:36.101878+00:00",
     "fixtures": 0,
     "teams": 0,
     "players": 0,
@@ -306,7 +306,7 @@
   {
     "league_id": "thai-league1",
     "name_zh": "泰甲",
-    "updated_at": "2026-11-14T23:40:39.618425+00:00",
+    "updated_at": "2026-12-01T09:20:41.196551+00:00",
     "fixtures": 720,
     "teams": 22,
     "players": 0,
@@ -320,7 +320,7 @@
   {
     "league_id": "veikkausliiga",
     "name_zh": "芬超",
-    "updated_at": "2026-11-14T23:40:39.908271+00:00",
+    "updated_at": "2026-12-01T09:20:41.381865+00:00",
     "fixtures": 0,
     "teams": 0,
     "players": 0,
@@ -332,10 +332,10 @@
   {
     "league_id": "eliteserien",
     "name_zh": "挪超",
-    "updated_at": "2026-11-14T23:40:46.366872+00:00",
+    "updated_at": "2026-12-01T09:20:45.517523+00:00",
     "fixtures": 720,
     "teams": 20,
-    "players": 620,
+    "players": 625,
     "corner_fixtures": 0,
     "sources": [
       "ESPN scoreboard"
@@ -346,10 +346,10 @@
   {
     "league_id": "russian-prem",
     "name_zh": "俄超",
-    "updated_at": "2026-11-14T23:40:53.017217+00:00",
+    "updated_at": "2026-12-01T09:20:49.751978+00:00",
     "fixtures": 728,
     "teams": 20,
-    "players": 579,
+    "players": 589,
     "corner_fixtures": 0,
     "sources": [
       "ESPN scoreboard"
@@ -360,10 +360,10 @@
   {
     "league_id": "liga-mx",
     "name_zh": "墨超",
-    "updated_at": "2026-11-14T23:40:58.945323+00:00",
+    "updated_at": "2026-12-01T09:20:53.358862+00:00",
     "fixtures": 1021,
     "teams": 18,
-    "players": 588,
+    "players": 593,
     "corner_fixtures": 0,
     "sources": [
       "ESPN scoreboard"
@@ -374,10 +374,10 @@
   {
     "league_id": "expansion-mx",
     "name_zh": "墨甲",
-    "updated_at": "2026-11-14T23:41:05.981657+00:00",
+    "updated_at": "2026-12-01T09:20:58.522219+00:00",
     "fixtures": 778,
     "teams": 20,
-    "players": 455,
+    "players": 456,
     "corner_fixtures": 0,
     "sources": [
       "ESPN scoreboard"
@@ -388,10 +388,10 @@
   {
     "league_id": "argentina-primera",
     "name_zh": "阿甲",
-    "updated_at": "2026-11-14T23:41:15.075598+00:00",
+    "updated_at": "2026-12-01T09:21:04.973906+00:00",
     "fixtures": 1266,
     "teams": 32,
-    "players": 1137,
+    "players": 1142,
     "corner_fixtures": 0,
     "sources": [
       "ESPN scoreboard"
@@ -402,10 +402,10 @@
   {
     "league_id": "serie-a",
     "name_zh": "巴甲",
-    "updated_at": "2026-11-14T23:41:25.768330+00:00",
+    "updated_at": "2026-12-01T09:21:13.123545+00:00",
     "fixtures": 1140,
     "teams": 27,
-    "players": 1248,
+    "players": 1255,
     "corner_fixtures": 0,
     "sources": [
       "ESPN scoreboard"
@@ -416,10 +416,10 @@
   {
     "league_id": "serie-b",
     "name_zh": "巴乙",
-    "updated_at": "2026-11-14T23:41:36.015031+00:00",
+    "updated_at": "2026-12-01T09:21:21.422585+00:00",
     "fixtures": 1140,
     "teams": 34,
-    "players": 1537,
+    "players": 1468,
     "corner_fixtures": 0,
     "sources": [
       "ESPN scoreboard"
@@ -430,10 +430,10 @@
   {
     "league_id": "uruguay-primera",
     "name_zh": "烏拉圭甲",
-    "updated_at": "2026-11-14T23:41:42.467546+00:00",
+    "updated_at": "2026-12-01T09:21:25.316270+00:00",
     "fixtures": 897,
     "teams": 20,
-    "players": 584,
+    "players": 585,
     "corner_fixtures": 0,
     "sources": [
       "ESPN scoreboard"
@@ -444,7 +444,7 @@
   {
     "league_id": "toppserien",
     "name_zh": "女子挪超",
-    "updated_at": "2026-11-14T23:41:42.842470+00:00",
+    "updated_at": "2026-12-01T09:21:25.538664+00:00",
     "fixtures": 0,
     "teams": 0,
     "players": 0,
@@ -456,7 +456,7 @@
   {
     "league_id": "libertadores-femenina",
     "name_zh": "女子南美自由盃",
-    "updated_at": "2026-11-14T23:41:42.844761+00:00",
+    "updated_at": "2026-12-01T09:21:25.541690+00:00",
     "fixtures": 0,
     "teams": 0,
     "players": 0,
@@ -483,7 +483,7 @@
   {
     "league_id": "afc-champions-league-elite",
     "name_zh": "亞冠精英盃",
-    "updated_at": "2026-11-14T23:41:42.845827+00:00",
+    "updated_at": "2026-12-01T09:21:25.543207+00:00",
     "fixtures": 0,
     "teams": 0,
     "players": 0,

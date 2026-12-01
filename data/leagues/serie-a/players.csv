@@ -118,12 +118,14 @@
 2029,Palmeiras,318136,Jefté,D,2003-12-21T08:00Z,,ESPN roster,2025
 2029,Palmeiras,361457,Luiz Benedetti,D,2006-06-07T07:00Z,,ESPN roster,2025
 2029,Palmeiras,382965,Arthur Gabriel,D,2005-09-04T07:00Z,,ESPN roster,2025
+2029,Palmeiras,402697,Robson,D,2006-09-29T07:00Z,,ESPN roster,2025
 2029,Palmeiras,402698,Thiago Soares,D,2006-10-02T07:00Z,,ESPN roster,2025
 2029,Palmeiras,413749,Derick,D,2008-05-11T07:00Z,,ESPN roster,2025
 2029,Palmeiras,413761,Luccas Ramon,D,2008-09-26T07:00Z,,ESPN roster,2025
 2029,Palmeiras,421486,Luis Saboia,D,2007-03-28T07:00Z,,ESPN roster,2025
 2029,Palmeiras,421487,Kone Zie Mohamed,D,2007-10-20T07:00Z,,ESPN roster,2025
 2029,Palmeiras,421503,André Lucas,D,2006-01-22T08:00Z,,ESPN roster,2025
+2029,Palmeiras,5334383,Geovanne De Souza Soares,D,,,ESPN roster,2025
 2029,Palmeiras,109962,Emiliano Martínez,M,1999-08-17T07:00Z,,ESPN roster,2025
 2029,Palmeiras,152812,Felipe Anderson,M,1993-04-15T07:00Z,,ESPN roster,2025
 2029,Palmeiras,186776,Lucas Evangelista,M,1995-02-06T08:00Z,,ESPN roster,2025
@@ -270,7 +272,7 @@
 3395,Goiás,269642,Luis,M,1997-01-30T08:00Z,,ESPN roster,2025
 3395,Goiás,271563,Everton Morelli,M,1997-11-04T08:00Z,,ESPN roster,2025
 3395,Goiás,285000,Higor Matheus Meritão,M,1994-06-23T07:00Z,,ESPN roster,2025
-3395,Goiás,298859,Julián Palacio,D,2003-08-07T07:00Z,,ESPN roster,2025
+3395,Goiás,298859,Julián Palacios,M,1999-02-04T08:00Z,,ESPN roster,2025
 3395,Goiás,302657,Vinicius Rodrigues,M,2001-06-15T07:00Z,,ESPN roster,2025
 3395,Goiás,336513,Carlos Maia,M,2001-05-02T07:00Z,,ESPN roster,2025
 3395,Goiás,359191,Andrey,M,2003-06-11T07:00Z,,ESPN roster,2025
@@ -292,7 +294,7 @@
 3395,Goiás,344851,João Magno,F,1997-02-15T08:00Z,,ESPN roster,2025
 3395,Goiás,348309,Breno Herculano,F,1999-02-16T08:00Z,,ESPN roster,2025
 3395,Goiás,359190,Alan Stence,F,2002-07-03T07:00Z,,ESPN roster,2025
-3395,Goiás,359192,Eduardo Simioni,F,2003-05-01T07:00Z,,ESPN roster,2025
+3395,Goiás,359192,Eduardo Simioni,M,2003-05-01T07:00Z,,ESPN roster,2025
 3395,Goiás,361501,Nicollas,F,2005-03-26T08:00Z,,ESPN roster,2025
 3395,Goiás,361505,Guilherme Silva,F,2006-05-11T07:00Z,,ESPN roster,2025
 6086,Botafogo,228401,Gabriel Batista,G,1998-06-03T07:00Z,,ESPN roster,2025
@@ -306,7 +308,7 @@
 6086,Botafogo,245291,Nahuel Ferraresi,D,1998-11-19T08:00Z,,ESPN roster,2025
 6086,Botafogo,252544,Paulo Victor,D,1995-01-03T08:00Z,,ESPN roster,2025
 6086,Botafogo,268700,Vitinho,D,1999-07-23T07:00Z,,ESPN roster,2025
-6086,Botafogo,277069,Lucas Monzón,D,2003-01-09T08:00Z,,ESPN roster,2025
+6086,Botafogo,277069,Lucas Monzón,D,2001-09-29T07:00Z,,ESPN roster,2025
 6086,Botafogo,319530,Arthur Chaves,D,2001-01-29T08:00Z,,ESPN roster,2025
 6086,Botafogo,359977,Mateo Ponte,D,2003-05-24T07:00Z,,ESPN roster,2025
 6086,Botafogo,362496,Jhoan Hernández,D,2006-02-20T08:00Z,,ESPN roster,2025
@@ -326,6 +328,7 @@
 6086,Botafogo,306764,Danilo Santos,M,2001-04-29T07:00Z,,ESPN roster,2025
 6086,Botafogo,355366,Bernardo Valim,M,2006-01-30T08:00Z,,ESPN roster,2025
 6086,Botafogo,360063,Jordan Barrera,M,2006-04-11T07:00Z,,ESPN roster,2025
+6086,Botafogo,379739,Kauan Lindes,M,2003-11-28T08:00Z,,ESPN roster,2025
 6086,Botafogo,379785,Álvaro Montoro,M,2007-04-17T07:00Z,,ESPN roster,2025
 6086,Botafogo,382972,Wallace Davi,M,2007-05-10T07:00Z,,ESPN roster,2025
 6086,Botafogo,398719,Victor Hugo,M,2007-04-06T07:00Z,,ESPN roster,2025
@@ -344,7 +347,7 @@
 6086,Botafogo,417805,Felipe Januário,F,2007-05-03T07:00Z,,ESPN roster,2025
 6086,Botafogo,417806,Arthur Izaque,F,2007-06-29T07:00Z,,ESPN roster,2025
 6086,Botafogo,417955,Matheusinho,F,2007-03-30T07:00Z,,ESPN roster,2025
-6086,Botafogo,3102504,Lucas Emanuel Jales Do Nascimento,F,,,ESPN roster,2025
+6086,Botafogo,3102504,Lucas Emanuel,F,,,ESPN roster,2025
 2026,São Paulo,199013,Rafael,G,1989-06-23T07:00Z,,ESPN roster,2025
 2026,São Paulo,215961,Carlos Coronel,G,1996-12-29T08:00Z,,ESPN roster,2025
 2026,São Paulo,318176,Young,G,2002-03-07T08:00Z,,ESPN roster,2025
@@ -360,7 +363,6 @@
 2026,São Paulo,252800,Iago,D,1997-03-23T08:00Z,,ESPN roster,2025
 2026,São Paulo,264814,Enzo Díaz,D,1995-12-07T08:00Z,,ESPN roster,2025
 2026,São Paulo,285010,Sabino,D,1996-10-25T07:00Z,,ESPN roster,2025
-2026,São Paulo,358242,Matheus Souza,D,2003-03-13T08:00Z,,ESPN roster,2025
 2026,São Paulo,371525,Isac,D,2006-04-02T08:00Z,,ESPN roster,2025
 2026,São Paulo,376489,Pedro Lima,D,2006-07-01T07:00Z,,ESPN roster,2025
 2026,São Paulo,379484,Igor Felisberto,D,2007-03-07T08:00Z,,ESPN roster,2025
@@ -402,7 +404,7 @@
 6272,Fortaleza,371494,César Augusto,G,2006-01-07T08:00Z,,ESPN roster,2025
 6272,Fortaleza,402430,Eduardo Salvador,G,2006-01-07T08:00Z,,ESPN roster,2025
 6272,Fortaleza,402544,Cássio Acosta,G,2005-02-02T08:00Z,,ESPN roster,2025
-6272,Fortaleza,187032,Diogo Barbosa,M,1996-01-13T08:00Z,,ESPN roster,2025
+6272,Fortaleza,187032,Diogo Barbosa,D,1992-08-17T07:00Z,,ESPN roster,2025
 6272,Fortaleza,200206,Emanuel Britez,D,1992-03-26T08:00Z,,ESPN roster,2025
 6272,Fortaleza,200826,Tinga,D,1993-09-01T07:00Z,,ESPN roster,2025
 6272,Fortaleza,204888,Benjamín Kuscevic,D,1996-05-02T07:00Z,,ESPN roster,2025
@@ -516,6 +518,7 @@
 6079,Red Bull Bragantino,361460,Patrick Silva,M,2004-03-19T08:00Z,,ESPN roster,2025
 6079,Red Bull Bragantino,361621,Marcelinho Braz,M,2004-08-16T07:00Z,,ESPN roster,2025
 6079,Red Bull Bragantino,381282,Gabriel Lopes,M,2006-07-12T07:00Z,,ESPN roster,2025
+6079,Red Bull Bragantino,381286,Alexandre Cesar,M,2005-02-21T08:00Z,,ESPN roster,2025
 6079,Red Bull Bragantino,389360,Marquinhos,M,2004-01-15T08:00Z,,ESPN roster,2025
 6079,Red Bull Bragantino,398850,Davi Gomes,M,2005-06-06T07:00Z,,ESPN roster,2025
 6079,Red Bull Bragantino,400891,Yuri,M,2006-09-06T07:00Z,,ESPN roster,2025
@@ -553,7 +556,7 @@
 9967,Bahia,266664,Rodrigo Nestor,M,2000-08-09T07:00Z,,ESPN roster,2025
 9967,Bahia,269910,Jean Lucas,M,1998-06-22T07:00Z,,ESPN roster,2025
 9967,Bahia,285757,Nicolás Acevedo,M,1999-04-14T07:00Z,,ESPN roster,2025
-9967,Bahia,290585,Lautaro López,M,2005-03-30T08:00Z,,ESPN roster,2025
+9967,Bahia,290585,Lautaro López,G,2001-01-24T08:00Z,,ESPN roster,2025
 9967,Bahia,299932,Caio Alexandre,M,1999-02-24T08:00Z,,ESPN roster,2025
 9967,Bahia,360136,Roger Gabriel,M,2007-02-11T08:00Z,,ESPN roster,2025
 9967,Bahia,376490,Sidney,M,2006-03-12T08:00Z,,ESPN roster,2025
@@ -703,7 +706,6 @@
 874,Corinthians,148189,André Carrillo,M,1991-06-14T07:00Z,,ESPN roster,2025
 874,Corinthians,169136,Jesse Lingard,M,1992-12-15T08:00Z,,ESPN roster,2025
 874,Corinthians,196879,Alex Santana,M,1995-05-13T07:00Z,,ESPN roster,2025
-874,Corinthians,216098,Matheus Pereira,M,1998-02-25T08:00Z,,ESPN roster,2025
 874,Corinthians,223437,Allan,M,1997-03-03T08:00Z,,ESPN roster,2025
 874,Corinthians,236099,Raniele,M,1996-12-31T08:00Z,,ESPN roster,2025
 874,Corinthians,240557,Charles,M,1996-06-19T07:00Z,,ESPN roster,2025
@@ -716,7 +718,7 @@
 874,Corinthians,417419,Luiz Fabio,M,2006-11-04T08:00Z,,ESPN roster,2025
 874,Corinthians,421613,Pedro Thomas,M,2008-02-15T08:00Z,,ESPN roster,2025
 874,Corinthians,421615,Guilherme Caraguá,M,2007-01-27T08:00Z,,ESPN roster,2025
-874,Corinthians,3126748,Lucca Arcolini Caramico,M,,,ESPN roster,2025
+874,Corinthians,3126748,Lucca Caramico,M,,,ESPN roster,2025
 874,Corinthians,3126749,Léonardo Rodrigues Silva,M,,,ESPN roster,2025
 874,Corinthians,144324,Zakaria Labyad,F,1993-03-09T08:00Z,,ESPN roster,2025
 874,Corinthians,159255,Memphis Depay,F,1994-02-13T08:00Z,,ESPN roster,2025
@@ -747,11 +749,13 @@
 2022,Cruzeiro,383098,Nicolas Pontes,D,2006-01-14T08:00Z,,ESPN roster,2025
 2022,Cruzeiro,403572,Kauã Moraes Silva,D,2006-06-29T07:00Z,,ESPN roster,2025
 2022,Cruzeiro,404207,Vitor Hugo,D,2008-06-12T07:00Z,,ESPN roster,2025
+2022,Cruzeiro,410897,Gustavo Alves,D,2007-02-05T08:00Z,,ESPN roster,2025
 2022,Cruzeiro,421405,Gustavo Carvalho,D,2007-01-17T08:00Z,,ESPN roster,2025
 2022,Cruzeiro,421406,Kelvin Coutinho,D,2006-01-12T08:00Z,,ESPN roster,2025
 2022,Cruzeiro,77577,Lucas Romero,M,1994-04-18T07:00Z,,ESPN roster,2025
 2022,Cruzeiro,108103,Lucas Silva,M,1993-02-16T08:00Z,,ESPN roster,2025
 2022,Cruzeiro,210135,Gerson,M,1997-05-20T07:00Z,,ESPN roster,2025
+2022,Cruzeiro,216098,Matheus Pereira,M,1996-05-05T07:00Z,,ESPN roster,2025
 2022,Cruzeiro,268221,Matheus Henrique,M,1997-12-19T08:00Z,,ESPN roster,2025
 2022,Cruzeiro,370814,Neyser Villareal,M,2005-04-24T07:00Z,,ESPN roster,2025
 2022,Cruzeiro,371530,Rhuan Gabriel,M,2006-02-06T08:00Z,,ESPN roster,2025
@@ -836,8 +840,10 @@
 3456,Coritiba,272437,Felipe Jonatan,D,1998-02-15T08:00Z,,ESPN roster,2025
 3456,Coritiba,319507,Tiago,D,2004-01-16T08:00Z,,ESPN roster,2025
 3456,Coritiba,358798,Rodrigo,D,2003-09-28T07:00Z,,ESPN roster,2025
+3456,Coritiba,384024,Guilherme Aquino,D,2004-01-13T08:00Z,,ESPN roster,2025
 3456,Coritiba,403736,Lucas Taverna,D,2007-05-08T07:00Z,,ESPN roster,2025
 3456,Coritiba,3139449,Gabriel Ibson Evangelista Da Silva,D,,,ESPN roster,2025
+3456,Coritiba,5334106,Vitor Gabriel Boteon Martinelli,D,,,ESPN roster,2025
 3456,Coritiba,128368,Sebastián Gómez,M,1996-06-03T07:00Z,,ESPN roster,2025
 3456,Coritiba,150215,Josué Pesqueira,M,1990-09-17T07:00Z,,ESPN roster,2025
 3456,Coritiba,188143,Thiago Santos,M,1989-09-05T07:00Z,,ESPN roster,2025
@@ -964,7 +970,7 @@
 2674,Santos,422922,Davizinho,F,2008-07-27T07:00Z,,ESPN roster,2025
 9971,Criciúma,186558,Gustavo,G,1993-03-10T08:00Z,,ESPN roster,2025
 9971,Criciúma,240556,Alisson,G,1995-06-08T07:00Z,,ESPN roster,2025
-9971,Criciúma,275424,Matheus Teixeira,D,1996-06-27T07:00Z,,ESPN roster,2025
+9971,Criciúma,275424,Matheus Teixeira,G,1999-03-08T08:00Z,,ESPN roster,2025
 9971,Criciúma,338673,Kauã Moroso,G,2004-03-11T08:00Z,,ESPN roster,2025
 9971,Criciúma,138701,Wilker Ángel,D,1993-03-18T08:00Z,,ESPN roster,2025
 9971,Criciúma,156342,Miguel Trauco,D,1992-08-25T07:00Z,,ESPN roster,2025
@@ -1122,7 +1128,8 @@
 3457,Vitória,269852,Gabriel Baralhas,M,1998-10-10T07:00Z,,ESPN roster,2025
 3457,Vitória,285233,Ignacio Laquintana,M,1999-02-01T08:00Z,,ESPN roster,2025
 3457,Vitória,286694,Enrique Saverio,M,1999-06-19T07:00Z,,ESPN roster,2025
-3457,Vitória,321370,Ruben Ramos,F,2007-01-22T08:00Z,,ESPN roster,2025
+3457,Vitória,304844,Eduardo,M,2000-06-15T07:00Z,,ESPN roster,2025
+3457,Vitória,321370,Rúben Ismael,M,1999-03-25T08:00Z,,ESPN roster,2025
 3457,Vitória,339115,Dudu,M,1999-06-05T07:00Z,,ESPN roster,2025
 3457,Vitória,382969,Wendell Sacramento,M,2005-08-31T07:00Z,,ESPN roster,2025
 3457,Vitória,383950,Zé Vitor,M,2000-05-02T07:00Z,,ESPN roster,2025

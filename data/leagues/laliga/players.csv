@@ -76,7 +76,7 @@
 94,Valencia,388076,Iker Córdoba,D,2005-11-11T08:00Z,,ESPN roster,2025
 94,Valencia,413671,Alex Panach,D,2006-01-18T08:00Z,,ESPN roster,2025
 94,Valencia,3124770,Rodrigo Gamón Martín,D,,,ESPN roster,2025
-94,Valencia,16340,Javi Guerra,M,2003-05-13T07:00Z,,ESPN roster,2025
+94,Valencia,16340,Javier Guerra,D,2004-04-06T07:00Z,,ESPN roster,2025
 94,Valencia,212185,Guido Rodríguez,M,1994-04-12T07:00Z,,ESPN roster,2025
 94,Valencia,231603,Pepelu,M,1998-08-11T07:00Z,,ESPN roster,2025
 94,Valencia,232803,Aliou Dieng,M,1997-10-16T07:00Z,,ESPN roster,2025
@@ -302,6 +302,7 @@
 88,Espanyol,3111247,Jan Peries Duran,F,,,ESPN roster,2025
 88,Espanyol,3111255,Alejandro Santiago,F,,,ESPN roster,2025
 88,Espanyol,3139134,Víctor Mullerat Tomas,F,,,ESPN roster,2025
+88,Espanyol,5334016,Makar Kotovshchikov,F,,,ESPN roster,2025
 9812,Girona,140740,Marc-André ter Stegen,G,1992-04-30T07:00Z,,ESPN roster,2025
 9812,Girona,152130,Juan Carlos,G,1988-01-20T08:00Z,,ESPN roster,2025
 9812,Girona,164469,Paulo Gazzaniga,G,1992-01-02T08:00Z,,ESPN roster,2025
@@ -359,7 +360,7 @@
 6832,Almería,287477,Dion Lopy,M,2002-02-02T08:00Z,,ESPN roster,2025
 6832,Almería,307917,Sergio Arribas,M,2001-09-30T07:00Z,,ESPN roster,2025
 6832,Almería,338888,Marcos Peña,M,2005-01-22T08:00Z,,ESPN roster,2025
-6832,Almería,41549,Ibrahima Koné,F,1999-06-16T07:00Z,,ESPN roster,2025
+6832,Almería,41549,Ibrahim Kone,M,2002-01-21T08:00Z,,ESPN roster,2025
 6832,Almería,97026,Marko Milovanovic,F,2003-08-04T07:00Z,,ESPN roster,2025
 6832,Almería,175010,Léo Baptistão,F,1992-08-26T07:00Z,,ESPN roster,2025
 6832,Almería,193130,Adri Embarba,F,1992-05-07T07:00Z,,ESPN roster,2025
@@ -396,6 +397,7 @@
 89,Real Sociedad,265993,Sergio Gómez,F,2000-09-04T07:00Z,,ESPN roster,2025
 89,Real Sociedad,283941,Ander Barrenetxea,F,2001-12-27T08:00Z,,ESPN roster,2025
 89,Real Sociedad,341367,Orri Óskarsson,F,2004-08-29T07:00Z,,ESPN roster,2025
+89,Real Sociedad,387496,Daniel Díaz,F,2006-06-22T07:00Z,,ESPN roster,2025
 89,Real Sociedad,396613,Alex Marchal,F,2007-09-17T07:00Z,,ESPN roster,2025
 89,Real Sociedad,406379,Job Ochieng,F,2003-01-17T08:00Z,,ESPN roster,2025
 89,Real Sociedad,406383,Gorka Carrera,F,2005-05-15T07:00Z,,ESPN roster,2025
@@ -472,13 +474,14 @@
 243,Sevilla,203112,Marcão,D,1996-06-05T07:00Z,,ESPN roster,2025
 243,Sevilla,215386,Fábio Cardoso,D,1994-04-19T07:00Z,,ESPN roster,2025
 243,Sevilla,222037,Gabriel Suazo,D,1997-08-09T07:00Z,,ESPN roster,2025
-243,Sevilla,250508,Pepe Carmona,F,1995-02-17T08:00Z,,ESPN roster,2025
+243,Sevilla,250508,José Ángel Carmona,D,2002-01-29T08:00Z,,ESPN roster,2025
 243,Sevilla,279738,Juan Iglesias,D,1998-07-03T07:00Z,,ESPN roster,2025
 243,Sevilla,304213,Arouna Sangante,D,2002-04-12T07:00Z,,ESPN roster,2025
 243,Sevilla,332246,Andrés Castrín,D,2003-05-26T07:00Z,,ESPN roster,2025
 243,Sevilla,334163,Enrique Salas,D,2002-04-23T07:00Z,,ESPN roster,2025
 243,Sevilla,387493,Julio Díaz,D,2005-01-10T08:00Z,,ESPN roster,2025
 243,Sevilla,415742,Iker Ortín,D,2004-01-05T08:00Z,,ESPN roster,2025
+243,Sevilla,5334100,Tamiou Miguel Kpebane,D,,,ESPN roster,2025
 243,Sevilla,254320,Jon Guridi,M,1995-02-28T08:00Z,,ESPN roster,2025
 243,Sevilla,258923,Giorgi Kochorashvili,M,1999-06-29T07:00Z,,ESPN roster,2025
 243,Sevilla,259513,Rubén Vargas,M,1998-08-05T07:00Z,,ESPN roster,2025
@@ -498,6 +501,8 @@
 243,Sevilla,371543,Ibrahima Sow,F,2007-01-26T08:00Z,,ESPN roster,2025
 243,Sevilla,375514,Miguel Sierra,F,2004-07-14T07:00Z,,ESPN roster,2025
 243,Sevilla,3131879,Manuel Ángel Castillo Rodríguez,F,,,ESPN roster,2025
+243,Sevilla,5334099,Marc Scuri Martí,F,,,ESPN roster,2025
+243,Sevilla,5335050,Adrián Francisco Pérez Monreal,F,,,ESPN roster,2025
 2922,Getafe,196339,David Soria,G,1993-04-04T08:00Z,,ESPN roster,2025
 2922,Getafe,344245,Jirí Letácek,G,1999-01-09T08:00Z,,ESPN roster,2025
 2922,Getafe,388898,Diego Ferrer,G,2007-04-17T07:00Z,,ESPN roster,2025
@@ -515,6 +520,7 @@
 2922,Getafe,395479,Jean Ives Valou,D,2005-12-22T08:00Z,,ESPN roster,2025
 2922,Getafe,406832,Davinchi,D,2007-10-16T07:00Z,,ESPN roster,2025
 2922,Getafe,411023,Vladyslav Kysil,D,2005-06-14T07:00Z,,ESPN roster,2025
+2922,Getafe,5334164,Bafode Gassama Gassama,D,,,ESPN roster,2025
 2922,Getafe,136673,Nemanja Gudelj,M,1991-11-16T08:00Z,,ESPN roster,2025
 2922,Getafe,228424,Orel Mangala,M,1998-03-18T08:00Z,,ESPN roster,2025
 2922,Getafe,307186,Francho Serrano,M,2001-10-17T07:00Z,,ESPN roster,2025
@@ -524,6 +530,7 @@
 2922,Getafe,384168,Jesús Martínez,M,2004-02-08T08:00Z,,ESPN roster,2025
 2922,Getafe,386256,Christantus Uche,M,2003-05-19T07:00Z,,ESPN roster,2025
 2922,Getafe,396387,Óscar López,M,2006-08-13T07:00Z,,ESPN roster,2025
+2922,Getafe,3139280,Mady Macalou Soumano,M,,,ESPN roster,2025
 2922,Getafe,143643,Juanmi,F,1993-05-20T07:00Z,,ESPN roster,2025
 2922,Getafe,218122,Enes Ünal,F,1997-05-10T07:00Z,,ESPN roster,2025
 2922,Getafe,218793,Borja Mayoral,F,1997-04-05T08:00Z,,ESPN roster,2025
@@ -531,6 +538,7 @@
 2922,Getafe,310259,Ivan Azón,F,2002-12-24T08:00Z,,ESPN roster,2025
 2922,Getafe,376208,Joselu Pérez,F,2004-03-12T08:00Z,,ESPN roster,2025
 2922,Getafe,3101327,Sebastián Salazar Trujillo,F,,,ESPN roster,2025
+2922,Getafe,3121757,Marcos Pachón Sánchez,F,,,ESPN roster,2025
 2922,Getafe,3121766,Ibrahima Danfakha Keita,F,,,ESPN roster,2025
 2922,Getafe,3124560,Ibra Drammeh,F,2007-01-06T08:00Z,,ESPN roster,2025
 2922,Getafe,3139281,Moha Achraf,F,,,ESPN roster,2025
@@ -598,6 +606,7 @@
 83,Barcelona,362150,Lamine Yamal,F,2007-07-13T07:00Z,,ESPN roster,2025
 83,Barcelona,365318,Jesse Bisiwu,F,2008-01-22T08:00Z,,ESPN roster,2025
 83,Barcelona,399200,Hamza Abdelkarim,F,2008-01-01T08:00Z,,ESPN roster,2025
+83,Barcelona,403585,Òscar Gistau,F,2008-03-08T08:00Z,,ESPN roster,2025
 93,Athletic Club,222375,Unai Simón,G,1997-06-11T07:00Z,,ESPN roster,2025
 93,Athletic Club,347411,Álex Padilla,G,2003-09-01T07:00Z,,ESPN roster,2025
 93,Athletic Club,133768,Yuri Berchiche,D,1990-02-10T08:00Z,,ESPN roster,2025
@@ -691,7 +700,7 @@
 98,Las Palmas,188165,Sandro,F,1995-07-09T07:00Z,,ESPN roster,2025
 98,Las Palmas,193010,Oliver McBurnie,F,1996-06-04T07:00Z,,ESPN roster,2025
 98,Las Palmas,196915,Jaime Mata,F,1988-10-24T07:00Z,,ESPN roster,2025
-98,Las Palmas,241461,Elías Romero,F,2004-05-11T07:00Z,,ESPN roster,2025
+98,Las Palmas,241461,Elias Romero,M,2005-02-08T08:00Z,,ESPN roster,2025
 98,Las Palmas,250678,Marc Cardona,F,1995-07-08T07:00Z,,ESPN roster,2025
 98,Las Palmas,291629,Fábio Silva,F,2002-07-19T07:00Z,,ESPN roster,2025
 98,Las Palmas,401305,Diego Martín,F,2003-08-13T07:00Z,,ESPN roster,2025
@@ -825,7 +834,7 @@
 92,Real Oviedo,301265,Lamine Gueye,F,2004-09-15T07:00Z,,ESPN roster,2025
 92,Real Oviedo,302628,Thiago Borbas,F,2002-04-07T08:00Z,,ESPN roster,2025
 92,Real Oviedo,304332,Ilyas Chaira,F,2001-02-02T08:00Z,,ESPN roster,2025
-92,Real Oviedo,339195,Thiago Fernández,F,2004-04-03T08:00Z,,ESPN roster,2025
+92,Real Oviedo,339195,Thiago Fernandez,D,2007-07-08T07:00Z,,ESPN roster,2025
 92,Real Oviedo,343629,Alex Fores,F,2001-04-12T07:00Z,,ESPN roster,2025
 1538,Levante,141438,Mathew Ryan,G,1992-04-08T07:00Z,,ESPN roster,2025
 1538,Levante,316040,Pablo Cuñat,G,2002-04-28T07:00Z,,ESPN roster,2025
@@ -836,7 +845,7 @@
 1538,Levante,203680,Víctor García,D,1994-06-11T07:00Z,,ESPN roster,2025
 1538,Levante,276841,Adrián de la Fuente,D,1999-02-26T08:00Z,,ESPN roster,2025
 1538,Levante,300985,Manu Sánchez,D,2000-08-24T07:00Z,,ESPN roster,2025
-1538,Levante,381071,Jorge Cabello,D,2004-04-25T07:00Z,,ESPN roster,2025
+1538,Levante,381071,Jorge Cabello,D,2003-01-20T08:00Z,,ESPN roster,2025
 1538,Levante,396655,Axel Tape,D,2007-08-10T07:00Z,,ESPN roster,2025
 1538,Levante,407397,Ifeanyi Ndukwe,D,2008-03-03T08:00Z,,ESPN roster,2025
 1538,Levante,409383,Nacho Pérez,D,2008-09-01T07:00Z,,ESPN roster,2025
@@ -852,7 +861,7 @@
 1538,Levante,3129042,Manel Usedo Domingo,M,,,ESPN roster,2025
 1538,Levante,3129045,Alberto Calatrava Ragull,M,,,ESPN roster,2025
 1538,Levante,311054,Iván Romero,F,2001-04-10T07:00Z,,ESPN roster,2025
-1538,Levante,339195,Thiago Fernández,F,2004-04-03T08:00Z,,ESPN roster,2025
+1538,Levante,339195,Thiago Fernandez,D,2007-07-08T07:00Z,,ESPN roster,2025
 1538,Levante,342136,Petar Ratkov,F,2003-08-18T07:00Z,,ESPN roster,2025
 1538,Levante,346676,Etta Eyong,F,2003-10-14T07:00Z,,ESPN roster,2025
 1538,Levante,384985,Paco Cortés,F,2007-08-11T07:00Z,,ESPN roster,2025
