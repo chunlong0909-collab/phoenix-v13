@@ -2,7 +2,7 @@
   "英超": {
     "target_teams": 20,
     "competition_code": "PL",
-    "updated_at": "2026-12-01T03:03:30.226748+00:00",
+    "updated_at": "2026-12-02T03:28:25.069289+00:00",
     "teams": [
       {
         "team_id": "1044",
@@ -2287,7 +2287,7 @@
             "player_id": "204460",
             "name": "James Wright",
             "pos": "Goalkeeper",
-            "age": 21,
+            "age": 22,
             "goals": null,
             "assists": null,
             "apps": null,
@@ -11575,7 +11575,7 @@
             "player_id": "8307",
             "name": "Ibrahim Sangaré",
             "pos": "Midfield",
-            "age": 28,
+            "age": 29,
             "goals": null,
             "assists": null,
             "apps": null,
@@ -77164,7 +77164,7 @@
   "J1聯賽": {
     "target_teams": 20,
     "competition_code": "J1",
-    "updated_at": "2026-12-01T21:08:52.964437+00:00",
+    "updated_at": "2026-12-03T02:17:58.017882+00:00",
     "teams": [
       {
         "team_id": "albirex-niigata",
