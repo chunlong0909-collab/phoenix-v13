@@ -2,7 +2,7 @@
   "英超": {
     "target_teams": 20,
     "competition_code": "PL",
-    "updated_at": "2026-12-02T03:28:25.069289+00:00",
+    "updated_at": "2026-12-03T08:09:54.939264+00:00",
     "teams": [
       {
         "team_id": "1044",
@@ -14987,7 +14987,7 @@
             "player_id": "3999",
             "name": "Marcus Edwards",
             "pos": "Offence",
-            "age": 27,
+            "age": 28,
             "goals": null,
             "assists": null,
             "apps": null,
@@ -77164,7 +77164,7 @@
   "J1聯賽": {
     "target_teams": 20,
     "competition_code": "J1",
-    "updated_at": "2026-12-03T02:17:58.017882+00:00",
+    "updated_at": "2026-12-04T04:41:32.641656+00:00",
     "teams": [
       {
         "team_id": "albirex-niigata",
