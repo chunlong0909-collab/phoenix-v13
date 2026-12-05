@@ -2,7 +2,7 @@
   "英超": {
     "target_teams": 20,
     "competition_code": "PL",
-    "updated_at": "2026-12-04T21:14:21.275725+00:00",
+    "updated_at": "2026-12-05T08:23:26.047673+00:00",
     "teams": [
       {
         "team_id": "1044",
@@ -2397,7 +2397,7 @@
             "player_id": "7817",
             "name": "Ross Barkley",
             "pos": "Midfield",
-            "age": 32,
+            "age": 33,
             "goals": null,
             "assists": null,
             "apps": null,
@@ -7295,7 +7295,7 @@
             "player_id": "1836",
             "name": "Timothy Castagne",
             "pos": "Defence",
-            "age": 30,
+            "age": 31,
             "goals": null,
             "assists": null,
             "apps": null,
