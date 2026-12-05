@@ -34,7 +34,7 @@
 365,Blackburn Rovers,310324,Jayden Fevrier,F,2003-04-14T07:00Z,,ESPN roster,2025
 365,Blackburn Rovers,326075,Andri Gudjohnsen,F,2002-01-29T08:00Z,,ESPN roster,2025
 347,Cardiff City,243429,Nathan Trott,G,1998-11-21T08:00Z,,ESPN roster,2025
-347,Cardiff City,290843,Matthew Turner,G,2002-03-27T08:00Z,,ESPN roster,2025
+347,Cardiff City,290843,Matthew Turner,G,2007-06-19T07:00Z,,ESPN roster,2025
 347,Cardiff City,293346,Harry Tyrer,G,2001-12-06T08:00Z,,ESPN roster,2025
 347,Cardiff City,176266,Calum Chambers,D,1995-01-20T08:00Z,,ESPN roster,2025
 347,Cardiff City,205676,Perry Ng,D,1996-06-24T07:00Z,,ESPN roster,2025
@@ -174,7 +174,7 @@
 333,Bristol City,419791,Marley Thelwell,D,2007-12-02T08:00Z,,ESPN roster,2025
 333,Bristol City,3144163,Tomos Gibbs,D,,,ESPN roster,2025
 333,Bristol City,41011,Jason Knight,M,2001-02-13T08:00Z,,ESPN roster,2025
-333,Bristol City,112718,Joe Williams,G,1996-12-08T08:00Z,,ESPN roster,2025
+333,Bristol City,112718,Joe Williams,M,1996-12-08T08:00Z,,ESPN roster,2025
 333,Bristol City,169337,Jed Wallace,M,1994-03-26T08:00Z,,ESPN roster,2025
 333,Bristol City,236014,Scott Twine,M,1999-07-14T07:00Z,,ESPN roster,2025
 333,Bristol City,283189,Adam Randell,M,2000-10-01T07:00Z,,ESPN roster,2025
@@ -185,7 +185,6 @@
 333,Bristol City,378851,Yu Hirakawa,M,2001-01-03T08:00Z,,ESPN roster,2025
 333,Bristol City,388662,Leo Pecover,M,,,ESPN roster,2025
 333,Bristol City,418093,Daniel Ezendu,M,2009-01-07T08:00Z,,ESPN roster,2025
-333,Bristol City,420234,Louie Derrick,M,2008-04-14T07:00Z,,ESPN roster,2025
 333,Bristol City,3109745,Rhys Knight,M,,,ESPN roster,2025
 333,Bristol City,261504,Elijah Adebayo,F,1998-01-07T08:00Z,,ESPN roster,2025
 333,Bristol City,277172,Lorent Tolaj,F,2001-10-23T07:00Z,,ESPN roster,2025
@@ -259,7 +258,7 @@
 301,Luton Town,319226,Lasse Nordas,F,2002-02-10T08:00Z,,ESPN roster,2025
 301,Luton Town,324205,Millenic Alli,F,2000-02-06T08:00Z,,ESPN roster,2025
 301,Luton Town,369503,Taylan Harris,F,2005-10-30T07:00Z,,ESPN roster,2025
-391,Millwall,159449,George Evans,F,1994-12-13T08:00Z,,ESPN roster,2025
+391,Millwall,159449,George Evans,G,2005-05-16T07:00Z,,ESPN roster,2025
 391,Millwall,168747,Max Crocombe,G,1993-08-12T07:00Z,,ESPN roster,2025
 391,Millwall,192472,Joel Coleman,G,1995-09-26T07:00Z,,ESPN roster,2025
 391,Millwall,272911,Lukas Jensen,G,1999-03-18T08:00Z,,ESPN roster,2025
@@ -277,7 +276,7 @@
 391,Millwall,165266,Massimo Luongo,M,1992-09-25T07:00Z,,ESPN roster,2025
 391,Millwall,205701,Mark Sykes,M,1997-08-04T07:00Z,,ESPN roster,2025
 391,Millwall,225522,Casper de Norre,M,1997-02-07T08:00Z,,ESPN roster,2025
-391,Millwall,227438,Daniel Kelly,M,1996-05-21T07:00Z,,ESPN roster,2025
+391,Millwall,227438,Daniel Kelly,M,2005-10-03T07:00Z,,ESPN roster,2025
 391,Millwall,277559,Alfie Doughty,M,1999-12-21T08:00Z,,ESPN roster,2025
 391,Millwall,281730,Luke Cundle,M,2002-04-26T07:00Z,,ESPN roster,2025
 391,Millwall,310173,Camiel Neghli,M,2001-11-06T08:00Z,,ESPN roster,2025
@@ -356,7 +355,7 @@
 369,Middlesbrough,223454,Sam Byram,D,1993-09-16T07:00Z,,ESPN roster,2025
 369,Middlesbrough,223919,Sam Edmundson,D,1997-08-15T07:00Z,,ESPN roster,2025
 369,Middlesbrough,232311,Callum Brittain,D,1998-03-12T08:00Z,,ESPN roster,2025
-369,Middlesbrough,240589,Alfie Jones,M,1997-10-07T07:00Z,,ESPN roster,2025
+369,Middlesbrough,240589,Alfie Jones,F,1997-10-07T07:00Z,,ESPN roster,2025
 369,Middlesbrough,272281,Neto Borges,D,1996-09-13T07:00Z,,ESPN roster,2025
 369,Middlesbrough,273628,Ashley Phillips,D,2005-06-26T07:00Z,,ESPN roster,2025
 369,Middlesbrough,284035,Alex Bangura,D,1999-07-13T07:00Z,,ESPN roster,2025
@@ -384,7 +383,7 @@
 381,Norwich City,375116,Caleb Ansen,G,2005-09-18T07:00Z,,ESPN roster,2025
 381,Norwich City,206219,Jack Stacey,D,1996-04-06T08:00Z,,ESPN roster,2025
 381,Norwich City,246922,Harry Darling,D,1999-08-08T07:00Z,,ESPN roster,2025
-381,Norwich City,286667,José Córdoba,D,2001-06-03T07:00Z,,ESPN roster,2025
+381,Norwich City,286667,José Córdoba,F,1998-12-10T08:00Z,,ESPN roster,2025
 381,Norwich City,292004,Benjamin Chrisene,D,2004-01-12T08:00Z,,ESPN roster,2025
 381,Norwich City,296511,Darlin Yongwa,D,2000-09-22T07:00Z,,ESPN roster,2025
 381,Norwich City,328008,Ruairi McConville,D,2005-05-01T07:00Z,,ESPN roster,2025
@@ -740,6 +739,7 @@
 398,Sheffield United,280550,Sam McCallum,D,2000-09-02T07:00Z,,ESPN roster,2025
 398,Sheffield United,283798,Femi Seriki,D,2002-04-28T07:00Z,,ESPN roster,2025
 398,Sheffield United,290105,Mark McGuinness,D,2001-01-05T08:00Z,,ESPN roster,2025
+398,Sheffield United,398774,Harry Mcglinchey,D,2007-12-10T08:00Z,,ESPN roster,2025
 398,Sheffield United,195599,Jairo Riedewald,M,1996-09-09T07:00Z,,ESPN roster,2025
 398,Sheffield United,215790,Joe Rothwell,M,1995-01-11T08:00Z,,ESPN roster,2025
 398,Sheffield United,223453,Kalvin Phillips,M,1995-12-02T08:00Z,,ESPN roster,2025
@@ -926,7 +926,7 @@
 373,Ipswich Town,291174,Jacob Greaves,D,2000-09-12T07:00Z,,ESPN roster,2025
 373,Ipswich Town,308555,Elkan Baggott,D,2002-10-23T07:00Z,,ESPN roster,2025
 373,Ipswich Town,369482,Somtochukwu Boniface,D,2006-03-11T08:00Z,,ESPN roster,2025
-373,Ipswich Town,139744,Jack Taylor,D,2005-04-12T07:00Z,,ESPN roster,2025
+373,Ipswich Town,139744,Jack Taylor,M,1998-06-23T07:00Z,,ESPN roster,2025
 373,Ipswich Town,246825,Azor Matusiwa,M,1998-04-28T07:00Z,,ESPN roster,2025
 373,Ipswich Town,274971,Jens Cajuste,M,1999-08-10T07:00Z,,ESPN roster,2025
 373,Ipswich Town,283179,Daniel Neil,M,2001-12-13T08:00Z,,ESPN roster,2025
