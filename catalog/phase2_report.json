@@ -2,7 +2,7 @@
   "phase": 2,
   "mode": "real",
   "source_policy": "football-data.org only; explicit FT+HT; no inferred stats",
-  "updated_at": "2026-12-05T08:23:26.110402+00:00",
+  "updated_at": "2026-12-05T20:56:34.003821+00:00",
   "batch": 1,
   "leagues": {
     "英超": {
@@ -10,7 +10,7 @@
       "completed_teams": 20,
       "teams": 20,
       "matches": 940,
-      "players": 493
+      "players": 494
     },
     "西甲": {
       "target_teams": 20,
@@ -53,6 +53,6 @@
     "target_teams": 98,
     "complete_teams": 116,
     "matches": 5356,
-    "players": 2079
+    "players": 2080
   }
 }
