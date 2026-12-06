@@ -3,13 +3,13 @@
   "batch": 6,
   "mode": "real",
   "source_policy": "local checked-in J1 2024 real FT dump; no inferred HT; no inferred stats",
-  "updated_at": "2026-12-05T12:02:04.434115+00:00",
+  "updated_at": "2026-12-06T11:58:11.960702+00:00",
   "leagues": {
     "英超": {
       "teams": 20,
       "completed_teams": 20,
       "matches": 940,
-      "players": 493
+      "players": 494
     },
     "西甲": {
       "teams": 20,
@@ -45,6 +45,6 @@
   "totals": {
     "teams": 118,
     "matches": 5356,
-    "players": 2079
+    "players": 2080
   }
 }

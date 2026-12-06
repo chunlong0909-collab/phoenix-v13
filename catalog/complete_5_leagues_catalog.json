@@ -2,7 +2,7 @@
   "英超": {
     "target_teams": 20,
     "competition_code": "PL",
-    "updated_at": "2026-12-05T08:23:26.047673+00:00",
+    "updated_at": "2026-12-06T08:07:34.896169+00:00",
     "teams": [
       {
         "team_id": "1044",
@@ -11670,10 +11670,20 @@
             "assists": null,
             "apps": null,
             "source": "football-data.org"
+          },
+          {
+            "player_id": "304641",
+            "name": "Grady McDonnell",
+            "pos": null,
+            "age": 18,
+            "goals": null,
+            "assists": null,
+            "apps": null,
+            "source": "football-data.org"
           }
         ],
         "match_count": 48,
-        "player_count": 23,
+        "player_count": 24,
         "status": "complete"
       },
       {
@@ -77164,7 +77174,7 @@
   "J1聯賽": {
     "target_teams": 20,
     "competition_code": "J1",
-    "updated_at": "2026-12-05T12:02:04.342312+00:00",
+    "updated_at": "2026-12-06T11:58:11.873358+00:00",
     "teams": [
       {
         "team_id": "albirex-niigata",
