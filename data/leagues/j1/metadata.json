@@ -1,10 +1,10 @@
 {
   "league_id": "j1",
   "name_zh": "日職J1",
-  "updated_at": "2026-12-06T01:31:37.069981+00:00",
+  "updated_at": "2026-12-07T01:44:55.967669+00:00",
   "fixtures": 1066,
   "teams": 23,
-  "players": 857,
+  "players": 858,
   "corner_fixtures": 0,
   "sources": [
     "ESPN scoreboard"

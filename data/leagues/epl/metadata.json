@@ -1,10 +1,10 @@
 {
   "league_id": "epl",
   "name_zh": "英超",
-  "updated_at": "2026-12-06T01:22:43.161844+00:00",
+  "updated_at": "2026-12-07T01:36:17.943936+00:00",
   "fixtures": 1140,
   "teams": 25,
-  "players": 781,
+  "players": 780,
   "corner_fixtures": 1140,
   "sources": [
     "football-data.co.uk"
