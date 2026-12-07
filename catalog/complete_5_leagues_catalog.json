@@ -2,7 +2,7 @@
   "英超": {
     "target_teams": 20,
     "competition_code": "PL",
-    "updated_at": "2026-12-06T08:07:34.896169+00:00",
+    "updated_at": "2026-12-07T08:54:52.032269+00:00",
     "teams": [
       {
         "team_id": "1044",
@@ -11625,7 +11625,7 @@
             "player_id": "8057",
             "name": "Chris Wood",
             "pos": "Offence",
-            "age": 34,
+            "age": 35,
             "goals": null,
             "assists": null,
             "apps": null,
@@ -77174,7 +77174,7 @@
   "J1聯賽": {
     "target_teams": 20,
     "competition_code": "J1",
-    "updated_at": "2026-12-06T11:58:11.873358+00:00",
+    "updated_at": "2026-12-07T13:25:37.382867+00:00",
     "teams": [
       {
         "team_id": "albirex-niigata",
