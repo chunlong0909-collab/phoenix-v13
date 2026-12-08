@@ -2,7 +2,7 @@
   "英超": {
     "target_teams": 20,
     "competition_code": "PL",
-    "updated_at": "2026-12-07T08:54:52.032269+00:00",
+    "updated_at": "2026-12-08T02:36:08.044254+00:00",
     "teams": [
       {
         "team_id": "1044",
@@ -4831,7 +4831,7 @@
             "player_id": "56628",
             "name": "Reece James",
             "pos": "Defence",
-            "age": 26,
+            "age": 27,
             "goals": null,
             "assists": null,
             "apps": null,
