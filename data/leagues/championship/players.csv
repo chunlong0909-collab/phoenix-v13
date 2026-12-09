@@ -174,7 +174,7 @@
 333,Bristol City,419791,Marley Thelwell,D,2007-12-02T08:00Z,,ESPN roster,2025
 333,Bristol City,3144163,Tomos Gibbs,D,,,ESPN roster,2025
 333,Bristol City,41011,Jason Knight,M,2001-02-13T08:00Z,,ESPN roster,2025
-333,Bristol City,112718,Joe Williams,M,1996-12-08T08:00Z,,ESPN roster,2025
+333,Bristol City,112718,Joe Williams,D,1996-12-08T08:00Z,,ESPN roster,2025
 333,Bristol City,169337,Jed Wallace,M,1994-03-26T08:00Z,,ESPN roster,2025
 333,Bristol City,236014,Scott Twine,M,1999-07-14T07:00Z,,ESPN roster,2025
 333,Bristol City,283189,Adam Randell,M,2000-10-01T07:00Z,,ESPN roster,2025
@@ -301,7 +301,7 @@
 402,Rotherham United,116895,Sean Morrison,D,1991-01-08T08:00Z,,ESPN roster,2025
 402,Rotherham United,130603,Grant Hall,D,1991-10-29T08:00Z,,ESPN roster,2025
 402,Rotherham United,175303,Tyler Blackett,D,1994-04-02T08:00Z,,ESPN roster,2025
-402,Rotherham United,183326,Cameron Humphreys,D,1998-08-22T07:00Z,,ESPN roster,2025
+402,Rotherham United,183326,Cameron Humphreys,M,2003-10-30T08:00Z,,ESPN roster,2025
 402,Rotherham United,227709,Hakeem Odofin,D,1998-04-13T07:00Z,,ESPN roster,2025
 402,Rotherham United,259479,Cohen Bramall,D,1996-04-02T08:00Z,,ESPN roster,2025
 402,Rotherham United,277039,Peter Kioso,D,1999-08-15T07:00Z,,ESPN roster,2025
@@ -338,7 +338,7 @@
 392,Birmingham City,251853,Max Bird,M,2000-09-18T07:00Z,,ESPN roster,2025
 392,Birmingham City,256598,Paik Seung-Ho,M,1997-03-17T08:00Z,,ESPN roster,2025
 392,Birmingham City,282892,Taylor Gardner-Hickman,M,2001-12-30T08:00Z,,ESPN roster,2025
-392,Birmingham City,285048,Jhon Solis,M,1999-02-12T08:00Z,,ESPN roster,2025
+392,Birmingham City,285048,Jhon Solís,M,2004-10-03T07:00Z,,ESPN roster,2025
 392,Birmingham City,286056,Tomoki Iwata,M,1997-04-07T07:00Z,,ESPN roster,2025
 392,Birmingham City,159150,Marvin Ducksch,F,1994-03-07T08:00Z,,ESPN roster,2025
 392,Birmingham City,172019,Carlos Vicente,F,1999-04-23T07:00Z,,ESPN roster,2025
@@ -355,7 +355,7 @@
 369,Middlesbrough,223454,Sam Byram,D,1993-09-16T07:00Z,,ESPN roster,2025
 369,Middlesbrough,223919,Sam Edmundson,D,1997-08-15T07:00Z,,ESPN roster,2025
 369,Middlesbrough,232311,Callum Brittain,D,1998-03-12T08:00Z,,ESPN roster,2025
-369,Middlesbrough,240589,Alfie Jones,D,1997-10-07T07:00Z,,ESPN roster,2025
+369,Middlesbrough,240589,Alfie Jones,F,1997-10-07T07:00Z,,ESPN roster,2025
 369,Middlesbrough,272281,Neto Borges,D,1996-09-13T07:00Z,,ESPN roster,2025
 369,Middlesbrough,273628,Ashley Phillips,D,2005-06-26T07:00Z,,ESPN roster,2025
 369,Middlesbrough,284035,Alex Bangura,D,1999-07-13T07:00Z,,ESPN roster,2025
@@ -603,7 +603,7 @@
 350,Wigan Athletic,172009,Charlie Wyke,F,1992-12-06T08:00Z,,ESPN roster,2025
 350,Wigan Athletic,240158,Callum Lang,F,1998-09-08T07:00Z,,ESPN roster,2025
 350,Wigan Athletic,243550,Anthony Scully,F,1999-04-19T07:00Z,,ESPN roster,2025
-350,Wigan Athletic,308892,Luke Brennan,M,2005-02-24T08:00Z,,ESPN roster,2025
+350,Wigan Athletic,308892,Luke Brennan,F,2001-10-19T07:00Z,,ESPN roster,2025
 350,Wigan Athletic,326189,Chris Sze,F,2003-12-09T08:00Z,,ESPN roster,2025
 350,Wigan Athletic,347297,Youssef Chentouf,F,2004-02-10T08:00Z,,ESPN roster,2025
 306,Hull City,191603,Dillon Phillips,G,1995-06-11T07:00Z,,ESPN roster,2025
@@ -687,7 +687,7 @@
 394,Preston North End,5334080,Nathan Snowball,D,,,ESPN roster,2025
 394,Preston North End,173744,Brad Potts,M,1994-07-03T07:00Z,,ESPN roster,2025
 394,Preston North End,184165,Greg Docherty,M,1996-09-10T07:00Z,,ESPN roster,2025
-394,Preston North End,223046,Jordan Thompson,D,1999-04-08T07:00Z,,ESPN roster,2025
+394,Preston North End,223046,Jordan Thompson,M,1997-01-03T08:00Z,,ESPN roster,2025
 394,Preston North End,240722,Alistair McCann,M,1999-12-04T08:00Z,,ESPN roster,2025
 394,Preston North End,286120,Leo Leroy,M,2000-02-14T08:00Z,,ESPN roster,2025
 394,Preston North End,298939,Liam Gibbs,M,2002-12-16T08:00Z,,ESPN roster,2025
@@ -712,6 +712,7 @@
 334,Queens Park Rangers,301487,Dennis Cirkin,D,2002-04-06T08:00Z,,ESPN roster,2025
 334,Queens Park Rangers,325989,Amadou Salif Mbengue,D,2002-01-05T08:00Z,,ESPN roster,2025
 334,Queens Park Rangers,354937,Kealey Adamson,D,2003-03-09T08:00Z,,ESPN roster,2025
+334,Queens Park Rangers,3122027,Cory Adjetey-Brew,D,,,ESPN roster,2025
 334,Queens Park Rangers,175064,Glen Kamara,M,1995-10-28T07:00Z,,ESPN roster,2025
 334,Queens Park Rangers,261089,Ilias Chair,M,1997-10-30T08:00Z,,ESPN roster,2025
 334,Queens Park Rangers,272629,Nicolas Madsen,M,2000-03-17T08:00Z,,ESPN roster,2025
@@ -741,6 +742,7 @@
 398,Sheffield United,283798,Femi Seriki,D,2002-04-28T07:00Z,,ESPN roster,2025
 398,Sheffield United,290105,Mark McGuinness,D,2001-01-05T08:00Z,,ESPN roster,2025
 398,Sheffield United,398774,Harry Mcglinchey,D,2007-12-10T08:00Z,,ESPN roster,2025
+398,Sheffield United,5335932,Alfie Hough,D,,,ESPN roster,2025
 398,Sheffield United,195599,Jairo Riedewald,M,1996-09-09T07:00Z,,ESPN roster,2025
 398,Sheffield United,215790,Joe Rothwell,M,1995-01-11T08:00Z,,ESPN roster,2025
 398,Sheffield United,223453,Kalvin Phillips,M,1995-12-02T08:00Z,,ESPN roster,2025
@@ -1046,6 +1048,7 @@
 372,Charlton Athletic,236120,William Mannion,G,1998-05-05T07:00Z,,ESPN roster,2025
 372,Charlton Athletic,280554,Arthur Okonkwo,G,2001-09-09T07:00Z,,ESPN roster,2025
 372,Charlton Athletic,308417,Tiernan Brooks,G,2002-06-17T07:00Z,,ESPN roster,2025
+372,Charlton Athletic,3143421,Finley Woodham,G,,,ESPN roster,2025
 372,Charlton Athletic,186298,Lloyd Jones,D,1995-10-07T07:00Z,,ESPN roster,2025
 372,Charlton Athletic,192034,Amari'i Bell,D,1994-05-05T07:00Z,,ESPN roster,2025
 372,Charlton Athletic,197924,Reece Burke,D,1996-09-02T07:00Z,,ESPN roster,2025
@@ -1065,7 +1068,6 @@
 372,Charlton Athletic,261448,Oliver Skipp,M,2000-09-16T07:00Z,,ESPN roster,2025
 372,Charlton Athletic,310354,Robert Apter,M,2003-01-16T08:00Z,,ESPN roster,2025
 372,Charlton Athletic,330724,Timothy Ouma,M,2004-06-10T07:00Z,,ESPN roster,2025
-372,Charlton Athletic,396088,Kai Enslin,M,2005-10-22T07:00Z,,ESPN roster,2025
 372,Charlton Athletic,212520,Karlan Grant,F,1997-09-18T07:00Z,,ESPN roster,2025
 372,Charlton Athletic,237985,Matthew Godden,F,1991-07-29T07:00Z,,ESPN roster,2025
 372,Charlton Athletic,283196,Charlie Kelman,F,2001-11-02T08:00Z,,ESPN roster,2025

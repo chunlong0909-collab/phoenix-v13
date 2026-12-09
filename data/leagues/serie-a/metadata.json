@@ -1,10 +1,10 @@
 {
   "league_id": "serie-a",
   "name_zh": "巴甲",
-  "updated_at": "2026-12-07T01:45:41.385693+00:00",
+  "updated_at": "2026-12-09T04:37:33.884303+00:00",
   "fixtures": 1140,
   "teams": 27,
-  "players": 1256,
+  "players": 1255,
   "corner_fixtures": 0,
   "sources": [
     "ESPN scoreboard"
