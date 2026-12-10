@@ -2,7 +2,7 @@
   "英超": {
     "target_teams": 20,
     "competition_code": "PL",
-    "updated_at": "2026-12-09T11:59:44.714803+00:00",
+    "updated_at": "2026-12-10T03:36:52.217104+00:00",
     "teams": [
       {
         "team_id": "1044",
@@ -8193,7 +8193,7 @@
             "player_id": "128954",
             "name": "Jeremie Frimpong",
             "pos": "Defence",
-            "age": 25,
+            "age": 26,
             "goals": null,
             "assists": null,
             "apps": null,
@@ -77174,7 +77174,7 @@
   "J1聯賽": {
     "target_teams": 20,
     "competition_code": "J1",
-    "updated_at": "2026-12-09T16:43:46.756719+00:00",
+    "updated_at": "2026-12-10T18:12:13.460988+00:00",
     "teams": [
       {
         "team_id": "albirex-niigata",
