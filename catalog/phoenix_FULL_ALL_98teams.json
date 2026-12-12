@@ -2,7 +2,7 @@
   "英超": {
     "target_teams": 20,
     "competition_code": "PL",
-    "updated_at": "2026-12-11T15:43:43.079452+00:00",
+    "updated_at": "2026-12-12T10:00:48.876719+00:00",
     "teams": [
       {
         "team_id": "1044",
@@ -13191,7 +13191,7 @@
             "player_id": "188900",
             "name": "Oliver Scarles",
             "pos": "Defence",
-            "age": 20,
+            "age": 21,
             "goals": null,
             "assists": null,
             "apps": null,
