@@ -3,7 +3,7 @@
   "batch": 6,
   "mode": "real",
   "source_policy": "local checked-in J1 2024 real FT dump; no inferred HT; no inferred stats",
-  "updated_at": "2026-12-12T18:14:01.202985+00:00",
+  "updated_at": "2026-12-13T17:42:04.855649+00:00",
   "leagues": {
     "英超": {
       "teams": 20,
