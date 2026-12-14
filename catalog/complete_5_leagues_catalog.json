@@ -2,7 +2,7 @@
   "英超": {
     "target_teams": 20,
     "competition_code": "PL",
-    "updated_at": "2026-12-13T04:56:27.050201+00:00",
+    "updated_at": "2026-12-14T14:51:32.923070+00:00",
     "teams": [
       {
         "team_id": "1044",
@@ -15685,7 +15685,7 @@
             "player_id": "7892",
             "name": "Lukas Nmecha",
             "pos": "Offence",
-            "age": 27,
+            "age": 28,
             "goals": null,
             "assists": null,
             "apps": null,
@@ -77174,7 +77174,7 @@
   "J1聯賽": {
     "target_teams": 20,
     "competition_code": "J1",
-    "updated_at": "2026-12-13T17:42:04.682908+00:00",
+    "updated_at": "2026-12-14T19:13:48.621046+00:00",
     "teams": [
       {
         "team_id": "albirex-niigata",
