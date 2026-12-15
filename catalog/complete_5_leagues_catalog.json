@@ -2,7 +2,7 @@
   "英超": {
     "target_teams": 20,
     "competition_code": "PL",
-    "updated_at": "2026-12-14T14:51:32.923070+00:00",
+    "updated_at": "2026-12-15T14:26:36.934222+00:00",
     "teams": [
       {
         "team_id": "1044",
@@ -14029,7 +14029,7 @@
             "player_id": "172704",
             "name": "Nasser Djiga",
             "pos": "Defence",
-            "age": 23,
+            "age": 24,
             "goals": null,
             "assists": null,
             "apps": null,
@@ -77174,7 +77174,7 @@
   "J1聯賽": {
     "target_teams": 20,
     "competition_code": "J1",
-    "updated_at": "2026-12-14T19:13:48.621046+00:00",
+    "updated_at": "2026-12-15T23:09:04.655024+00:00",
     "teams": [
       {
         "team_id": "albirex-niigata",
