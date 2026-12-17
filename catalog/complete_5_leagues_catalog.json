@@ -2,7 +2,7 @@
   "英超": {
     "target_teams": 20,
     "competition_code": "PL",
-    "updated_at": "2026-12-16T08:54:21.032902+00:00",
+    "updated_at": "2026-12-17T06:31:04.197237+00:00",
     "teams": [
       {
         "team_id": "1044",
@@ -1559,7 +1559,7 @@
             "player_id": "7427",
             "name": "Martin Ødegaard",
             "pos": "Midfield",
-            "age": 27,
+            "age": 28,
             "goals": null,
             "assists": null,
             "apps": null,
@@ -4821,7 +4821,7 @@
             "player_id": "8545",
             "name": "Wesley Fofana",
             "pos": "Defence",
-            "age": 25,
+            "age": 26,
             "goals": null,
             "assists": null,
             "apps": null,
@@ -16383,7 +16383,7 @@
             "player_id": "182273",
             "name": "Noah Sadiki",
             "pos": "Midfield",
-            "age": 21,
+            "age": 22,
             "goals": null,
             "assists": null,
             "apps": null,
@@ -16403,7 +16403,7 @@
             "player_id": "286011",
             "name": "Jules Ahoka",
             "pos": "Midfield",
-            "age": 20,
+            "age": 21,
             "goals": null,
             "assists": null,
             "apps": null,
@@ -77174,7 +77174,7 @@
   "J1聯賽": {
     "target_teams": 20,
     "competition_code": "J1",
-    "updated_at": "2026-12-16T14:27:18.162882+00:00",
+    "updated_at": "2026-12-17T09:53:20.774220+00:00",
     "teams": [
       {
         "team_id": "albirex-niigata",
