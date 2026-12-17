@@ -63,6 +63,7 @@
 256,Celtic,410415,Lucas Clearie,F,,,ESPN roster,2025
 263,Aberdeen,172005,Marius Müller,G,1993-07-12T07:00Z,,ESPN roster,2025
 263,Aberdeen,321060,Daniel Klein,G,2001-03-13T08:00Z,,ESPN roster,2025
+263,Aberdeen,366769,Rodrigo Vitols,G,2007-02-20T08:00Z,,ESPN roster,2025
 263,Aberdeen,147108,Nicky Devlin,D,1993-10-17T07:00Z,,ESPN roster,2025
 263,Aberdeen,191442,Christopher Cadden,D,1996-09-19T07:00Z,,ESPN roster,2025
 263,Aberdeen,221950,Emmanuel Gyamfi,D,2004-07-23T07:00Z,,ESPN roster,2025
@@ -275,8 +276,9 @@
 259,Livingston,347283,Sam Culbert,F,2006-05-04T07:00Z,,ESPN roster,2025
 266,Motherwell,291429,Matty Connolly,G,2003-03-02T08:00Z,,ESPN roster,2025
 266,Motherwell,297800,Alex Paulsen,G,2002-07-04T07:00Z,,ESPN roster,2025
+266,Motherwell,347925,Jack Mcconnell,G,2008-06-20T07:00Z,,ESPN roster,2025
 266,Motherwell,126345,Paul McGinn,D,1990-10-22T07:00Z,,ESPN roster,2025
-266,Motherwell,139655,Dylan Williams,M,2007-11-28T08:00Z,,ESPN roster,2025
+266,Motherwell,139655,Dylan Williams,D,2003-09-13T07:00Z,,ESPN roster,2025
 266,Motherwell,186166,Jordan McGhee,D,1996-07-24T07:00Z,,ESPN roster,2025
 266,Motherwell,197372,Stephen O'Donnell,D,1992-05-11T07:00Z,,ESPN roster,2025
 266,Motherwell,240956,Johnny Koutroumbis,D,1998-03-06T08:00Z,,ESPN roster,2025
@@ -309,7 +311,7 @@
 267,St Johnstone,240727,Ross Sinclair,G,2001-05-07T07:00Z,,ESPN roster,2025
 267,St Johnstone,256417,Kyle Thomson,G,2007-01-04T08:00Z,,ESPN roster,2025
 267,St Johnstone,327188,Toby Steward,G,2005-02-12T08:00Z,,ESPN roster,2025
-267,St Johnstone,41258,Liam Smith,D,2000-02-08T08:00Z,,ESPN roster,2025
+267,St Johnstone,41258,Liam Smith,F,2003-10-28T08:00Z,,ESPN roster,2025
 267,St Johnstone,74694,Cheick Diabaté,D,2004-01-01T08:00Z,,ESPN roster,2025
 267,St Johnstone,224271,Matty Foulds,D,1998-02-01T08:00Z,,ESPN roster,2025
 267,St Johnstone,261513,Daniel Finlayson,D,2001-01-19T08:00Z,,ESPN roster,2025
@@ -351,6 +353,7 @@
 264,Dundee United,377338,Emmanuel Agyei,M,2004-11-03T08:00Z,,ESPN roster,2025
 264,Dundee United,399694,Abdoulaye Yoro,M,2006-12-12T08:00Z,,ESPN roster,2025
 264,Dundee United,408968,Cohen Leiper,M,,,ESPN roster,2025
+264,Dundee United,408973,Max Mchale,M,,,ESPN roster,2025
 264,Dundee United,241303,Mehdi Merghem,F,1997-07-19T07:00Z,,ESPN roster,2025
 264,Dundee United,297794,Jesse Randall,F,2002-08-19T07:00Z,,ESPN roster,2025
 264,Dundee United,306392,Neil Farrugia,F,1999-05-19T07:00Z,,ESPN roster,2025
@@ -390,11 +393,11 @@
 254,Falkirk,141859,Scott Bain,G,1991-11-22T08:00Z,,ESPN roster,2025
 254,Falkirk,271187,Nicky Hogarth,G,2001-07-04T07:00Z,,ESPN roster,2025
 254,Falkirk,418883,Joe Hastings,G,2009-09-20T07:00Z,,ESPN roster,2025
-254,Falkirk,107568,Liam Henderson,M,1996-04-25T07:00Z,,ESPN roster,2025
+254,Falkirk,107568,Liam Henderson,D,1996-08-23T07:00Z,,ESPN roster,2025
 254,Falkirk,168217,Coll Donaldson,D,1995-04-09T07:00Z,,ESPN roster,2025
 254,Falkirk,186054,Scott Tanser,D,1994-10-23T07:00Z,,ESPN roster,2025
-254,Falkirk,215154,Jack Mcmillan,M,1997-12-18T08:00Z,,ESPN roster,2025
-254,Falkirk,248437,Ryan Strain,F,2000-02-12T08:00Z,,ESPN roster,2025
+254,Falkirk,215154,Jack McMillan,D,1997-12-18T08:00Z,,ESPN roster,2025
+254,Falkirk,248437,Ryan Strain,D,1997-04-02T08:00Z,,ESPN roster,2025
 254,Falkirk,261457,Leon Mccann,D,2000-03-16T08:00Z,,ESPN roster,2025
 254,Falkirk,302077,Lewis Neilson,D,2003-05-15T07:00Z,,ESPN roster,2025
 254,Falkirk,322991,Connor Allan,D,2004-01-10T08:00Z,,ESPN roster,2025
@@ -406,13 +409,13 @@
 254,Falkirk,324745,Finn Yeats,M,2004-04-19T07:00Z,,ESPN roster,2025
 254,Falkirk,326507,Deniss Melniks,M,2002-09-07T07:00Z,,ESPN roster,2025
 254,Falkirk,346908,Ben Krauhaus,M,2004-10-12T07:00Z,,ESPN roster,2025
-254,Falkirk,355418,Connor Mcleod,M,2006-12-15T08:00Z,,ESPN roster,2025
+254,Falkirk,355418,Connor McLeod,M,2006-12-15T08:00Z,,ESPN roster,2025
 254,Falkirk,389686,Finley Barbrook,M,2004-12-04T08:00Z,,ESPN roster,2025
 254,Falkirk,401293,Owen Eames,M,2006-11-01T08:00Z,,ESPN roster,2025
 254,Falkirk,422217,Kalvin Bennett,M,2007-06-20T07:00Z,,ESPN roster,2025
 254,Falkirk,3102258,Leo Harris,M,,,ESPN roster,2025
 254,Falkirk,168811,Joe Gardner,F,2005-06-06T07:00Z,,ESPN roster,2025
-254,Falkirk,229761,Ethan Ross,G,1997-03-06T08:00Z,,ESPN roster,2025
+254,Falkirk,229761,Ethan Ross,F,2001-08-15T07:00Z,,ESPN roster,2025
 254,Falkirk,239331,Ross Maciver,F,1999-02-28T08:00Z,,ESPN roster,2025
 254,Falkirk,317785,Ethan Laidlaw,F,2005-01-02T08:00Z,,ESPN roster,2025
 254,Falkirk,350651,Ben Parkinson,F,2005-03-10T08:00Z,,ESPN roster,2025

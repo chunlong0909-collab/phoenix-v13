@@ -78,7 +78,7 @@
 94,Valencia,388076,Iker Córdoba,D,2005-11-11T08:00Z,,ESPN roster,2025
 94,Valencia,413671,Alex Panach,D,2006-01-18T08:00Z,,ESPN roster,2025
 94,Valencia,3124770,Rodrigo Gamón Martín,D,,,ESPN roster,2025
-94,Valencia,16340,Javier Guerra,D,2004-04-06T07:00Z,,ESPN roster,2025
+94,Valencia,16340,Javi Guerra,M,2003-05-13T07:00Z,,ESPN roster,2025
 94,Valencia,212185,Guido Rodríguez,M,1994-04-12T07:00Z,,ESPN roster,2025
 94,Valencia,231603,Pepelu,M,1998-08-11T07:00Z,,ESPN roster,2025
 94,Valencia,232803,Aliou Dieng,M,1997-10-16T07:00Z,,ESPN roster,2025
@@ -87,6 +87,7 @@
 94,Valencia,360096,Ryunosuke Sato,M,2006-10-16T07:00Z,,ESPN roster,2025
 94,Valencia,419048,Aaron Mayol,M,2008-03-04T08:00Z,,ESPN roster,2025
 94,Valencia,3124771,Jaume Durá I Soler,M,,,ESPN roster,2025
+94,Valencia,3136427,Hugo Guijarro Parreño,M,,,ESPN roster,2025
 94,Valencia,211770,Umar Sadiq,F,1997-02-02T08:00Z,,ESPN roster,2025
 94,Valencia,226140,Sergi Canós,F,1997-02-02T08:00Z,,ESPN roster,2025
 94,Valencia,231618,Arnaut Danjuma,F,1997-01-31T08:00Z,,ESPN roster,2025
@@ -167,7 +168,7 @@
 102,Villarreal,331047,Ilias Akhomach,F,2004-04-16T07:00Z,,ESPN roster,2025
 102,Villarreal,371619,Joselillo,F,2007-02-25T08:00Z,,ESPN roster,2025
 102,Villarreal,395577,Albert García,F,2004-12-31T08:00Z,,ESPN roster,2025
-102,Villarreal,3101324,Nizar El Jmili Ben Hamou,F,,,ESPN roster,2025
+102,Villarreal,3101324,Nizar El Jmili,F,,,ESPN roster,2025
 86,Real Madrid,84349,Javier Navarro,G,2007-01-25T08:00Z,,ESPN roster,2025
 86,Real Madrid,134283,Thibaut Courtois,G,1992-05-11T07:00Z,,ESPN roster,2025
 86,Real Madrid,257237,Andriy Lunin,G,1999-02-11T08:00Z,,ESPN roster,2025
@@ -181,7 +182,7 @@
 86,Real Madrid,251634,Ibrahima Konaté,D,1999-05-25T07:00Z,,ESPN roster,2025
 86,Real Madrid,259910,Marc Cucurella,D,1998-07-22T07:00Z,,ESPN roster,2025
 86,Real Madrid,310637,Álvaro Carreras,D,2003-03-23T08:00Z,,ESPN roster,2025
-86,Real Madrid,330352,Mario Rivas,F,2000-03-27T08:00Z,,ESPN roster,2025
+86,Real Madrid,330352,Mario Rivas,D,2007-03-16T07:00Z,,ESPN roster,2025
 86,Real Madrid,356000,Dean Huijsen,D,2005-04-14T07:00Z,,ESPN roster,2025
 86,Real Madrid,388338,Raúl Asencio,D,2003-02-13T08:00Z,,ESPN roster,2025
 86,Real Madrid,388339,Joan Martínez,D,2007-08-20T07:00Z,,ESPN roster,2025
@@ -196,7 +197,6 @@
 86,Real Madrid,409019,Thiago Pitarch,M,2007-08-03T07:00Z,,ESPN roster,2025
 86,Real Madrid,409318,Sergio Martínez,M,2007-05-15T07:00Z,,ESPN roster,2025
 86,Real Madrid,415478,Jorge Cestero,M,2006-03-24T08:00Z,,ESPN roster,2025
-86,Real Madrid,3117407,Alexis Ciria,M,,,ESPN roster,2025
 86,Real Madrid,231388,Kylian Mbappé,F,1998-12-20T08:00Z,,ESPN roster,2025
 86,Real Madrid,252107,Vinícius Júnior,F,2000-07-12T07:00Z,,ESPN roster,2025
 86,Real Madrid,267804,Rodrygo,F,2001-01-09T08:00Z,,ESPN roster,2025
@@ -204,6 +204,7 @@
 86,Real Madrid,376422,Daniel Yañez,F,2007-03-28T07:00Z,,ESPN roster,2025
 86,Real Madrid,380286,Carlos Espí,F,2005-07-24T07:00Z,,ESPN roster,2025
 86,Real Madrid,402479,Yan Diomande,F,2006-11-14T08:00Z,,ESPN roster,2025
+86,Real Madrid,3117407,Alexis Ciria,F,,,ESPN roster,2025
 84,Mallorca,32501,Iván Cuéllar,G,1984-05-27T07:00Z,,ESPN roster,2025
 84,Mallorca,296406,Lucas Bergstrom,G,2002-09-05T07:00Z,,ESPN roster,2025
 84,Mallorca,300274,Nil Torreguitart,G,2001-09-21T07:00Z,,ESPN roster,2025
@@ -363,7 +364,7 @@
 6832,Almería,287477,Dion Lopy,M,2002-02-02T08:00Z,,ESPN roster,2025
 6832,Almería,307917,Sergio Arribas,M,2001-09-30T07:00Z,,ESPN roster,2025
 6832,Almería,338888,Marcos Peña,M,2005-01-22T08:00Z,,ESPN roster,2025
-6832,Almería,41549,Ibrahima Koné,F,1999-06-16T07:00Z,,ESPN roster,2025
+6832,Almería,41549,Ibrahim Kone,M,2002-01-21T08:00Z,,ESPN roster,2025
 6832,Almería,97026,Marko Milovanovic,F,2003-08-04T07:00Z,,ESPN roster,2025
 6832,Almería,175010,Léo Baptistão,F,1992-08-26T07:00Z,,ESPN roster,2025
 6832,Almería,193130,Adri Embarba,F,1992-05-07T07:00Z,,ESPN roster,2025
@@ -375,12 +376,13 @@
 89,Real Sociedad,217319,Álex Remiro,G,1995-03-24T08:00Z,,ESPN roster,2025
 89,Real Sociedad,312011,Unai Marrero,G,2001-10-09T07:00Z,,ESPN roster,2025
 89,Real Sociedad,368327,Aitor Fraga,G,2003-03-12T08:00Z,,ESPN roster,2025
+89,Real Sociedad,409481,Theo Folgado,G,2005-01-27T08:00Z,,ESPN roster,2025
 89,Real Sociedad,235693,Igor Zubeldia,D,1997-03-30T08:00Z,,ESPN roster,2025
 89,Real Sociedad,236156,Álvaro Odriozola,D,1995-12-14T08:00Z,,ESPN roster,2025
 89,Real Sociedad,283891,Aihen Muñoz,D,1997-08-16T07:00Z,,ESPN roster,2025
 89,Real Sociedad,297359,Jon Pacheco,D,2001-01-08T08:00Z,,ESPN roster,2025
 89,Real Sociedad,318063,Jon Aramburu,D,2002-07-23T07:00Z,,ESPN roster,2025
-89,Real Sociedad,355433,Mamadou Sarr,F,2005-08-29T07:00Z,,ESPN roster,2025
+89,Real Sociedad,355433,Mamadou Sarr,D,2005-08-29T07:00Z,,ESPN roster,2025
 89,Real Sociedad,360178,Kazunari Kita,D,2005-09-16T07:00Z,,ESPN roster,2025
 89,Real Sociedad,363039,Héctor Fort,D,2006-08-02T07:00Z,,ESPN roster,2025
 89,Real Sociedad,366885,Jon Martín,D,2006-04-23T07:00Z,,ESPN roster,2025
@@ -507,7 +509,7 @@
 243,Sevilla,375514,Miguel Sierra,F,2004-07-14T07:00Z,,ESPN roster,2025
 243,Sevilla,3131879,Manuel Ángel Castillo Rodríguez,F,,,ESPN roster,2025
 243,Sevilla,5334099,Marc Scuri Martí,F,,,ESPN roster,2025
-243,Sevilla,5335050,Adrián Francisco Pérez Monreal,F,,,ESPN roster,2025
+243,Sevilla,5335050,Adrián Pérez,F,,,ESPN roster,2025
 2922,Getafe,196339,David Soria,G,1993-04-04T08:00Z,,ESPN roster,2025
 2922,Getafe,344245,Jirí Letácek,G,1999-01-09T08:00Z,,ESPN roster,2025
 2922,Getafe,388898,Diego Ferrer,G,2007-04-17T07:00Z,,ESPN roster,2025
@@ -562,7 +564,7 @@
 1068,Atlético Madrid,3117200,Romeo Hueso Moya,D,,,ESPN roster,2025
 1068,Atlético Madrid,74630,Rodrigo Mendoza,M,2005-03-15T08:00Z,,ESPN roster,2025
 1068,Atlético Madrid,140791,Koke,M,1992-01-08T08:00Z,,ESPN roster,2025
-1068,Atlético Madrid,184757,Jorge Castillo,M,2006-05-23T07:00Z,,ESPN roster,2025
+1068,Atlético Madrid,184757,Jorge Castillo,D,2006-03-26T08:00Z,,ESPN roster,2025
 1068,Atlético Madrid,206474,Marcos Llorente,M,1995-01-30T08:00Z,,ESPN roster,2025
 1068,Atlético Madrid,274197,Lee Kang-In,M,2001-02-19T08:00Z,,ESPN roster,2025
 1068,Atlético Madrid,274911,Morten Hjulmand,M,1999-06-25T07:00Z,,ESPN roster,2025
@@ -576,6 +578,7 @@
 1068,Atlético Madrid,277206,Julián Álvarez,F,2000-01-31T08:00Z,,ESPN roster,2025
 1068,Atlético Madrid,323838,Giuliano Simeone,F,2002-12-18T08:00Z,,ESPN roster,2025
 1068,Atlético Madrid,328289,Arnau Ortiz,F,2001-10-29T08:00Z,,ESPN roster,2025
+1068,Atlético Madrid,389455,Marc Domenech,F,2006-12-01T08:00Z,,ESPN roster,2025
 1068,Atlético Madrid,421996,Miguel Cubo,F,2008-02-08T08:00Z,,ESPN roster,2025
 83,Barcelona,131634,Wojciech Szczesny,G,1990-04-18T07:00Z,,ESPN roster,2025
 83,Barcelona,187946,Dominik Livakovic,G,1995-01-09T08:00Z,,ESPN roster,2025
@@ -814,7 +817,7 @@
 92,Real Oviedo,200964,Aarón Escandell,G,1995-09-27T07:00Z,,ESPN roster,2025
 92,Real Oviedo,285799,Horatiu Moldovan,G,1998-01-20T08:00Z,,ESPN roster,2025
 92,Real Oviedo,331457,Miguel Narváez,G,2002-04-29T07:00Z,,ESPN roster,2025
-92,Real Oviedo,113471,Diego Espinosa,D,2004-07-02T07:00Z,,ESPN roster,2025
+92,Real Oviedo,113471,Diego Espinosa,F,2003-01-24T08:00Z,,ESPN roster,2025
 92,Real Oviedo,123743,Dani Calvo,D,1994-04-01T08:00Z,,ESPN roster,2025
 92,Real Oviedo,192796,David Costas,D,1995-03-26T08:00Z,,ESPN roster,2025
 92,Real Oviedo,212342,Eric Bailly,D,1994-04-12T07:00Z,,ESPN roster,2025
@@ -842,7 +845,7 @@
 92,Real Oviedo,301265,Lamine Gueye,F,2004-09-15T07:00Z,,ESPN roster,2025
 92,Real Oviedo,302628,Thiago Borbas,F,2002-04-07T08:00Z,,ESPN roster,2025
 92,Real Oviedo,304332,Ilyas Chaira,F,2001-02-02T08:00Z,,ESPN roster,2025
-92,Real Oviedo,339195,Thiago Fernández,F,2004-04-03T08:00Z,,ESPN roster,2025
+92,Real Oviedo,339195,Thiago Fernández,F,2007-01-23T08:00Z,,ESPN roster,2025
 92,Real Oviedo,343629,Alex Fores,F,2001-04-12T07:00Z,,ESPN roster,2025
 1538,Levante,141438,Mathew Ryan,G,1992-04-08T07:00Z,,ESPN roster,2025
 1538,Levante,316040,Pablo Cuñat,G,2002-04-28T07:00Z,,ESPN roster,2025
@@ -869,7 +872,7 @@
 1538,Levante,3129042,Manel Usedo Domingo,M,,,ESPN roster,2025
 1538,Levante,3129045,Alberto Calatrava Ragull,M,,,ESPN roster,2025
 1538,Levante,311054,Iván Romero,F,2001-04-10T07:00Z,,ESPN roster,2025
-1538,Levante,339195,Thiago Fernández,F,2004-04-03T08:00Z,,ESPN roster,2025
+1538,Levante,339195,Thiago Fernández,F,2007-01-23T08:00Z,,ESPN roster,2025
 1538,Levante,342136,Petar Ratkov,F,2003-08-18T07:00Z,,ESPN roster,2025
 1538,Levante,346676,Etta Eyong,F,2003-10-14T07:00Z,,ESPN roster,2025
 1538,Levante,384985,Paco Cortés,F,2007-08-11T07:00Z,,ESPN roster,2025

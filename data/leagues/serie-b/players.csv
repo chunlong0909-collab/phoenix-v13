@@ -473,7 +473,7 @@
 6270,Juventude,421915,Lucca Amaro,F,2007-02-05T08:00Z,,ESPN roster,2025
 6270,Juventude,421916,Nathan,F,2009-07-29T07:00Z,,ESPN roster,2025
 10281,Botafogo-SP,234790,Jordan,G,1998-02-06T08:00Z,,ESPN roster,2025
-10281,Botafogo-SP,234906,Victor Souza,G,1992-08-31T07:00Z,,ESPN roster,2025
+10281,Botafogo-SP,234906,Victor Souza,D,2001-04-06T07:00Z,,ESPN roster,2025
 10281,Botafogo-SP,377568,Brenno Faro Klippel,G,2003-02-17T08:00Z,,ESPN roster,2025
 10281,Botafogo-SP,399743,Adriano Vasconcelos Da Silva Júnio,G,2006-03-16T08:00Z,,ESPN roster,2025
 10281,Botafogo-SP,186512,Wallace,D,1994-10-14T07:00Z,,ESPN roster,2025
@@ -704,7 +704,7 @@
 3459,Ponte Preta,379465,Vinicius,G,2003-02-18T08:00Z,,ESPN roster,2025
 3459,Ponte Preta,5331960,José Luiz Rodrigues,G,,,ESPN roster,2025
 3459,Ponte Preta,186950,Danilo Barcelos,D,1991-08-17T07:00Z,,ESPN roster,2025
-3459,Ponte Preta,198597,Cunha,D,1994-06-24T07:00Z,,ESPN roster,2025
+3459,Ponte Preta,198597,Lucas Cunha,D,1997-01-23T08:00Z,,ESPN roster,2025
 3459,Ponte Preta,338622,Jonathan,D,2002-10-26T07:00Z,,ESPN roster,2025
 3459,Ponte Preta,342580,Gabriel Caran,D,1998-09-28T07:00Z,,ESPN roster,2025
 3459,Ponte Preta,345495,Kevyson,D,2004-03-29T08:00Z,,ESPN roster,2025
@@ -976,13 +976,13 @@
 15424,Paysandu,205011,Leandro Vilela,M,1995-06-29T07:00Z,,ESPN roster,2025
 15424,Paysandu,206954,Anderson Leite,M,1993-05-04T07:00Z,,ESPN roster,2025
 15424,Paysandu,220632,Matheus Vargas,M,1996-06-18T07:00Z,,ESPN roster,2025
-15424,Paysandu,301675,Pedro Delvalle,F,1994-01-06T08:00Z,,ESPN roster,2025
+15424,Paysandu,301675,Pedro Delvalle,M,1994-01-06T08:00Z,,ESPN roster,2025
 15424,Paysandu,318156,André,M,2000-04-07T07:00Z,,ESPN roster,2025
 15424,Paysandu,330998,Ramon Vinicius Dos Santos,M,2000-05-13T07:00Z,,ESPN roster,2025
 15424,Paysandu,357369,Gustavo Nicola,M,1998-10-27T08:00Z,,ESPN roster,2025
 15424,Paysandu,400946,Kaua Hinkel,M,2006-08-24T07:00Z,,ESPN roster,2025
 15424,Paysandu,404903,Pedro Henrique Goncalves Da Silva,M,2007-11-07T08:00Z,,ESPN roster,2025
-15424,Paysandu,404905,Settimio Arthur Monteiro,F,2005-01-26T08:00Z,,ESPN roster,2025
+15424,Paysandu,404905,Settimio Arthur Monteiro,M,2005-01-26T08:00Z,,ESPN roster,2025
 15424,Paysandu,405304,Wendel Júnior,M,1997-06-27T07:00Z,,ESPN roster,2025
 15424,Paysandu,411592,Carlos Eduardo,M,2001-04-30T07:00Z,,ESPN roster,2025
 15424,Paysandu,415068,Henrique Salomoni,M,2005-05-05T07:00Z,,ESPN roster,2025
@@ -1053,7 +1053,7 @@
 3395,Goiás,216847,Thiago Rodrigues,G,1988-10-20T07:00Z,,ESPN roster,2025
 3395,Goiás,335911,Ezequiel,G,2003-06-13T07:00Z,,ESPN roster,2025
 3395,Goiás,405590,Murillo Carvalho Victorio,G,2006-10-10T07:00Z,,ESPN roster,2025
-3395,Goiás,198784,Rodrigo,D,1992-12-26T08:00Z,,ESPN roster,2025
+3395,Goiás,198784,Rodrigo Alves,F,1995-09-10T07:00Z,,ESPN roster,2025
 3395,Goiás,201807,Ramon Menezes,D,1995-05-03T07:00Z,,ESPN roster,2025
 3395,Goiás,218909,Luiz Felipe,D,1993-09-09T07:00Z,,ESPN roster,2025
 3395,Goiás,236729,Nicolas,D,1997-02-24T08:00Z,,ESPN roster,2025
@@ -1079,7 +1079,7 @@
 3395,Goiás,421930,Hygor,M,2009-02-15T08:00Z,,ESPN roster,2025
 3395,Goiás,131075,Anselmo Ramon,F,1988-06-23T07:00Z,,ESPN roster,2025
 3395,Goiás,285058,Felipe Clemente,F,1999-06-17T07:00Z,,ESPN roster,2025
-3395,Goiás,301191,Pedrinho,F,1996-12-19T08:00Z,,ESPN roster,2025
+3395,Goiás,301191,Pedrinho,F,2004-03-23T08:00Z,,ESPN roster,2025
 3395,Goiás,302923,Esli Garcia,F,2000-07-14T07:00Z,,ESPN roster,2025
 3395,Goiás,338970,Cadu,F,2004-05-24T07:00Z,,ESPN roster,2025
 3395,Goiás,361503,Halerrandrio,F,2006-07-08T07:00Z,,ESPN roster,2025
@@ -1303,12 +1303,12 @@
 4806,Volta Redonda,357310,Lyncon,D,2005-05-07T07:00Z,,ESPN roster,2025
 4806,Volta Redonda,367088,Caio Roque,D,2002-01-09T08:00Z,,ESPN roster,2025
 4806,Volta Redonda,159754,Dener,M,1992-03-13T08:00Z,,ESPN roster,2025
-4806,Volta Redonda,187128,Thallyson,D,1991-12-01T08:00Z,,ESPN roster,2025
+4806,Volta Redonda,187128,Thallyson,M,1996-03-24T08:00Z,,ESPN roster,2025
 4806,Volta Redonda,216243,Bruno Barra,M,1986-04-11T08:00Z,,ESPN roster,2025
 4806,Volta Redonda,234142,Henrique Sanchotene Silva,M,1994-08-13T07:00Z,,ESPN roster,2025
 4806,Volta Redonda,260772,Patrick Machado,M,1998-11-23T08:00Z,,ESPN roster,2025
 4806,Volta Redonda,297077,Daniel Cabral,M,2002-05-14T07:00Z,,ESPN roster,2025
-4806,Volta Redonda,298951,Igor Maduro De Oliveira,M,2001-03-03T08:00Z,,ESPN roster,2025
+4806,Volta Redonda,298951,Igor,D,1998-04-20T07:00Z,,ESPN roster,2025
 4806,Volta Redonda,301608,André Luiz,M,1995-08-22T07:00Z,,ESPN roster,2025
 4806,Volta Redonda,301621,Chayene,M,1990-09-29T07:00Z,,ESPN roster,2025
 4806,Volta Redonda,303594,Adson,M,2000-05-24T07:00Z,,ESPN roster,2025
@@ -1342,7 +1342,7 @@
 17313,Cuiabá,423664,Luiz Diogo Da Silva,G,,,ESPN roster,2025
 17313,Cuiabá,231850,Joao Basso,D,1997-01-13T08:00Z,,ESPN roster,2025
 17313,Cuiabá,290099,Vitor Mendes,D,1999-02-13T08:00Z,,ESPN roster,2025
-17313,Cuiabá,298951,Igor Maduro De Oliveira,M,2001-03-03T08:00Z,,ESPN roster,2025
+17313,Cuiabá,298951,Igor,D,1998-04-20T07:00Z,,ESPN roster,2025
 17313,Cuiabá,381445,Eric,D,2000-08-07T07:00Z,,ESPN roster,2025
 17313,Cuiabá,382997,Luisão,D,2005-07-17T07:00Z,,ESPN roster,2025
 17313,Cuiabá,382998,Marcelo Henrique,D,2005-03-01T08:00Z,,ESPN roster,2025

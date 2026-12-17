@@ -1,10 +1,10 @@
 {
   "league_id": "eredivisie",
   "name_zh": "荷甲",
-  "updated_at": "2026-12-09T04:36:22.169423+00:00",
+  "updated_at": "2026-12-17T23:25:30.939234+00:00",
   "fixtures": 918,
   "teams": 24,
-  "players": 747,
+  "players": 756,
   "corner_fixtures": 918,
   "sources": [
     "football-data.co.uk"

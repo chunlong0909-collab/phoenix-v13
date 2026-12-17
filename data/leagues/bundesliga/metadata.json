@@ -1,10 +1,10 @@
 {
   "league_id": "bundesliga",
   "name_zh": "德甲",
-  "updated_at": "2026-12-09T04:35:52.112363+00:00",
+  "updated_at": "2026-12-17T23:25:00.164714+00:00",
   "fixtures": 918,
   "teams": 23,
-  "players": 710,
+  "players": 711,
   "corner_fixtures": 917,
   "sources": [
     "football-data.co.uk"

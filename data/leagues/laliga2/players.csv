@@ -44,7 +44,7 @@
 9322,Villarreal B,368878,Pau Navarro,D,2005-04-25T07:00Z,,ESPN roster,2025
 9322,Villarreal B,384543,Alejandro Alcira Marco,D,2004-01-24T08:00Z,,ESPN roster,2025
 9322,Villarreal B,384545,Kevin Jesús Martel González,D,2005-01-23T08:00Z,,ESPN roster,2025
-9322,Villarreal B,195785,Víctor Moreno,M,2005-09-30T07:00Z,,ESPN roster,2025
+9322,Villarreal B,195785,Victor Moreno,D,1994-10-23T07:00Z,,ESPN roster,2025
 9322,Villarreal B,230894,Javi Ontiveros,M,1997-09-09T07:00Z,,ESPN roster,2025
 9322,Villarreal B,243580,Jordi Ortega,M,2003-02-23T08:00Z,,ESPN roster,2025
 9322,Villarreal B,297365,Aitor Gelardo,M,2002-06-26T07:00Z,,ESPN roster,2025
@@ -97,7 +97,7 @@
 1538,Levante,265987,Alfonso Pastor,G,2000-10-04T07:00Z,,ESPN roster,2025
 1538,Levante,340744,Alejandro Primo,G,2004-07-10T07:00Z,,ESPN roster,2025
 1538,Levante,153442,Ignasi Miquel,D,1992-09-28T07:00Z,,ESPN roster,2025
-1538,Levante,214383,Manuel Sánchez,D,1996-03-24T08:00Z,,ESPN roster,2025
+1538,Levante,214383,Manuel Sánchez,M,2006-02-06T08:00Z,,ESPN roster,2025
 1538,Levante,231214,Unai Elgezabel,D,1993-04-25T07:00Z,,ESPN roster,2025
 1538,Levante,264488,Diego Pampín,D,2000-03-15T08:00Z,,ESPN roster,2025
 1538,Levante,276841,Adrián de la Fuente,D,1999-02-26T08:00Z,,ESPN roster,2025
@@ -289,13 +289,14 @@
 245,Tenerife,5335306,Joel Pérez Ramirez,D,,,ESPN roster,2025
 245,Tenerife,102805,Jesús Álvarez,M,1999-11-17T08:00Z,,ESPN roster,2025
 245,Tenerife,185866,Juanjo,M,2000-03-22T08:00Z,,ESPN roster,2025
-245,Tenerife,195785,Víctor Moreno,M,2005-09-30T07:00Z,,ESPN roster,2025
+245,Tenerife,195785,Victor Moreno,D,1994-10-23T07:00Z,,ESPN roster,2025
 245,Tenerife,220073,Mauro Pittón,M,1994-08-08T07:00Z,,ESPN roster,2025
 245,Tenerife,231574,Nacho Gil,M,1995-09-09T07:00Z,,ESPN roster,2025
 245,Tenerife,311533,Martin Pecar,M,2002-07-05T07:00Z,,ESPN roster,2025
 245,Tenerife,363722,Anes Krdzalic,M,2004-08-28T07:00Z,,ESPN roster,2025
 245,Tenerife,384650,Daniel Fernández,M,2008-01-26T08:00Z,,ESPN roster,2025
 245,Tenerife,412263,Fabricio,M,1998-01-27T08:00Z,,ESPN roster,2025
+245,Tenerife,5336690,Yerover Gómez Vera,M,,,ESPN roster,2025
 245,Tenerife,222379,Gerard Valentín,F,1993-07-28T07:00Z,,ESPN roster,2025
 245,Tenerife,276634,Enric Gallego,F,1986-09-12T07:00Z,,ESPN roster,2025
 245,Tenerife,279899,Jesús De Miguel,F,1996-09-21T07:00Z,,ESPN roster,2025
@@ -373,7 +374,7 @@
 12597,Burgos,3127900,Pablo Sagredo García,F,,,ESPN roster,2025
 3747,Granada,153481,Raúl Lizoain,G,1991-01-27T08:00Z,,ESPN roster,2025
 3747,Granada,185100,Alberto Flores,G,2003-11-10T08:00Z,,ESPN roster,2025
-3747,Granada,392986,Iker Garcia,M,2003-06-13T07:00Z,,ESPN roster,2025
+3747,Granada,392986,Íker García,G,2006-04-02T08:00Z,,ESPN roster,2025
 3747,Granada,173611,Sergio López,D,1999-04-08T07:00Z,,ESPN roster,2025
 3747,Granada,220716,Benedikt Gimber,D,1997-02-19T08:00Z,,ESPN roster,2025
 3747,Granada,264488,Diego Pampín,D,2000-03-15T08:00Z,,ESPN roster,2025
@@ -383,6 +384,7 @@
 3747,Granada,356227,Diego Hormigo,D,2003-04-16T07:00Z,,ESPN roster,2025
 3747,Granada,412251,Juanjo,D,2007-01-28T08:00Z,,ESPN roster,2025
 3747,Granada,423021,Bourama Dembelé,D,2008-04-25T07:00Z,,ESPN roster,2025
+3747,Granada,3094407,Pablo Jimenez Valverde,D,,,ESPN roster,2025
 3747,Granada,3128636,Ángelo García Hidalgo,D,,,ESPN roster,2025
 3747,Granada,186181,Gerard Gumbau,M,1994-12-18T08:00Z,,ESPN roster,2025
 3747,Granada,214317,Rubén Alcaraz,M,1991-05-01T07:00Z,,ESPN roster,2025
@@ -525,7 +527,7 @@
 87,Racing Santander,358285,Mario García,D,2003-10-02T07:00Z,,ESPN roster,2025
 87,Racing Santander,393944,Aitor Crespo,D,2005-09-17T07:00Z,,ESPN roster,2025
 87,Racing Santander,421199,Carlos Sánchez,D,2005-04-19T07:00Z,,ESPN roster,2025
-87,Racing Santander,150191,Diego Fuentes,D,1998-06-20T07:00Z,,ESPN roster,2025
+87,Racing Santander,150191,Diego Fuentes,M,2003-09-01T07:00Z,,ESPN roster,2025
 87,Racing Santander,279699,Íñigo Sainz,M,1998-06-16T07:00Z,,ESPN roster,2025
 87,Racing Santander,320768,Aritz Aldasoro,M,1999-06-05T07:00Z,,ESPN roster,2025
 87,Racing Santander,341736,Gustavo Puerta,M,2003-07-23T07:00Z,,ESPN roster,2025
@@ -729,7 +731,7 @@
 3751,Elche,367430,Álvaro Núñez,D,2000-07-07T07:00Z,,ESPN roster,2025
 3751,Elche,395620,Albert Niculaesei,D,2008-03-26T07:00Z,,ESPN roster,2025
 3751,Elche,397494,Nico Salvador,D,2005-08-30T07:00Z,,ESPN roster,2025
-3751,Elche,57149,Nicolás Castro,M,2000-11-01T08:00Z,,ESPN roster,2025
+3751,Elche,57149,Nicolás Castro,M,1990-05-11T07:00Z,,ESPN roster,2025
 3751,Elche,74630,Rodrigo Mendoza,M,2005-03-15T08:00Z,,ESPN roster,2025
 3751,Elche,108107,Nicolás Fernández,M,2000-01-11T08:00Z,,ESPN roster,2025
 3751,Elche,214330,Josan,M,1989-12-03T08:00Z,,ESPN roster,2025
@@ -777,7 +779,7 @@
 8448,Racing Ferrol,264220,Christian Borrego,F,1996-10-05T07:00Z,,ESPN roster,2025
 8448,Racing Ferrol,270610,Eneko Jauregui,F,1996-07-13T07:00Z,,ESPN roster,2025
 8448,Racing Ferrol,325005,Naim García,F,2002-06-11T07:00Z,,ESPN roster,2025
-88,Espanyol,153715,Fernando Pacheco,G,1992-05-18T07:00Z,,ESPN roster,2025
+88,Espanyol,153715,Fernando Pacheco,F,1999-06-26T07:00Z,,ESPN roster,2025
 88,Espanyol,297362,Joan García,G,2001-05-04T07:00Z,,ESPN roster,2025
 88,Espanyol,307419,Ángel Fortuño,G,2001-10-05T07:00Z,,ESPN roster,2025
 88,Espanyol,381681,Llorenç Serred,G,2005-09-04T07:00Z,,ESPN roster,2025
@@ -867,7 +869,7 @@
 11121,AD Alcorcón,131771,Pedro Mosquera,M,1988-04-21T07:00Z,,ESPN roster,2025
 11121,AD Alcorcón,149752,Juan Manuel Bravo,M,1998-02-10T08:00Z,,ESPN roster,2025
 11121,AD Alcorcón,155580,Fede Vico,M,1994-07-04T07:00Z,,ESPN roster,2025
-11121,AD Alcorcón,160264,Israel Garcia,D,1998-04-30T07:00Z,,ESPN roster,2025
+11121,AD Alcorcón,160264,Israel García,M,2004-01-29T08:00Z,,ESPN roster,2025
 11121,AD Alcorcón,174820,Javi Pérez,M,1995-08-14T07:00Z,,ESPN roster,2025
 11121,AD Alcorcón,182653,Javi Lara,M,1985-12-04T08:00Z,,ESPN roster,2025
 11121,AD Alcorcón,242441,Yan Eteki,M,1997-08-26T07:00Z,,ESPN roster,2025
@@ -1036,7 +1038,7 @@
 6832,Almería,376425,Quim Junyent,M,2007-03-25T07:00Z,,ESPN roster,2025
 6832,Almería,389437,Stefan Dzodic,M,2005-03-15T08:00Z,,ESPN roster,2025
 6832,Almería,396775,Kassoum Koné,M,1996-12-22T08:00Z,,ESPN roster,2025
-6832,Almería,41549,Ibrahima Koné,F,1999-06-16T07:00Z,,ESPN roster,2025
+6832,Almería,41549,Ibrahim Kone,M,2002-01-21T08:00Z,,ESPN roster,2025
 6832,Almería,175010,Léo Baptistão,F,1992-08-26T07:00Z,,ESPN roster,2025
 6832,Almería,193130,Adri Embarba,F,1992-05-07T07:00Z,,ESPN roster,2025
 6832,Almería,277717,Miguel de la Fuente,F,1999-09-03T07:00Z,,ESPN roster,2025
@@ -1074,7 +1076,7 @@
 5404,Ceuta,213068,Anuar,M,1995-01-15T08:00Z,,ESPN roster,2025
 5404,Ceuta,250658,Kuki Zalazar,M,1998-05-05T07:00Z,,ESPN roster,2025
 5404,Ceuta,276645,Cedric Teguia,M,2001-10-01T07:00Z,,ESPN roster,2025
-5404,Ceuta,279875,Alejandro Camacho,F,2008-07-24T07:00Z,,ESPN roster,2025
+5404,Ceuta,279875,Alejandro Camacho,M,1998-01-31T08:00Z,,ESPN roster,2025
 5404,Ceuta,300952,Alejandro Meléndez,M,1999-05-13T07:00Z,,ESPN roster,2025
 5404,Ceuta,311104,Edgar Sevikyan,M,2001-08-08T07:00Z,,ESPN roster,2025
 5404,Ceuta,354788,Joaquín Felipe González Rodríguez,M,2000-10-14T07:00Z,,ESPN roster,2025

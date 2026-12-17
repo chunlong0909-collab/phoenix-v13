@@ -11,6 +11,7 @@
 152,FC Twente,358436,Michal Rosiak,D,2005-10-12T07:00Z,,ESPN roster,2025
 152,FC Twente,371984,Krzysztof Kurowski,D,2006-08-29T07:00Z,,ESPN roster,2025
 152,FC Twente,399213,Ruud Nijstad,D,2008-01-17T08:00Z,,ESPN roster,2025
+152,FC Twente,415042,Bjorn Titulaer,D,2008-08-13T07:00Z,,ESPN roster,2025
 152,FC Twente,3134323,Jip Meilink,D,,,ESPN roster,2025
 152,FC Twente,277315,Thomas van den Belt,M,2001-06-18T07:00Z,,ESPN roster,2025
 152,FC Twente,290517,Ramiz Zerrouki,M,1998-05-26T07:00Z,,ESPN roster,2025
@@ -134,6 +135,8 @@
 140,AZ Alkmaar,362961,Rion Ichihara,D,2005-07-07T07:00Z,,ESPN roster,2025
 140,AZ Alkmaar,379193,Mateo Chávez,D,2004-05-12T07:00Z,,ESPN roster,2025
 140,AZ Alkmaar,386238,Andrea Natali,D,2008-01-28T08:00Z,,ESPN roster,2025
+140,AZ Alkmaar,403269,Saviola Saffoe,D,2007-05-11T07:00Z,,ESPN roster,2025
+140,AZ Alkmaar,411862,Kevin Van Ouytsel,D,2007-07-01T07:00Z,,ESPN roster,2025
 140,AZ Alkmaar,150199,Jordy Clasie,M,1991-06-27T07:00Z,,ESPN roster,2025
 140,AZ Alkmaar,248677,Calvin Stengs,M,1998-12-18T08:00Z,,ESPN roster,2025
 140,AZ Alkmaar,269610,Peer Koopmeiners,M,2000-05-04T07:00Z,,ESPN roster,2025
@@ -142,16 +145,20 @@
 140,AZ Alkmaar,346269,Dave Kwakman,M,2004-08-07T07:00Z,,ESPN roster,2025
 140,AZ Alkmaar,347263,Julian Oerip,M,2006-10-26T07:00Z,,ESPN roster,2025
 140,AZ Alkmaar,353365,Kees Smit,M,2006-01-20T08:00Z,,ESPN roster,2025
+140,AZ Alkmaar,358555,Enoch Mastoras,M,2006-05-24T07:00Z,,ESPN roster,2025
 140,AZ Alkmaar,402624,Hessel De Wit,M,2007-01-08T08:00Z,,ESPN roster,2025
+140,AZ Alkmaar,416393,Julian Sijbrands,M,2007-08-03T07:00Z,,ESPN roster,2025
 140,AZ Alkmaar,268688,Jizz Hornkamp,F,1998-03-07T08:00Z,,ESPN roster,2025
 140,AZ Alkmaar,332465,Mexx Meerdink,F,2003-07-24T07:00Z,,ESPN roster,2025
 140,AZ Alkmaar,338775,Ro-Zangelo Daal,F,2004-02-10T08:00Z,,ESPN roster,2025
 140,AZ Alkmaar,338959,Weslley Patati,F,2003-10-01T07:00Z,,ESPN roster,2025
 140,AZ Alkmaar,347443,Jasper Hartog,F,2006-03-23T08:00Z,,ESPN roster,2025
+140,AZ Alkmaar,367999,Yoël Van Den Ban,F,2006-01-10T08:00Z,,ESPN roster,2025
 140,AZ Alkmaar,388592,Jerolldino Bergraaf,F,2006-07-05T07:00Z,,ESPN roster,2025
 140,AZ Alkmaar,389354,Ayoub Oufkir,F,2006-01-04T08:00Z,,ESPN roster,2025
 140,AZ Alkmaar,398766,Wassim Bouziane,F,2006-12-22T08:00Z,,ESPN roster,2025
 140,AZ Alkmaar,408528,Bendegúz Kovács,F,2007-03-31T07:00Z,,ESPN roster,2025
+140,AZ Alkmaar,415003,Tycho De Wit,F,2007-01-08T08:00Z,,ESPN roster,2025
 154,Vitesse,127444,Eloy Room,G,1989-02-06T08:00Z,,ESPN roster,2025
 154,Vitesse,225579,Markus Schubert,G,1998-06-12T07:00Z,,ESPN roster,2025
 154,Vitesse,369878,Tom Bramel,G,2005-07-24T07:00Z,,ESPN roster,2025
@@ -232,6 +239,7 @@
 3706,Go Ahead Eagles,289301,Sören Tengstedt,M,2000-06-30T07:00Z,,ESPN roster,2025
 3706,Go Ahead Eagles,346985,Robbin Weijenberg,M,2004-11-08T08:00Z,,ESPN roster,2025
 3706,Go Ahead Eagles,406247,Yassir Rahmouni,M,2006-06-13T07:00Z,,ESPN roster,2025
+3706,Go Ahead Eagles,5336525,Senne Stempher,M,,,ESPN roster,2025
 3706,Go Ahead Eagles,285014,Richonell Margaret,F,2000-09-07T07:00Z,,ESPN roster,2025
 3706,Go Ahead Eagles,293395,Stefan Ingi Sigurdarson,F,2001-01-27T08:00Z,,ESPN roster,2025
 3706,Go Ahead Eagles,303498,Oskar Siira Sivertsen,F,2004-02-15T08:00Z,,ESPN roster,2025
@@ -316,7 +324,7 @@
 153,FC Utrecht,406251,Viggo Plantinga,D,2007-05-18T07:00Z,,ESPN roster,2025
 153,FC Utrecht,408701,Ferdinand Pohl,D,2007-02-02T08:00Z,,ESPN roster,2025
 153,FC Utrecht,159252,Joris van Overeem,M,1994-06-01T07:00Z,,ESPN roster,2025
-153,FC Utrecht,183529,Kevin Paredes,F,2007-06-05T07:00Z,,ESPN roster,2025
+153,FC Utrecht,183529,Kevin Paredes,M,2003-05-07T07:00Z,,ESPN roster,2025
 153,FC Utrecht,250528,Dani de Wit,M,1998-01-28T08:00Z,,ESPN roster,2025
 153,FC Utrecht,263618,Victor Jensen,M,2000-02-08T08:00Z,,ESPN roster,2025
 153,FC Utrecht,291665,Davy van den Berg,M,2000-02-04T08:00Z,,ESPN roster,2025
@@ -357,7 +365,6 @@
 142,Feyenoord Rotterdam,343202,Thijs Kraaijeveld,M,2007-05-03T07:00Z,,ESPN roster,2025
 142,Feyenoord Rotterdam,365021,Gjivai Zechiël,M,2004-06-01T07:00Z,,ESPN roster,2025
 142,Feyenoord Rotterdam,399714,Tobias van den Elshout,M,2007-02-02T08:00Z,,ESPN roster,2025
-142,Feyenoord Rotterdam,3145424,Theodoris Deligiannidis,M,,,ESPN roster,2025
 142,Feyenoord Rotterdam,227794,Reiss Nelson,F,1999-12-10T08:00Z,,ESPN roster,2025
 142,Feyenoord Rotterdam,332362,Gonçalo Borges,F,2001-03-29T08:00Z,,ESPN roster,2025
 142,Feyenoord Rotterdam,341711,Anis Hadj Moussa,F,2002-02-11T08:00Z,,ESPN roster,2025
@@ -366,6 +373,7 @@
 142,Feyenoord Rotterdam,406923,Jivayno Zinhagel,F,2009-04-18T07:00Z,,ESPN roster,2025
 142,Feyenoord Rotterdam,415052,Shaqueel Van Persie,F,2006-11-16T08:00Z,,ESPN roster,2025
 142,Feyenoord Rotterdam,415969,Jerayno Schaken,F,2009-06-18T07:00Z,,ESPN roster,2025
+142,Feyenoord Rotterdam,3145424,Theodoris Deligiannidis,F,,,ESPN roster,2025
 147,NEC Nijmegen,292223,Gonzalo Crettaz,G,2000-02-28T08:00Z,,ESPN roster,2025
 147,NEC Nijmegen,309090,Nikolas Polster,G,2002-07-07T07:00Z,,ESPN roster,2025
 147,NEC Nijmegen,392584,Joep Geneste,G,2007-01-15T08:00Z,,ESPN roster,2025
@@ -505,6 +513,7 @@
 2566,Excelsior,196688,Stijn van Gassel,G,1996-10-18T07:00Z,,ESPN roster,2025
 2566,Excelsior,288895,Celton Biai,G,2000-08-13T07:00Z,,ESPN roster,2025
 2566,Excelsior,395979,Tijmen Holla,G,2006-07-25T07:00Z,,ESPN roster,2025
+2566,Excelsior,212769,Glenn Bijl,D,1995-07-13T07:00Z,,ESPN roster,2025
 2566,Excelsior,278383,Simon Janssen,D,2000-09-25T07:00Z,,ESPN roster,2025
 2566,Excelsior,303840,Casper Widell,D,2003-05-05T07:00Z,,ESPN roster,2025
 2566,Excelsior,305597,Rick Meissen,D,2002-02-24T08:00Z,,ESPN roster,2025
@@ -522,7 +531,7 @@
 2566,Excelsior,5326203,Quinten Kraaivanger,M,,,ESPN roster,2025
 2566,Excelsior,188055,Alireza Jahanbakhsh,F,1993-08-11T07:00Z,,ESPN roster,2025
 2566,Excelsior,328982,David Garden,F,2004-06-20T07:00Z,,ESPN roster,2025
-2566,Excelsior,340197,Mario Dominguez,F,2009-01-23T08:00Z,,ESPN roster,2025
+2566,Excelsior,340197,Mario Dominguez,F,2004-02-10T08:00Z,,ESPN roster,2025
 2566,Excelsior,344197,Nesto Groen,F,2004-07-22T07:00Z,,ESPN roster,2025
 2566,Excelsior,366388,Kasey Bos,F,2004-05-08T07:00Z,,ESPN roster,2025
 2566,Excelsior,372025,Eric Da Silva Moreira,F,2006-05-03T07:00Z,,ESPN roster,2025

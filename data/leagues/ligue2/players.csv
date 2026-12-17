@@ -125,7 +125,7 @@
 272,Sochaux,397408,Honoré Bayanginisa,M,2006-04-27T07:00Z,,ESPN roster,2025
 272,Sochaux,416029,Pape Yatma Diop,M,,,ESPN roster,2025
 272,Sochaux,176914,Boubacar Fofana,F,1998-09-07T07:00Z,,ESPN roster,2025
-272,Sochaux,269237,Bakary Diawara,F,2003-09-01T07:00Z,,ESPN roster,2025
+272,Sochaux,269237,Bakary Diawara,D,2003-09-01T07:00Z,,ESPN roster,2025
 272,Sochaux,269306,Kapitbafan Djoco,F,1995-09-09T07:00Z,,ESPN roster,2025
 272,Sochaux,270188,Samy Baghdadi,F,1997-07-11T07:00Z,,ESPN roster,2025
 272,Sochaux,270564,Benjamin Gomel,F,1998-05-14T07:00Z,,ESPN roster,2025
@@ -537,7 +537,7 @@
 7721,US Quevilly,345240,Samy El Khiar,M,2001-02-21T08:00Z,,ESPN roster,2025
 7721,US Quevilly,378960,Antoine Aubry,M,2002-01-07T08:00Z,,ESPN roster,2025
 7721,US Quevilly,378961,Adrien Antunes,M,2002-05-27T07:00Z,,ESPN roster,2025
-7721,US Quevilly,73342,Mamadou Camara,D,2001-02-07T08:00Z,,ESPN roster,2025
+7721,US Quevilly,73342,Mamadou Camara,F,2001-02-07T08:00Z,,ESPN roster,2025
 7721,US Quevilly,163221,Kalifa Coulibaly,F,1991-08-21T07:00Z,,ESPN roster,2025
 7721,US Quevilly,291431,Papa Ndiaga Yade,F,2000-01-05T08:00Z,,ESPN roster,2025
 7721,US Quevilly,313841,Papa Sakho,F,1996-12-21T08:00Z,,ESPN roster,2025
@@ -617,7 +617,7 @@
 6732,Valenciennes,345606,Yacine El Amri,F,2004-07-22T07:00Z,,ESPN roster,2025
 18066,Annecy,227304,Florian Escales,G,1996-02-03T08:00Z,,ESPN roster,2025
 18066,Annecy,276130,Thomas Callens,G,1998-09-06T07:00Z,,ESPN roster,2025
-18066,Annecy,388238,Mateo González,D,2005-05-24T07:00Z,,ESPN roster,2025
+18066,Annecy,388238,Matéo Gonzalez,G,2005-09-17T07:00Z,,ESPN roster,2025
 18066,Annecy,219151,Francois Lajugie,D,1996-01-31T08:00Z,,ESPN roster,2025
 18066,Annecy,309629,Matteo Veillon,D,2002-03-01T08:00Z,,ESPN roster,2025
 18066,Annecy,367197,Thibault Delphis,D,2002-10-05T07:00Z,,ESPN roster,2025
@@ -713,7 +713,7 @@
 7732,Dunkerque,251494,Lenny Vallier,D,1999-04-24T07:00Z,,ESPN roster,2025
 7732,Dunkerque,283608,Allan Linguet,D,1999-08-17T07:00Z,,ESPN roster,2025
 7732,Dunkerque,333766,Bram Lagae,D,2004-01-14T08:00Z,,ESPN roster,2025
-7732,Dunkerque,366905,Ousmane Touré,D,2005-02-18T08:00Z,,ESPN roster,2025
+7732,Dunkerque,366905,Ousmane Toure,D,2003-03-12T08:00Z,,ESPN roster,2025
 7732,Dunkerque,389357,Victor Mayela,D,2004-04-22T07:00Z,,ESPN roster,2025
 7732,Dunkerque,404997,Lenny Loussilaho,D,2005-05-05T07:00Z,,ESPN roster,2025
 7732,Dunkerque,105727,Souleymane Keita,M,2005-12-23T08:00Z,,ESPN roster,2025
@@ -754,7 +754,7 @@
 170,Troyes,270173,Antoine Mille,M,1997-08-14T07:00Z,,ESPN roster,2025
 170,Troyes,283692,Alexandre Philiponeau,M,2000-01-26T08:00Z,,ESPN roster,2025
 170,Troyes,332878,Martin Adeline,M,2003-12-02T08:00Z,,ESPN roster,2025
-170,Troyes,346359,Mouhamed Diop,F,2001-04-17T07:00Z,,ESPN roster,2025
+170,Troyes,346359,Mouhamed Diop,M,2000-09-30T07:00Z,,ESPN roster,2025
 170,Troyes,386387,Merwan Ifnaoui,M,1998-10-22T07:00Z,,ESPN roster,2025
 170,Troyes,408779,Roman Murcy,M,2006-02-23T08:00Z,,ESPN roster,2025
 170,Troyes,176406,Renaud Ripart,F,1993-03-14T08:00Z,,ESPN roster,2025
@@ -869,7 +869,7 @@
 11884,Red Star FC 93,398056,Mohafidh Ahamada,D,2004-03-16T08:00Z,,ESPN roster,2025
 11884,Red Star FC 93,408568,Sekou Guindo,D,2004-01-10T08:00Z,,ESPN roster,2025
 11884,Red Star FC 93,3124724,Chaib Lahmer,D,,,ESPN roster,2025
-11884,Red Star FC 93,133319,Mahamadou Diawara,F,2005-02-17T08:00Z,,ESPN roster,2025
+11884,Red Star FC 93,133319,Mahamadou Diawara,M,2005-02-17T08:00Z,,ESPN roster,2025
 11884,Red Star FC 93,192989,Saif-Eddine Khaoui,M,1995-04-27T07:00Z,,ESPN roster,2025
 11884,Red Star FC 93,298815,Samuel Renel,M,2001-11-03T08:00Z,,ESPN roster,2025
 11884,Red Star FC 93,344610,Guilaume Trani,M,1997-12-17T08:00Z,,ESPN roster,2025
@@ -900,7 +900,7 @@
 11312,Martigues,276380,Mahamé Siby,M,1996-07-07T07:00Z,,ESPN roster,2025
 11312,Martigues,284387,Francis Kembolo Luyeye,M,1990-11-27T08:00Z,,ESPN roster,2025
 11312,Martigues,332827,Milan Robin,M,1999-11-24T08:00Z,,ESPN roster,2025
-11312,Martigues,345529,Mohamed Bamba,M,2004-10-08T07:00Z,,ESPN roster,2025
+11312,Martigues,345529,Mohamed Bamba,F,2001-12-10T08:00Z,,ESPN roster,2025
 11312,Martigues,386385,Samir Belloumou,M,1994-05-02T07:00Z,,ESPN roster,2025
 11312,Martigues,397841,Mohamed Kamardine,M,2002-09-30T07:00Z,,ESPN roster,2025
 11312,Martigues,45177,Abdoul Diawara,F,1990-09-30T07:00Z,,ESPN roster,2025
@@ -915,7 +915,7 @@
 273,Lorient,139363,Benjamin Leroy,G,1989-04-07T07:00Z,,ESPN roster,2025
 273,Lorient,199381,Yvon Mvogo,G,1994-06-06T07:00Z,,ESPN roster,2025
 273,Lorient,387404,Gael Alette,G,2001-04-27T07:00Z,,ESPN roster,2025
-273,Lorient,137397,Formose Mendy,D,1993-10-08T07:00Z,,ESPN roster,2025
+273,Lorient,137397,Formose Mendy,D,2001-01-02T08:00Z,,ESPN roster,2025
 273,Lorient,198344,Igor Silva,D,1996-08-21T07:00Z,,ESPN roster,2025
 273,Lorient,217170,Julien Laporte,D,1993-11-04T08:00Z,,ESPN roster,2025
 273,Lorient,265099,Montassar Talbi,D,1998-05-26T07:00Z,,ESPN roster,2025
@@ -980,7 +980,7 @@
 274,Montpellier,265640,Nelson Sissoko,D,1997-03-07T08:00Z,,ESPN roster,2025
 274,Montpellier,290580,Daylam Meddah,D,2002-10-06T07:00Z,,ESPN roster,2025
 274,Montpellier,333219,Yael Mouanga,D,2005-07-23T07:00Z,,ESPN roster,2025
-274,Montpellier,371560,Tidiane Diallo,D,2006-05-28T07:00Z,,ESPN roster,2025
+274,Montpellier,371560,Tidiane Diallo,M,2006-05-28T07:00Z,,ESPN roster,2025
 274,Montpellier,376333,Naoufel El Hannach,D,2006-12-07T08:00Z,,ESPN roster,2025
 274,Montpellier,386384,Yanis Zouaoui,D,1998-04-28T07:00Z,,ESPN roster,2025
 274,Montpellier,401301,Wilfried Ndollo Bille,D,2005-04-15T07:00Z,,ESPN roster,2025
@@ -995,7 +995,7 @@
 274,Montpellier,3115001,Grégory Ayem,M,,,ESPN roster,2025
 274,Montpellier,3124731,Hichem Abderrebi,M,,,ESPN roster,2025
 274,Montpellier,5333754,Pierre Daniel Épée Ngando,M,,,ESPN roster,2025
-274,Montpellier,73342,Mamadou Camara,D,2001-02-07T08:00Z,,ESPN roster,2025
+274,Montpellier,73342,Mamadou Camara,F,2001-02-07T08:00Z,,ESPN roster,2025
 274,Montpellier,349562,Axel Gueguin,F,2005-03-24T08:00Z,,ESPN roster,2025
 274,Montpellier,377969,Nicolas Pays,F,2003-07-07T07:00Z,,ESPN roster,2025
 274,Montpellier,392026,Jérémy Hatchi,F,2005-06-13T07:00Z,,ESPN roster,2025
@@ -1018,7 +1018,7 @@
 3267,AS Nancy Lorraine,388894,Heliodino Tavares,D,2004-10-14T07:00Z,,ESPN roster,2025
 3267,AS Nancy Lorraine,406421,Enzo Tacafred,D,2005-04-08T07:00Z,,ESPN roster,2025
 3267,AS Nancy Lorraine,415055,Evan Diamalunda,D,2006-07-22T07:00Z,,ESPN roster,2025
-3267,AS Nancy Lorraine,164551,Mamadou Fofana,M,2000-09-17T07:00Z,,ESPN roster,2025
+3267,AS Nancy Lorraine,164551,Mamadou Fofana,D,1998-01-21T08:00Z,,ESPN roster,2025
 3267,AS Nancy Lorraine,227888,Jérémy Gelin,M,1997-04-24T07:00Z,,ESPN roster,2025
 3267,AS Nancy Lorraine,399287,Joel-Emmanuel Coulibaly,M,2007-05-11T07:00Z,,ESPN roster,2025
 3267,AS Nancy Lorraine,408534,Chafik El Hansar,M,2005-04-13T07:00Z,,ESPN roster,2025
@@ -1075,7 +1075,7 @@
 3243,Stade de Reims,418590,Lenny Sylla,F,2006-11-25T08:00Z,,ESPN roster,2025
 3243,Stade de Reims,3121042,Amine Kashi,F,,,ESPN roster,2025
 3243,Stade de Reims,3144205,Papus Naser Ouattara,F,,,ESPN roster,2025
-7869,Boulogne,41549,Ibrahima Koné,F,1999-06-16T07:00Z,,ESPN roster,2025
+7869,Boulogne,41549,Ibrahim Kone,M,2002-01-21T08:00Z,,ESPN roster,2025
 7869,Boulogne,224795,Xavier Lenogue,G,1996-12-27T08:00Z,,ESPN roster,2025
 7869,Boulogne,304207,Blondy Nna Noukeu,G,2001-05-31T07:00Z,,ESPN roster,2025
 7869,Boulogne,250460,Demba Thiam,D,1989-12-02T08:00Z,,ESPN roster,2025
