@@ -44,7 +44,7 @@
 9322,Villarreal B,368878,Pau Navarro,D,2005-04-25T07:00Z,,ESPN roster,2025
 9322,Villarreal B,384543,Alejandro Alcira Marco,D,2004-01-24T08:00Z,,ESPN roster,2025
 9322,Villarreal B,384545,Kevin Jesús Martel González,D,2005-01-23T08:00Z,,ESPN roster,2025
-9322,Villarreal B,195785,Victor Moreno,D,1994-10-23T07:00Z,,ESPN roster,2025
+9322,Villarreal B,195785,Víctor Moreno,M,2005-09-30T07:00Z,,ESPN roster,2025
 9322,Villarreal B,230894,Javi Ontiveros,M,1997-09-09T07:00Z,,ESPN roster,2025
 9322,Villarreal B,243580,Jordi Ortega,M,2003-02-23T08:00Z,,ESPN roster,2025
 9322,Villarreal B,297365,Aitor Gelardo,M,2002-06-26T07:00Z,,ESPN roster,2025
@@ -81,7 +81,7 @@
 3788,Sporting Gijón,265991,César Gelabert,M,2000-10-31T08:00Z,,ESPN roster,2025
 3788,Sporting Gijón,287498,Konrad De La Fuente,M,2001-07-16T07:00Z,,ESPN roster,2025
 3788,Sporting Gijón,303829,Gaspar Campos,M,2000-03-27T08:00Z,,ESPN roster,2025
-3788,Sporting Gijón,311586,Ignacio Martín,M,2002-03-19T08:00Z,,ESPN roster,2025
+3788,Sporting Gijón,311586,Nacho Martínez,F,1990-04-11T07:00Z,,ESPN roster,2025
 3788,Sporting Gijón,394376,Manu Rodríguez,M,2005-11-16T08:00Z,,ESPN roster,2025
 3788,Sporting Gijón,414177,Christian Ferreres,M,2004-09-08T07:00Z,,ESPN roster,2025
 3788,Sporting Gijón,415368,Bruno Rubio,M,2007-05-18T07:00Z,,ESPN roster,2025
@@ -232,7 +232,6 @@
 92,Real Oviedo,3139407,Xavi Vicente Jimenez,D,,,ESPN roster,2025
 92,Real Oviedo,253732,Alberto Reina,M,1997-11-19T08:00Z,,ESPN roster,2025
 92,Real Oviedo,303968,Daniel Villahermosa,M,2001-01-02T08:00Z,,ESPN roster,2025
-92,Real Oviedo,305781,Brandon Domingues,M,2000-06-06T07:00Z,,ESPN roster,2025
 92,Real Oviedo,320768,Aritz Aldasoro,M,1999-06-05T07:00Z,,ESPN roster,2025
 92,Real Oviedo,347357,Youness Lachhab,M,1999-04-23T07:00Z,,ESPN roster,2025
 92,Real Oviedo,354340,Aisar,M,2001-07-02T07:00Z,,ESPN roster,2025
@@ -286,10 +285,12 @@
 245,Tenerife,346838,Roko Jureskin,D,2000-09-29T07:00Z,,ESPN roster,2025
 245,Tenerife,355507,Neal Viereck,D,2004-05-03T07:00Z,,ESPN roster,2025
 245,Tenerife,377597,César Álvarez,D,2003-04-15T07:00Z,,ESPN roster,2025
+245,Tenerife,407346,Sergio Fernández,D,2004-02-06T08:00Z,,ESPN roster,2025
 245,Tenerife,5335306,Joel Pérez Ramirez,D,,,ESPN roster,2025
+245,Tenerife,5337616,Víctor Manuel De León Hernández,D,,,ESPN roster,2025
 245,Tenerife,102805,Jesús Álvarez,M,1999-11-17T08:00Z,,ESPN roster,2025
 245,Tenerife,185866,Juanjo,M,2000-03-22T08:00Z,,ESPN roster,2025
-245,Tenerife,195785,Victor Moreno,D,1994-10-23T07:00Z,,ESPN roster,2025
+245,Tenerife,195785,Víctor Moreno,M,2005-09-30T07:00Z,,ESPN roster,2025
 245,Tenerife,220073,Mauro Pittón,M,1994-08-08T07:00Z,,ESPN roster,2025
 245,Tenerife,231574,Nacho Gil,M,1995-09-09T07:00Z,,ESPN roster,2025
 245,Tenerife,311533,Martin Pecar,M,2002-07-05T07:00Z,,ESPN roster,2025
@@ -923,7 +924,7 @@
 3842,Cádiz,306347,Giorgi Gocholeishvili,D,2001-02-14T08:00Z,,ESPN roster,2025
 3842,Cádiz,319121,Kenan Toubibou,D,2004-12-09T08:00Z,,ESPN roster,2025
 3842,Cádiz,331977,Cristian Gutiérrez,D,2000-11-30T08:00Z,,ESPN roster,2025
-3842,Cádiz,342140,Bojan Kovacevic,D,2004-05-22T07:00Z,,ESPN roster,2025
+3842,Cádiz,342140,Bojan Kovacevic,D,1996-04-28T07:00Z,,ESPN roster,2025
 3842,Cádiz,374633,Beñat De Jesús,D,2002-01-22T08:00Z,,ESPN roster,2025
 3842,Cádiz,397417,Juan Díaz,D,2006-05-24T07:00Z,,ESPN roster,2025
 3842,Cádiz,399240,Sergio Arribas,D,2003-02-10T08:00Z,,ESPN roster,2025
@@ -1076,7 +1077,7 @@
 5404,Ceuta,213068,Anuar,M,1995-01-15T08:00Z,,ESPN roster,2025
 5404,Ceuta,250658,Kuki Zalazar,M,1998-05-05T07:00Z,,ESPN roster,2025
 5404,Ceuta,276645,Cedric Teguia,M,2001-10-01T07:00Z,,ESPN roster,2025
-5404,Ceuta,279875,Alejandro Camacho,M,1998-01-31T08:00Z,,ESPN roster,2025
+5404,Ceuta,279875,Alejandro Camacho,F,2008-07-24T07:00Z,,ESPN roster,2025
 5404,Ceuta,300952,Alejandro Meléndez,M,1999-05-13T07:00Z,,ESPN roster,2025
 5404,Ceuta,311104,Edgar Sevikyan,M,2001-08-08T07:00Z,,ESPN roster,2025
 5404,Ceuta,354788,Joaquín Felipe González Rodríguez,M,2000-10-14T07:00Z,,ESPN roster,2025
