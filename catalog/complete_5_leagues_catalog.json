@@ -2,7 +2,7 @@
   "英超": {
     "target_teams": 20,
     "competition_code": "PL",
-    "updated_at": "2026-12-17T06:31:04.197237+00:00",
+    "updated_at": "2026-12-18T05:53:58.204754+00:00",
     "teams": [
       {
         "team_id": "1044",
@@ -1664,20 +1664,10 @@
             "assists": null,
             "apps": null,
             "source": "football-data.org"
-          },
-          {
-            "player_id": "302255",
-            "name": "Maalik Hashi",
-            "pos": null,
-            "age": 18,
-            "goals": null,
-            "assists": null,
-            "apps": null,
-            "source": "football-data.org"
           }
         ],
         "match_count": 48,
-        "player_count": 25,
+        "player_count": 24,
         "status": "complete"
       },
       {
@@ -4030,16 +4020,6 @@
             "source": "football-data.org"
           },
           {
-            "player_id": "142075",
-            "name": "Maxim De Cuyper",
-            "pos": "Defence",
-            "age": 25,
-            "goals": null,
-            "assists": null,
-            "apps": null,
-            "source": "football-data.org"
-          },
-          {
             "player_id": "147891",
             "name": "Jaouen Hadjam",
             "pos": "Defence",
@@ -4084,6 +4064,16 @@
             "name": "Pascal Groß",
             "pos": "Midfield",
             "age": 35,
+            "goals": null,
+            "assists": null,
+            "apps": null,
+            "source": "football-data.org"
+          },
+          {
+            "player_id": "142075",
+            "name": "Maxim De Cuyper",
+            "pos": "Midfield",
+            "age": 25,
             "goals": null,
             "assists": null,
             "apps": null,
@@ -4928,16 +4918,6 @@
             "source": "football-data.org"
           },
           {
-            "player_id": "82140",
-            "name": "Morgan Rogers",
-            "pos": "Midfield",
-            "age": 24,
-            "goals": null,
-            "assists": null,
-            "apps": null,
-            "source": "football-data.org"
-          },
-          {
             "player_id": "121103",
             "name": "Moisés Caicedo",
             "pos": "Midfield",
@@ -5002,6 +4982,16 @@
             "name": "Danny Welbeck",
             "pos": "Offence",
             "age": 36,
+            "goals": null,
+            "assists": null,
+            "apps": null,
+            "source": "football-data.org"
+          },
+          {
+            "player_id": "82140",
+            "name": "Morgan Rogers",
+            "pos": "Offence",
+            "age": 24,
             "goals": null,
             "assists": null,
             "apps": null,
@@ -5806,16 +5796,6 @@
             "source": "football-data.org"
           },
           {
-            "player_id": "303053",
-            "name": "Nathanael Kalembo",
-            "pos": "Midfield",
-            "age": 16,
-            "goals": null,
-            "assists": null,
-            "apps": null,
-            "source": "football-data.org"
-          },
-          {
             "player_id": "641",
             "name": "Jean-Philippe Mateta",
             "pos": "Offence",
@@ -5860,6 +5840,16 @@
             "name": "Evann Guessand",
             "pos": "Offence",
             "age": 25,
+            "goals": null,
+            "assists": null,
+            "apps": null,
+            "source": "football-data.org"
+          },
+          {
+            "player_id": "152505",
+            "name": "Yeremi Pino",
+            "pos": "Offence",
+            "age": 24,
             "goals": null,
             "assists": null,
             "apps": null,
@@ -8220,6 +8210,16 @@
             "source": "football-data.org"
           },
           {
+            "player_id": "187370",
+            "name": "Luke Chambers",
+            "pos": "Defence",
+            "age": 22,
+            "goals": null,
+            "assists": null,
+            "apps": null,
+            "source": "football-data.org"
+          },
+          {
             "player_id": "192563",
             "name": "Giovanni Leoni",
             "pos": "Defence",
@@ -8334,16 +8334,6 @@
             "name": "Cody Gakpo",
             "pos": "Offence",
             "age": 27,
-            "goals": null,
-            "assists": null,
-            "apps": null,
-            "source": "football-data.org"
-          },
-          {
-            "player_id": "152454",
-            "name": "Hugo Ekitike",
-            "pos": "Offence",
-            "age": 24,
             "goals": null,
             "assists": null,
             "apps": null,
@@ -9058,6 +9048,16 @@
             "source": "football-data.org"
           },
           {
+            "player_id": "270613",
+            "name": "Kaden Braithwaite",
+            "pos": "Defence",
+            "age": 18,
+            "goals": null,
+            "assists": null,
+            "apps": null,
+            "source": "football-data.org"
+          },
+          {
             "player_id": "65",
             "name": "Mateo Kovačić",
             "pos": "Midfield",
@@ -9118,6 +9118,16 @@
             "source": "football-data.org"
           },
           {
+            "player_id": "292499",
+            "name": "Floyd Samba",
+            "pos": "Midfield",
+            "age": 17,
+            "goals": null,
+            "assists": null,
+            "apps": null,
+            "source": "football-data.org"
+          },
+          {
             "player_id": "4417",
             "name": "Antoine Semenyo",
             "pos": "Offence",
@@ -9166,20 +9176,10 @@
             "assists": null,
             "apps": null,
             "source": "football-data.org"
-          },
-          {
-            "player_id": "286950",
-            "name": "Ryan McAidoo",
-            "pos": "Offence",
-            "age": 18,
-            "goals": null,
-            "assists": null,
-            "apps": null,
-            "source": "football-data.org"
           }
         ],
         "match_count": 48,
-        "player_count": 24,
+        "player_count": 25,
         "status": "complete"
       },
       {
@@ -11542,6 +11542,16 @@
             "source": "football-data.org"
           },
           {
+            "player_id": "191760",
+            "name": "Ousmane Diomande",
+            "pos": "Defence",
+            "age": 23,
+            "goals": null,
+            "assists": null,
+            "apps": null,
+            "source": "football-data.org"
+          },
+          {
             "player_id": "192637",
             "name": "Murillo",
             "pos": "Defence",
@@ -11666,16 +11676,6 @@
             "name": "Igor Jesus",
             "pos": "Offence",
             "age": 25,
-            "goals": null,
-            "assists": null,
-            "apps": null,
-            "source": "football-data.org"
-          },
-          {
-            "player_id": "304641",
-            "name": "Grady McDonnell",
-            "pos": null,
-            "age": 18,
             "goals": null,
             "assists": null,
             "apps": null,
@@ -77174,7 +77174,7 @@
   "J1聯賽": {
     "target_teams": 20,
     "competition_code": "J1",
-    "updated_at": "2026-12-17T09:53:20.774220+00:00",
+    "updated_at": "2026-12-18T09:39:20.782562+00:00",
     "teams": [
       {
         "team_id": "albirex-niigata",
