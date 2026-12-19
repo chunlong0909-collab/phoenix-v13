@@ -148,9 +148,9 @@
   },
   {
     "league": "美職MLS",
-    "rows": 20,
+    "rows": 0,
     "source": "flashscore_public_results",
-    "status": "PASS",
+    "status": "BLOCKED_INSUFFICIENT_SOURCE",
     "note": "HTTP source https://www.flashscore.com/football/usa/mls/results/"
   },
   {

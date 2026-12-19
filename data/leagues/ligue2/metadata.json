@@ -1,10 +1,10 @@
 {
   "league_id": "ligue2",
   "name_zh": "法乙",
-  "updated_at": "2026-12-18T23:25:02.624195+00:00",
+  "updated_at": "2026-12-19T22:49:43.132007+00:00",
   "fixtures": 990,
   "teams": 35,
-  "players": 1105,
+  "players": 1106,
   "corner_fixtures": 990,
   "sources": [
     "football-data.co.uk"

@@ -18,7 +18,7 @@
 2927,Caen,144018,Mathias Autret,M,1991-03-01T08:00Z,,ESPN roster,2025
 2927,Caen,256549,Lorenzo Rajot,M,1997-10-13T07:00Z,,ESPN roster,2025
 2927,Caen,276970,Yassin Benrahou,M,1999-01-24T08:00Z,,ESPN roster,2025
-2927,Caen,279137,Bilal Brahimi,F,2000-03-14T08:00Z,,ESPN roster,2025
+2927,Caen,279137,Brahimi Bilal,M,2000-03-28T08:00Z,,ESPN roster,2025
 2927,Caen,340685,Noé Lebreton,M,2004-04-22T07:00Z,,ESPN roster,2025
 2927,Caen,356300,Daouda Koné,D,2003-10-10T07:00Z,,ESPN roster,2025
 2927,Caen,388893,Zoumana Bagbema,M,2004-01-13T08:00Z,,ESPN roster,2025
@@ -277,7 +277,7 @@
 10678,Pau,207002,Jessy Benet,M,1995-06-24T07:00Z,,ESPN roster,2025
 10678,Pau,245912,Quentin Daubin,M,1995-07-03T07:00Z,,ESPN roster,2025
 10678,Pau,256549,Lorenzo Rajot,M,1997-10-13T07:00Z,,ESPN roster,2025
-10678,Pau,279137,Bilal Brahimi,F,2000-03-14T08:00Z,,ESPN roster,2025
+10678,Pau,279137,Brahimi Bilal,M,2000-03-28T08:00Z,,ESPN roster,2025
 10678,Pau,344519,Tom Pouilly,M,2003-06-18T07:00Z,,ESPN roster,2025
 10678,Pau,390612,Kylian Gasnier,M,2002-06-30T07:00Z,,ESPN roster,2025
 10678,Pau,408785,Luan Gadegbeku,M,2007-03-13T07:00Z,,ESPN roster,2025
@@ -537,7 +537,7 @@
 7721,US Quevilly,345240,Samy El Khiar,M,2001-02-21T08:00Z,,ESPN roster,2025
 7721,US Quevilly,378960,Antoine Aubry,M,2002-01-07T08:00Z,,ESPN roster,2025
 7721,US Quevilly,378961,Adrien Antunes,M,2002-05-27T07:00Z,,ESPN roster,2025
-7721,US Quevilly,73342,Mamadou Camara,D,2001-02-07T08:00Z,,ESPN roster,2025
+7721,US Quevilly,73342,Mamadou Camara,F,2001-02-07T08:00Z,,ESPN roster,2025
 7721,US Quevilly,163221,Kalifa Coulibaly,F,1991-08-21T07:00Z,,ESPN roster,2025
 7721,US Quevilly,291431,Papa Ndiaga Yade,F,2000-01-05T08:00Z,,ESPN roster,2025
 7721,US Quevilly,313841,Papa Sakho,F,1996-12-21T08:00Z,,ESPN roster,2025
@@ -846,6 +846,7 @@
 3171,Clermont Foot,397452,El Hadj Koné,M,2006-05-04T07:00Z,,ESPN roster,2025
 3171,Clermont Foot,414501,Marouane Admar,M,2006-05-03T07:00Z,,ESPN roster,2025
 3171,Clermont Foot,3122243,Noam Strotz,M,,,ESPN roster,2025
+3171,Clermont Foot,5337921,Loïc Kouame,M,,,ESPN roster,2025
 3171,Clermont Foot,307854,Florian Bianchini,F,2001-06-25T07:00Z,,ESPN roster,2025
 3171,Clermont Foot,333928,Maidine Douane,F,2002-08-23T07:00Z,,ESPN roster,2025
 3171,Clermont Foot,364591,Luís Semedo,F,2003-08-11T07:00Z,,ESPN roster,2025
@@ -873,7 +874,7 @@
 11884,Red Star FC 93,192989,Saif-Eddine Khaoui,M,1995-04-27T07:00Z,,ESPN roster,2025
 11884,Red Star FC 93,298815,Samuel Renel,M,2001-11-03T08:00Z,,ESPN roster,2025
 11884,Red Star FC 93,344610,Guilaume Trani,M,1997-12-17T08:00Z,,ESPN roster,2025
-11884,Red Star FC 93,359153,Cheick Konate,D,2004-04-02T08:00Z,,ESPN roster,2025
+11884,Red Star FC 93,359153,Cheick Konate,M,2005-08-10T07:00Z,,ESPN roster,2025
 11884,Red Star FC 93,409687,Islamdine Halifa,M,2004-12-20T08:00Z,,ESPN roster,2025
 11884,Red Star FC 93,421928,Idrissa Sabaly,M,2007-11-23T08:00Z,,ESPN roster,2025
 11884,Red Star FC 93,281523,Kévin Cabral,F,1999-07-10T07:00Z,,ESPN roster,2025
@@ -995,7 +996,7 @@
 274,Montpellier,3115001,Grégory Ayem,M,,,ESPN roster,2025
 274,Montpellier,3124731,Hichem Abderrebi,M,,,ESPN roster,2025
 274,Montpellier,5333754,Pierre Daniel Épée Ngando,M,,,ESPN roster,2025
-274,Montpellier,73342,Mamadou Camara,D,2001-02-07T08:00Z,,ESPN roster,2025
+274,Montpellier,73342,Mamadou Camara,F,2001-02-07T08:00Z,,ESPN roster,2025
 274,Montpellier,349562,Axel Gueguin,F,2005-03-24T08:00Z,,ESPN roster,2025
 274,Montpellier,377969,Nicolas Pays,F,2003-07-07T07:00Z,,ESPN roster,2025
 274,Montpellier,392026,Jérémy Hatchi,F,2005-06-13T07:00Z,,ESPN roster,2025
