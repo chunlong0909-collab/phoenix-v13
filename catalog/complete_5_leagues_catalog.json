@@ -2,7 +2,7 @@
   "英超": {
     "target_teams": 20,
     "competition_code": "PL",
-    "updated_at": "2026-12-18T05:53:58.204754+00:00",
+    "updated_at": "2026-12-19T05:44:39.190260+00:00",
     "teams": [
       {
         "team_id": "1044",
@@ -1479,7 +1479,7 @@
             "player_id": "23128",
             "name": "Gabriel Magalhães",
             "pos": "Defence",
-            "age": 28,
+            "age": 29,
             "goals": null,
             "assists": null,
             "apps": null,
@@ -77174,7 +77174,7 @@
   "J1聯賽": {
     "target_teams": 20,
     "competition_code": "J1",
-    "updated_at": "2026-12-18T09:39:20.782562+00:00",
+    "updated_at": "2026-12-19T09:17:59.003235+00:00",
     "teams": [
       {
         "team_id": "albirex-niigata",
