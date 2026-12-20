@@ -2,7 +2,7 @@
   "英超": {
     "target_teams": 20,
     "competition_code": "PL",
-    "updated_at": "2026-12-19T05:44:39.190260+00:00",
+    "updated_at": "2026-12-20T05:38:29.867049+00:00",
     "teams": [
       {
         "team_id": "1044",
@@ -3135,7 +3135,7 @@
             "player_id": "7720",
             "name": "Sepp van den Berg",
             "pos": "Defence",
-            "age": 24,
+            "age": 25,
             "goals": null,
             "assists": null,
             "apps": null,
@@ -10647,7 +10647,7 @@
             "player_id": "88",
             "name": "Fabian Schär",
             "pos": "Defence",
-            "age": 34,
+            "age": 35,
             "goals": null,
             "assists": null,
             "apps": null,
@@ -77174,7 +77174,7 @@
   "J1聯賽": {
     "target_teams": 20,
     "competition_code": "J1",
-    "updated_at": "2026-12-19T09:17:59.003235+00:00",
+    "updated_at": "2026-12-20T09:27:08.125289+00:00",
     "teams": [
       {
         "team_id": "albirex-niigata",
