@@ -259,7 +259,7 @@
 301,Luton Town,319226,Lasse Nordas,F,2002-02-10T08:00Z,,ESPN roster,2025
 301,Luton Town,324205,Millenic Alli,F,2000-02-06T08:00Z,,ESPN roster,2025
 301,Luton Town,369503,Taylan Harris,F,2005-10-30T07:00Z,,ESPN roster,2025
-391,Millwall,159449,George Evans,M,1994-12-13T08:00Z,,ESPN roster,2025
+391,Millwall,159449,George Evans,F,1994-12-13T08:00Z,,ESPN roster,2025
 391,Millwall,168747,Max Crocombe,G,1993-08-12T07:00Z,,ESPN roster,2025
 391,Millwall,192472,Joel Coleman,G,1995-09-26T07:00Z,,ESPN roster,2025
 391,Millwall,272911,Lukas Jensen,G,1999-03-18T08:00Z,,ESPN roster,2025
@@ -302,7 +302,7 @@
 402,Rotherham United,116895,Sean Morrison,D,1991-01-08T08:00Z,,ESPN roster,2025
 402,Rotherham United,130603,Grant Hall,D,1991-10-29T08:00Z,,ESPN roster,2025
 402,Rotherham United,175303,Tyler Blackett,D,1994-04-02T08:00Z,,ESPN roster,2025
-402,Rotherham United,183326,Cameron Humphreys,D,1998-08-22T07:00Z,,ESPN roster,2025
+402,Rotherham United,183326,Cameron Humphreys,M,2003-10-30T08:00Z,,ESPN roster,2025
 402,Rotherham United,227709,Hakeem Odofin,D,1998-04-13T07:00Z,,ESPN roster,2025
 402,Rotherham United,259479,Cohen Bramall,D,1996-04-02T08:00Z,,ESPN roster,2025
 402,Rotherham United,277039,Peter Kioso,D,1999-08-15T07:00Z,,ESPN roster,2025
@@ -605,7 +605,7 @@
 350,Wigan Athletic,172009,Charlie Wyke,F,1992-12-06T08:00Z,,ESPN roster,2025
 350,Wigan Athletic,240158,Callum Lang,F,1998-09-08T07:00Z,,ESPN roster,2025
 350,Wigan Athletic,243550,Anthony Scully,F,1999-04-19T07:00Z,,ESPN roster,2025
-350,Wigan Athletic,308892,Luke Brennan,M,2005-02-24T08:00Z,,ESPN roster,2025
+350,Wigan Athletic,308892,Luke Brennan,F,2001-10-19T07:00Z,,ESPN roster,2025
 350,Wigan Athletic,326189,Chris Sze,F,2003-12-09T08:00Z,,ESPN roster,2025
 350,Wigan Athletic,347297,Youssef Chentouf,F,2004-02-10T08:00Z,,ESPN roster,2025
 306,Hull City,191603,Dillon Phillips,G,1995-06-11T07:00Z,,ESPN roster,2025
@@ -648,7 +648,7 @@
 336,Stoke City,9426,Ben Johnson,D,2000-01-24T08:00Z,,ESPN roster,2025
 336,Stoke City,40299,Luke Graham,D,2004-02-11T08:00Z,,ESPN roster,2025
 336,Stoke City,121473,Aaron Cresswell,D,1989-12-15T08:00Z,,ESPN roster,2025
-336,Stoke City,147131,Ben Gibson,F,2003-07-14T07:00Z,,ESPN roster,2025
+336,Stoke City,147131,Ben Gibson,D,1993-01-15T08:00Z,,ESPN roster,2025
 336,Stoke City,246945,Ben Wilmot,D,1999-11-04T08:00Z,,ESPN roster,2025
 336,Stoke City,301853,Eric Bocat,D,1999-07-16T07:00Z,,ESPN roster,2025
 336,Stoke City,311116,Junior Tchamadeu,D,2003-12-22T08:00Z,,ESPN roster,2025
@@ -731,7 +731,8 @@
 334,Queens Park Rangers,367299,Justin Obikwu,F,2004-05-06T07:00Z,,ESPN roster,2025
 334,Queens Park Rangers,367706,Rayan Kolli,F,2005-02-10T08:00Z,,ESPN roster,2025
 334,Queens Park Rangers,378784,Richard Kone,F,2003-07-15T07:00Z,,ESPN roster,2025
-398,Sheffield United,45548,Adam Davies,F,1996-10-13T07:00Z,,ESPN roster,2025
+398,Sheffield United,5338226,Jonathan Ronald James Forte,F,,,ESPN roster,2025
+398,Sheffield United,45548,Adam Rhys Davies,G,1992-07-17T07:00Z,,ESPN roster,2025
 398,Sheffield United,262792,Michael Cooper,G,1999-10-08T07:00Z,,ESPN roster,2025
 398,Sheffield United,414193,Tommy Betts,G,,,ESPN roster,2025
 398,Sheffield United,43575,Matt Doherty,D,1992-01-16T08:00Z,,ESPN roster,2025
@@ -825,6 +826,7 @@
 376,Southampton,386434,Caspar Jander,M,2003-03-23T08:00Z,,ESPN roster,2025
 376,Southampton,390477,Romeo Akachukwu,M,2006-07-28T07:00Z,,ESPN roster,2025
 376,Southampton,414523,Barnaby Williams,M,2006-11-12T08:00Z,,ESPN roster,2025
+376,Southampton,5338203,Max Little,M,,,ESPN roster,2025
 376,Southampton,205024,Cyle Larin,F,1995-04-17T07:00Z,,ESPN roster,2025
 376,Southampton,296615,Lewis Dobbin,F,2003-01-03T08:00Z,,ESPN roster,2025
 376,Southampton,346910,Divin Mubama,F,2004-10-25T07:00Z,,ESPN roster,2025
@@ -950,7 +952,7 @@
 374,Derby County,286810,Jacob Widell Zetterström,G,1998-07-11T07:00Z,,ESPN roster,2025
 374,Derby County,135369,Shane Duffy,D,1992-01-01T08:00Z,,ESPN roster,2025
 374,Derby County,138821,Charlie Taylor,D,1993-09-18T07:00Z,,ESPN roster,2025
-374,Derby County,147255,Jack Robinson,D,1993-09-01T07:00Z,,ESPN roster,2025
+374,Derby County,147255,Jack Robinson,D,2001-06-21T07:00Z,,ESPN roster,2025
 374,Derby County,218482,Ryan Nyambe,D,1997-12-04T08:00Z,,ESPN roster,2025
 374,Derby County,219593,Craig Forsyth,D,1989-02-24T08:00Z,,ESPN roster,2025
 374,Derby County,223451,Matthew Clarke,D,1996-09-22T07:00Z,,ESPN roster,2025
@@ -970,6 +972,7 @@
 374,Derby County,320881,Oscar Fraulo,M,2003-12-06T08:00Z,,ESPN roster,2025
 374,Derby County,330607,Bobby Clark,M,2005-02-07T08:00Z,,ESPN roster,2025
 374,Derby County,345407,David Ozoh,M,2005-05-06T07:00Z,,ESPN roster,2025
+374,Derby County,5338208,Oliver Lukic,M,,,ESPN roster,2025
 374,Derby County,5289,Patrick Agyemang,F,2000-11-07T08:00Z,,ESPN roster,2025
 374,Derby County,194823,Carlton Morris,F,1995-12-16T08:00Z,,ESPN roster,2025
 374,Derby County,209626,Lars Jorgen Salvesen,F,1996-02-19T08:00Z,,ESPN roster,2025
@@ -1040,7 +1043,7 @@
 311,Oxford United,366234,Jamie McDonnell,M,2004-02-16T08:00Z,,ESPN roster,2025
 311,Oxford United,366990,Yunus Konak,M,2006-01-10T08:00Z,,ESPN roster,2025
 311,Oxford United,376377,Leo Snowden,F,,,ESPN roster,2025
-311,Oxford United,68601,Mark Harris,D,1998-12-29T08:00Z,,ESPN roster,2025
+311,Oxford United,68601,Mark Harris,F,1998-12-29T08:00Z,,ESPN roster,2025
 311,Oxford United,269541,Ole Romeny,F,2000-06-20T07:00Z,,ESPN roster,2025
 311,Oxford United,290180,Ruben Roosken,F,2000-03-02T08:00Z,,ESPN roster,2025
 311,Oxford United,293339,Tyler Goodrham,F,2003-08-07T07:00Z,,ESPN roster,2025

@@ -1,12 +1,8 @@
 ﻿date,home_team,away_team,home_goals,away_goals,home_corners,away_corners,league,season
-2026-11-29,AEK Athens,PAOK,3,0,,,希超,2026
-2026-11-29,Aris,Olympiacos Piraeus,0,0,,,希超,2026
-2026-11-29,OFI Crete,Levadiakos,1,0,,,希超,2026
 2026-12-06,PAOK,Volos,2,0,,,希超,2026
 2026-12-06,OFI Crete,Iraklis 1908,2,0,,,希超,2026
 2026-12-06,Panathinaikos,Aris,2,0,,,希超,2026
 2026-12-06,Asteras Tripolis,Kifisia,1,0,,,希超,2026
-2026-12-06,Kalamata,Levadiakos,3,0,,,希超,2026
 2026-12-07,Panetolikos,Atromitos,2,0,,,希超,2026
 2026-12-12,Levadiakos,Asteras Tripolis,1,0,,,希超,2026
 2026-12-12,Iraklis 1908,Aris,1,0,,,希超,2026
@@ -19,3 +15,7 @@
 2026-12-19,Kifisia,Atromitos,2,0,,,希超,2026
 2026-12-19,Asteras Tripolis,PAOK,1,0,,,希超,2026
 2026-12-19,Volos,Levadiakos,2,0,,,希超,2026
+2026-12-20,Aris,AEK Athens,0,0,,,希超,2026
+2026-12-20,OFI Crete,Kalamata,1,0,,,希超,2026
+2026-12-20,Panathinaikos,Iraklis 1908,3,0,,,希超,2026
+2026-12-20,Olympiacos Piraeus,Panetolikos,4,0,,,希超,2026

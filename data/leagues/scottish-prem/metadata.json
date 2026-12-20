@@ -1,10 +1,10 @@
 {
   "league_id": "scottish-prem",
   "name_zh": "蘇超",
-  "updated_at": "2026-12-19T22:50:13.426649+00:00",
+  "updated_at": "2026-12-20T23:08:29.665875+00:00",
   "fixtures": 684,
   "teams": 14,
-  "players": 423,
+  "players": 424,
   "corner_fixtures": 684,
   "sources": [
     "football-data.co.uk"
