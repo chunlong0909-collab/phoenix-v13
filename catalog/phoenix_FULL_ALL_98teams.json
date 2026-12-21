@@ -2,7 +2,7 @@
   "英超": {
     "target_teams": 20,
     "competition_code": "PL",
-    "updated_at": "2026-12-20T21:59:46.749145+00:00",
+    "updated_at": "2026-12-21T06:10:48.099393+00:00",
     "teams": [
       {
         "team_id": "1044",
@@ -5649,7 +5649,7 @@
             "player_id": "8065",
             "name": "Ben Chilwell",
             "pos": "Defence",
-            "age": 29,
+            "age": 30,
             "goals": null,
             "assists": null,
             "apps": null,
@@ -8223,7 +8223,7 @@
             "player_id": "192563",
             "name": "Giovanni Leoni",
             "pos": "Defence",
-            "age": 19,
+            "age": 20,
             "goals": null,
             "assists": null,
             "apps": null,
