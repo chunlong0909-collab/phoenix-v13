@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-14T16:50:50.718958+00:00",
+  "run_at": "2026-12-21T08:22:57.331205+00:00",
   "commit": true,
   "config": {
     "leagues": [
@@ -45,7 +45,7 @@
     "notify": "whatsapp"
   },
   "official_metadata": {
-    "checked_at": "2026-12-14T16:50:42.490834+00:00",
+    "checked_at": "2026-12-21T08:22:42.754077+00:00",
     "leagues": {
       "saudi-pro": {
         "provider": "Saudi Pro League official",
@@ -55,7 +55,7 @@
             "http_status": 200,
             "player_link_count": 27,
             "coach_field_found": true,
-            "content_sha256": "ca8dfd0b8eb47e6cf3a7440cf37c7125c00e53098b3efeef39222afedca26c0f",
+            "content_sha256": "04d7dafa553ce12e6a2e1ba3af96ef477a6205da1c62aa56ed1a0d3d639fde32",
             "source_url": "https://www.spl.com.sa/en/teams/diriyah/squad"
           },
           "NEOM (Sau)": {
@@ -63,7 +63,7 @@
             "http_status": 200,
             "player_link_count": 28,
             "coach_field_found": true,
-            "content_sha256": "7235108b0ff95cb69b8f060dd078a22000eeeb8f13d421d292a6bcea0fb7f4e4",
+            "content_sha256": "5d2c421df476df6e0229bab4ceff3b987f6cb087dc037e93f3506f4ebe1db662",
             "source_url": "https://www.spl.com.sa/en/teams/neom/squad"
           }
         },
@@ -73,7 +73,7 @@
           "diriyah_present": null,
           "neom_present": null,
           "parser_note": "null means the page rendered standings client-side and did not expose team names in static HTML",
-          "content_sha256": "bb98d90cbda30e71570ab3dda5c3de751ce1f30d83942bc310061cb30c9f5d42",
+          "content_sha256": "e0d303d388b4e1ef1bda40f64e0b04bb24b6e70f6b79372fb47bf0dc55a78e76",
           "source_url": "https://www.spl.com.sa/en/standings/index"
         }
       }
@@ -98,7 +98,7 @@
         "league": "西甲",
         "slug": "esp.1",
         "status": "accepted",
-        "ft_rows": 8,
+        "ft_rows": 9,
         "errors": []
       },
       {
@@ -106,7 +106,7 @@
         "league": "意甲",
         "slug": "ita.1",
         "status": "accepted",
-        "ft_rows": 7,
+        "ft_rows": 8,
         "errors": []
       },
       {
@@ -121,8 +121,8 @@
         "league_id": "ligue-1",
         "league": "法甲",
         "slug": "fra.1",
-        "status": "accepted",
-        "ft_rows": 8,
+        "status": "no_new_ft",
+        "ft_rows": 0,
         "errors": []
       },
       {
@@ -130,7 +130,7 @@
         "league": "日職J1",
         "slug": "jpn.1",
         "status": "accepted",
-        "ft_rows": 10,
+        "ft_rows": 8,
         "errors": []
       },
       {
@@ -145,8 +145,8 @@
         "league_id": "liga-mx",
         "league": "墨超",
         "slug": "mex.1",
-        "status": "accepted",
-        "ft_rows": 1,
+        "status": "no_new_ft",
+        "ft_rows": 0,
         "errors": []
       }
     ]
@@ -647,10 +647,10 @@
       "status": "skipped_no_API_FOOTBALL_TOKEN"
     }
   ],
-  "verified_ft_rows": 43423,
-  "espn_ft_rows": 51,
-  "team_snapshots": 1518,
-  "written_snapshots": 1518,
+  "verified_ft_rows": 43414,
+  "espn_ft_rows": 42,
+  "team_snapshots": 1507,
+  "written_snapshots": 1507,
   "al_hazem_directory_added": false,
   "al_hazem_stats_added": 1,
   "status": "committed"
