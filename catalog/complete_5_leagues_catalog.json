@@ -2,7 +2,7 @@
   "英超": {
     "target_teams": 20,
     "competition_code": "PL",
-    "updated_at": "2026-12-21T06:10:48.099393+00:00",
+    "updated_at": "2026-12-22T01:05:23.610427+00:00",
     "teams": [
       {
         "team_id": "1044",
@@ -4073,7 +4073,7 @@
             "player_id": "142075",
             "name": "Maxim De Cuyper",
             "pos": "Midfield",
-            "age": 25,
+            "age": 26,
             "goals": null,
             "assists": null,
             "apps": null,
@@ -77174,7 +77174,7 @@
   "J1聯賽": {
     "target_teams": 20,
     "competition_code": "J1",
-    "updated_at": "2026-12-21T10:37:50.806171+00:00",
+    "updated_at": "2026-12-22T10:16:27.346508+00:00",
     "teams": [
       {
         "team_id": "albirex-niigata",
