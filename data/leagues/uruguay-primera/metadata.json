@@ -1,10 +1,10 @@
 {
   "league_id": "uruguay-primera",
   "name_zh": "烏拉圭甲",
-  "updated_at": "2026-12-20T23:09:50.530439+00:00",
+  "updated_at": "2026-12-23T00:15:00.865947+00:00",
   "fixtures": 897,
   "teams": 20,
-  "players": 188,
+  "players": 182,
   "corner_fixtures": 0,
   "sources": [
     "ESPN scoreboard"

@@ -1,10 +1,10 @@
 {
   "league_id": "liga-mx",
   "name_zh": "墨超",
-  "updated_at": "2026-12-20T23:09:11.707371+00:00",
+  "updated_at": "2026-12-23T00:14:09.565123+00:00",
   "fixtures": 1021,
   "teams": 18,
-  "players": 593,
+  "players": 591,
   "corner_fixtures": 0,
   "sources": [
     "ESPN scoreboard"

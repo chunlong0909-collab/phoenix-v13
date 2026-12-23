@@ -1,10 +1,10 @@
 {
   "league_id": "laliga",
   "name_zh": "西甲",
-  "updated_at": "2026-12-20T23:03:59.805270+00:00",
+  "updated_at": "2026-12-23T00:08:08.262801+00:00",
   "fixtures": 1140,
   "teams": 26,
-  "players": 883,
+  "players": 885,
   "corner_fixtures": 1140,
   "sources": [
     "football-data.co.uk"

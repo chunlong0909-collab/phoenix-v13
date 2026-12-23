@@ -2,7 +2,7 @@
 229,Necaxa,364768,Javier Orantes,G,2005-06-22T07:00Z,,ESPN roster,2025
 229,Necaxa,379015,Luis Jiménez,G,2004-08-27T07:00Z,,ESPN roster,2025
 229,Necaxa,3099595,Christopher Josué Andrade Martín,G,,,ESPN roster,2025
-229,Necaxa,74070,Carlos Vargas,D,1999-02-14T08:00Z,,ESPN roster,2025
+229,Necaxa,74070,Carlos Vargas,F,1999-02-14T08:00Z,,ESPN roster,2025
 229,Necaxa,224736,Alexis Peña,D,1996-01-13T08:00Z,,ESPN roster,2025
 229,Necaxa,303329,Agustín Oliveros,D,1998-08-17T07:00Z,,ESPN roster,2025
 229,Necaxa,310751,Emilio Martínez,D,2003-02-02T08:00Z,,ESPN roster,2025
@@ -22,7 +22,7 @@
 229,Necaxa,365552,Javier Ruiz,M,2004-09-24T07:00Z,,ESPN roster,2025
 229,Necaxa,366699,Owen González,M,2003-07-20T07:00Z,,ESPN roster,2025
 229,Necaxa,371509,Israel Tello,M,2006-01-18T08:00Z,,ESPN roster,2025
-229,Necaxa,387739,Joshua Palacios,M,2007-01-01T08:00Z,,ESPN roster,2025
+229,Necaxa,387739,Joshua Palacios,M,2008-02-22T08:00Z,,ESPN roster,2025
 229,Necaxa,5323678,Leonardo Abimael Becerra Ramos,M,,,ESPN roster,2025
 229,Necaxa,262566,Julián Carranza,F,2000-05-22T07:00Z,,ESPN roster,2025
 229,Necaxa,313008,Kevin Rosero,F,1998-12-03T08:00Z,,ESPN roster,2025
@@ -55,7 +55,7 @@
 15720,Atlético de San Luis,333602,Sebastián Pérez-Bouquet,M,2003-06-22T07:00Z,,ESPN roster,2025
 15720,Atlético de San Luis,398289,Miguel García,M,2001-10-14T07:00Z,,ESPN roster,2025
 15720,Atlético de San Luis,152014,João Pedro,F,1992-03-09T08:00Z,,ESPN roster,2025
-15720,Atlético de San Luis,201060,Leonardo Flores,M,1995-08-05T07:00Z,,ESPN roster,2025
+15720,Atlético de San Luis,201060,Leonardo Flores,D,1997-05-17T07:00Z,,ESPN roster,2025
 15720,Atlético de San Luis,202539,Felipe Mora,F,1993-08-02T07:00Z,,ESPN roster,2025
 15720,Atlético de San Luis,297277,Santiago Muñoz,F,2002-08-14T07:00Z,,ESPN roster,2025
 15720,Atlético de San Luis,359828,Anderson Duarte,F,2004-03-23T08:00Z,,ESPN roster,2025
@@ -179,7 +179,7 @@
 219,Guadalajara,242614,Luis Romo,M,1995-06-05T07:00Z,,ESPN roster,2025
 219,Guadalajara,276398,Kevin Castañeda,M,1999-10-28T07:00Z,,ESPN roster,2025
 219,Guadalajara,277191,Jordan Carillo,M,2001-11-30T08:00Z,,ESPN roster,2025
-219,Guadalajara,303577,Brian Gutiérrez,D,2007-01-21T08:00Z,,ESPN roster,2025
+219,Guadalajara,303577,Brian Gutiérrez,M,2003-06-17T07:00Z,,ESPN roster,2025
 219,Guadalajara,371508,Cristian Inda,M,2007-10-07T07:00Z,,ESPN roster,2025
 219,Guadalajara,387984,Hugo Camberos,M,2007-01-21T08:00Z,,ESPN roster,2025
 219,Guadalajara,3113343,Leonel Calderón Oviedo,M,,,ESPN roster,2025
@@ -197,13 +197,13 @@
 233,Pumas UNAM,217532,Álvaro Angulo,D,1997-03-06T08:00Z,,ESPN roster,2025
 233,Pumas UNAM,228730,Cristian Calderón,D,1997-05-24T07:00Z,,ESPN roster,2025
 233,Pumas UNAM,236597,Nathan Silva,D,1997-05-06T07:00Z,,ESPN roster,2025
-233,Pumas UNAM,256877,Jesús Rivas,M,1997-04-06T08:00Z,,ESPN roster,2025
+233,Pumas UNAM,256877,Jesús Rivas,D,2002-10-29T08:00Z,,ESPN roster,2025
 233,Pumas UNAM,286879,Pablo Bennevendo,D,2000-01-03T08:00Z,,ESPN roster,2025
 233,Pumas UNAM,359267,Pablo Alfonso Monroy,D,2002-07-22T07:00Z,,ESPN roster,2025
 233,Pumas UNAM,399567,Kleber Carranza,D,2004-01-26T08:00Z,,ESPN roster,2025
 233,Pumas UNAM,400755,Angel Azuaje,D,2004-09-25T07:00Z,,ESPN roster,2025
 233,Pumas UNAM,3140511,Julio César Domínguez Castillejos,D,,,ESPN roster,2025
-233,Pumas UNAM,214383,Manuel Sánchez,D,1996-03-24T08:00Z,,ESPN roster,2025
+233,Pumas UNAM,214383,Manuel Sánchez,M,2006-02-06T08:00Z,,ESPN roster,2025
 233,Pumas UNAM,219508,Adalberto Carrasquilla,M,1998-11-28T08:00Z,,ESPN roster,2025
 233,Pumas UNAM,240144,Sebastián Córdova,M,1997-06-12T07:00Z,,ESPN roster,2025
 233,Pumas UNAM,265969,César Huerta,M,2000-12-03T08:00Z,,ESPN roster,2025
@@ -218,7 +218,7 @@
 233,Pumas UNAM,239983,Juninho,F,1996-11-21T08:00Z,,ESPN roster,2025
 233,Pumas UNAM,242715,Uriel Antuna,F,1997-08-21T07:00Z,,ESPN roster,2025
 233,Pumas UNAM,255942,Robert Morales,F,1999-03-17T08:00Z,,ESPN roster,2025
-233,Pumas UNAM,260054,Alan Medina,M,1998-04-10T07:00Z,,ESPN roster,2025
+233,Pumas UNAM,260054,Alan Medina,F,1997-08-19T07:00Z,,ESPN roster,2025
 233,Pumas UNAM,317831,Luciano Herrera,F,1996-05-31T07:00Z,,ESPN roster,2025
 233,Pumas UNAM,365862,Santiago López,F,2005-06-10T07:00Z,,ESPN roster,2025
 17851,FC Juárez,239573,Sebastián Jurado,G,1997-09-28T07:00Z,,ESPN roster,2025
@@ -259,7 +259,7 @@
 225,Santos,236368,Carlos Acevedo,G,1996-04-19T07:00Z,,ESPN roster,2025
 225,Santos,301897,Hector Holguin Perez,G,2001-04-24T07:00Z,,ESPN roster,2025
 225,Santos,3123549,Sergio Jesús Barajas Aguilera,G,,,ESPN roster,2025
-225,Santos,96526,Jonathan Pérez,D,2005-10-27T07:00Z,,ESPN roster,2025
+225,Santos,96526,Jonathan Pérez,M,2003-01-18T08:00Z,,ESPN roster,2025
 225,Santos,173063,José Abella,D,1994-02-10T08:00Z,,ESPN roster,2025
 225,Santos,255945,Franco Pardo,D,1997-04-05T08:00Z,,ESPN roster,2025
 225,Santos,287252,Mauricio Cuevas,D,2003-02-10T08:00Z,,ESPN roster,2025
@@ -330,7 +330,7 @@
 10125,Tijuana,175155,Antonio Rodríguez,G,1992-07-04T07:00Z,,ESPN roster,2025
 10125,Tijuana,284928,Jorge Hernández,G,1998-12-07T08:00Z,,ESPN roster,2025
 10125,Tijuana,178142,Rafael Fernández,D,2000-08-05T07:00Z,,ESPN roster,2025
-10125,Tijuana,189834,Jesus Vega,F,1985-05-23T07:00Z,,ESPN roster,2025
+10125,Tijuana,189834,Jesus Vega,D,2000-03-18T08:00Z,,ESPN roster,2025
 10125,Tijuana,206158,Jesús Gómez,D,2002-01-31T08:00Z,,ESPN roster,2025
 10125,Tijuana,222363,Unai Bilbao,D,1994-02-04T08:00Z,,ESPN roster,2025
 10125,Tijuana,286665,Jackson Porozo,D,2000-08-04T07:00Z,,ESPN roster,2025
@@ -449,7 +449,7 @@
 231,Puebla,356340,Mathías Tomás,M,2001-01-30T08:00Z,,ESPN roster,2025
 231,Puebla,371497,Lucas Camilo,M,2006-05-25T07:00Z,,ESPN roster,2025
 231,Puebla,227939,Brayan Garnica,F,1996-05-27T07:00Z,,ESPN roster,2025
-231,Puebla,275651,Kevin Velasco,F,1999-09-03T07:00Z,,ESPN roster,2025
+231,Puebla,275651,Kevin Velasco,F,1997-04-30T07:00Z,,ESPN roster,2025
 231,Puebla,308491,Eduardo Mustre,F,2003-01-21T08:00Z,,ESPN roster,2025
 231,Puebla,312382,Ignacio Maestro Puch,F,2003-08-13T07:00Z,,ESPN roster,2025
 231,Puebla,316225,Luifer Hernández,F,2001-04-28T07:00Z,,ESPN roster,2025
@@ -486,7 +486,6 @@
 216,Atlas,219646,Ryan Mmaee,F,1997-11-01T08:00Z,,ESPN roster,2025
 216,Atlas,309574,Florián Monzón,F,2001-01-03T08:00Z,,ESPN roster,2025
 216,Atlas,342048,Duk,F,2000-02-16T08:00Z,,ESPN roster,2025
-216,Atlas,403848,Luis Gamboa,F,2008-10-25T07:00Z,,ESPN roster,2025
 216,Atlas,407291,José Martín,F,2007-05-19T07:00Z,,ESPN roster,2025
 20702,Mazatlán FC,265865,Víctor Alcaráz,G,2000-01-08T08:00Z,,ESPN roster,2025
 20702,Mazatlán FC,304336,Ricardo Rodríguez,G,2001-03-15T08:00Z,,ESPN roster,2025
@@ -529,7 +528,6 @@
 223,Toluca,184845,Luis García,G,1992-12-31T08:00Z,,ESPN roster,2025
 223,Toluca,337128,Ronaldo Dimas,G,2002-03-28T08:00Z,,ESPN roster,2025
 223,Toluca,397488,David Shrem,G,2005-08-18T07:00Z,,ESPN roster,2025
-223,Toluca,128179,Luis Navarrete,D,2006-08-23T07:00Z,,ESPN roster,2025
 223,Toluca,132098,Jesús Gallardo,D,1994-08-15T07:00Z,,ESPN roster,2025
 223,Toluca,158275,Luan,D,1993-05-10T07:00Z,,ESPN roster,2025
 223,Toluca,159279,Antonio Briseño,D,1994-02-05T08:00Z,,ESPN roster,2025
@@ -539,10 +537,10 @@
 223,Toluca,288735,Federico Pereira,D,2000-02-24T08:00Z,,ESPN roster,2025
 223,Toluca,338878,Everardo López,D,2005-03-23T08:00Z,,ESPN roster,2025
 223,Toluca,411317,Erick Orta,D,2007-02-17T08:00Z,,ESPN roster,2025
-223,Toluca,57149,Nicolás Castro,M,1990-05-11T07:00Z,,ESPN roster,2025
-223,Toluca,128422,Franco Romero,D,1995-02-11T08:00Z,,ESPN roster,2025
+223,Toluca,57149,Nicolás Castro,M,2000-11-01T08:00Z,,ESPN roster,2025
+223,Toluca,128422,Franco Romero,M,2000-04-23T07:00Z,,ESPN roster,2025
 223,Toluca,194311,Érick Gutiérrez,M,1995-06-15T07:00Z,,ESPN roster,2025
-223,Toluca,202164,Fernando Arce,M,1995-05-01T07:00Z,,ESPN roster,2025
+223,Toluca,202164,Fernando Arce,M,1996-11-27T08:00Z,,ESPN roster,2025
 223,Toluca,219470,Víctor Guzmán,M,1995-02-03T08:00Z,,ESPN roster,2025
 223,Toluca,269177,Jorge Díaz,M,1998-07-27T07:00Z,,ESPN roster,2025
 223,Toluca,272395,Marcel Ruiz,M,2000-10-26T07:00Z,,ESPN roster,2025
@@ -564,7 +562,7 @@
 228,León,335959,Oscar García,G,2003-07-02T07:00Z,,ESPN roster,2025
 228,León,3118754,Irving Omar Martínez Gutiérrez,G,,,ESPN roster,2025
 228,León,88781,Juan Guevara,D,2001-06-27T07:00Z,,ESPN roster,2025
-228,León,190559,Sebastian Vegas,D,2009-10-09T07:00Z,,ESPN roster,2025
+228,León,190559,Sebastián Vegas,D,1996-12-04T08:00Z,,ESPN roster,2025
 228,León,195695,Iván Moreno,D,1998-01-17T08:00Z,,ESPN roster,2025
 228,León,199163,Rodrigo Echeverría,D,1995-04-07T07:00Z,,ESPN roster,2025
 228,León,215619,Paul Saracho,D,1997-06-04T07:00Z,,ESPN roster,2025
@@ -584,7 +582,7 @@
 228,León,317509,Daniel Arcila,M,2002-03-16T08:00Z,,ESPN roster,2025
 228,León,323772,Ángel Estrada,M,2003-01-20T08:00Z,,ESPN roster,2025
 228,León,356574,Juan Domínguez,M,1998-10-30T08:00Z,,ESPN roster,2025
-228,León,372142,Jesús Lara,G,2006-06-20T07:00Z,,ESPN roster,2025
+228,León,372142,Jesús Lara,M,2005-02-09T08:00Z,,ESPN roster,2025
 228,León,386922,Luis Valadez,M,2004-02-04T08:00Z,,ESPN roster,2025
 228,León,3118755,Isaac Alfredo Espinosa Salinas,M,,,ESPN roster,2025
 228,León,195326,Ismael Díaz,F,1997-05-12T07:00Z,,ESPN roster,2025

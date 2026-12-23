@@ -1,13 +1,9 @@
 ﻿team_id,team_name,player_id,player_name,position,date_born,nationality,source,season
-17,Rosario Central,176808,Axel Werner,G,1996-02-28T08:00Z,,ESPN roster,2025
-17,Rosario Central,195621,Jeremias Ledesma,G,1993-02-13T08:00Z,,ESPN roster,2025
 17,Rosario Central,383014,Damian Fernandez,G,2003-04-28T07:00Z,,ESPN roster,2025
 17,Rosario Central,199960,Juan Komar,D,1996-08-13T07:00Z,,ESPN roster,2025
-17,Rosario Central,202499,Alexis Soto,D,1993-10-20T07:00Z,,ESPN roster,2025
 17,Rosario Central,255382,Facundo Mallo,D,1995-01-16T08:00Z,,ESPN roster,2025
 17,Rosario Central,262567,Emanuel Coronel,D,1997-02-01T08:00Z,,ESPN roster,2025
 17,Rosario Central,270968,Sebastian Zaracho,D,1999-01-20T08:00Z,,ESPN roster,2025
-17,Rosario Central,285885,Gastón Ávila,D,2001-09-30T07:00Z,,ESPN roster,2025
 17,Rosario Central,290803,Lucas Ramos,D,2006-01-13T08:00Z,,ESPN roster,2025
 17,Rosario Central,307599,Agustín Sández,D,2001-01-16T08:00Z,,ESPN roster,2025
 17,Rosario Central,338923,Juan Giménez,D,2006-04-27T07:00Z,,ESPN roster,2025
@@ -36,8 +32,6 @@
 17,Rosario Central,146689,Marcelo Cabrera,F,2006-09-10T07:00Z,,ESPN roster,2025
 17,Rosario Central,241544,Enzo Copetti,F,1996-01-16T08:00Z,,ESPN roster,2025
 17,Rosario Central,271226,Tomas Badaloni,F,2000-05-02T07:00Z,,ESPN roster,2025
-17,Rosario Central,335238,Julián Fernández,F,2004-01-30T08:00Z,,ESPN roster,2025
-3,Argentinos Juniors,200687,Brayan Cortés,G,1995-03-11T08:00Z,,ESPN roster,2025
 3,Argentinos Juniors,335365,Gonzalo Siri Payer,G,2003-02-01T08:00Z,,ESPN roster,2025
 3,Argentinos Juniors,361419,Agustín Mangiaut,G,2004-05-24T07:00Z,,ESPN roster,2025
 3,Argentinos Juniors,172540,Erik Godoy,D,1993-08-16T07:00Z,,ESPN roster,2025
@@ -46,7 +40,6 @@
 3,Argentinos Juniors,220097,Luciano Sánchez,D,1994-01-25T08:00Z,,ESPN roster,2025
 3,Argentinos Juniors,235873,Claudio Bravo,D,1997-03-13T08:00Z,,ESPN roster,2025
 3,Argentinos Juniors,269818,Francisco Álvarez,D,2000-02-26T08:00Z,,ESPN roster,2025
-3,Argentinos Juniors,290507,Franco Paredes,D,1999-03-18T08:00Z,,ESPN roster,2025
 3,Argentinos Juniors,318200,Alan Nuñez,D,2004-10-01T07:00Z,,ESPN roster,2025
 3,Argentinos Juniors,361410,Kevin Coronel,D,2004-08-11T07:00Z,,ESPN roster,2025
 3,Argentinos Juniors,382930,Thiago Gómez,D,2006-03-18T08:00Z,,ESPN roster,2025
@@ -54,16 +47,13 @@
 3,Argentinos Juniors,419107,Santino Gianini,D,2008-09-24T07:00Z,,ESPN roster,2025
 3,Argentinos Juniors,130029,Federico Mancuello,M,1989-03-26T08:00Z,,ESPN roster,2025
 3,Argentinos Juniors,142172,Facundo Gutiérrez,M,1997-06-03T07:00Z,,ESPN roster,2025
-3,Argentinos Juniors,160646,Hernan Lopez,M,2000-09-07T07:00Z,,ESPN roster,2025
 3,Argentinos Juniors,195711,Nicolás Oroz,M,1994-04-01T08:00Z,,ESPN roster,2025
 3,Argentinos Juniors,288739,Gabriel Florentín,M,1999-03-13T08:00Z,,ESPN roster,2025
-3,Argentinos Juniors,309471,Gino Infantino,M,2003-05-19T07:00Z,,ESPN roster,2025
 3,Argentinos Juniors,311120,Joaquin Gho,M,2003-05-14T07:00Z,,ESPN roster,2025
 3,Argentinos Juniors,318247,Emiliano Viveros,M,2002-09-30T07:00Z,,ESPN roster,2025
 3,Argentinos Juniors,101537,Matías Giménez,F,1999-03-06T08:00Z,,ESPN roster,2025
 3,Argentinos Juniors,233932,Tomás Molina,F,1995-04-12T07:00Z,,ESPN roster,2025
 3,Argentinos Juniors,270364,Gastón Verón,F,2001-04-23T07:00Z,,ESPN roster,2025
-3,Argentinos Juniors,345269,Ryoga Kida,F,2005-07-15T07:00Z,,ESPN roster,2025
 3,Argentinos Juniors,382948,Diego Porcel,F,2005-01-21T08:00Z,,ESPN roster,2025
 3,Argentinos Juniors,382949,Benjamín Rey,F,2007-03-08T08:00Z,,ESPN roster,2025
 3,Argentinos Juniors,404537,Facundo Jainikoski,F,2008-03-15T07:00Z,,ESPN roster,2025
@@ -72,7 +62,7 @@
 8950,Defensa y Justicia,264960,Lautaro Amade,G,1999-12-21T08:00Z,,ESPN roster,2025
 8950,Defensa y Justicia,273253,Matias Borgogno,G,1998-08-21T07:00Z,,ESPN roster,2025
 8950,Defensa y Justicia,120682,Damián Fernández,D,2001-01-02T08:00Z,,ESPN roster,2025
-8950,Defensa y Justicia,225153,Fernando Román,D,2001-02-23T08:00Z,,ESPN roster,2025
+8950,Defensa y Justicia,225153,Fernando Román,D,1998-11-20T08:00Z,,ESPN roster,2025
 8950,Defensa y Justicia,228387,Héctor Martínez,D,1998-01-21T08:00Z,,ESPN roster,2025
 8950,Defensa y Justicia,292176,Lucas Souto,D,1998-10-11T07:00Z,,ESPN roster,2025
 8950,Defensa y Justicia,336114,Esteban Lucero,D,2005-07-29T07:00Z,,ESPN roster,2025
@@ -87,7 +77,7 @@
 8950,Defensa y Justicia,192087,César Pérez,M,2002-11-29T08:00Z,,ESPN roster,2025
 8950,Defensa y Justicia,195729,Domingo Blanco,M,1995-04-22T07:00Z,,ESPN roster,2025
 8950,Defensa y Justicia,204779,Máximo Rodríguez,M,2005-02-05T08:00Z,,ESPN roster,2025
-8950,Defensa y Justicia,271473,Santiago Sosa,M,1999-05-03T07:00Z,,ESPN roster,2025
+8950,Defensa y Justicia,271473,Santiago Sosa,M,2005-01-30T08:00Z,,ESPN roster,2025
 8950,Defensa y Justicia,303319,Aaron Molinas,M,2000-08-02T07:00Z,,ESPN roster,2025
 8950,Defensa y Justicia,310786,Ayrton Portillo,M,2000-08-18T07:00Z,,ESPN roster,2025
 8950,Defensa y Justicia,324104,Nicolás Palavecino,M,2003-03-29T08:00Z,,ESPN roster,2025
@@ -96,10 +86,10 @@
 8950,Defensa y Justicia,3102501,Máximo Jonás Cabrera,M,,,ESPN roster,2025
 8950,Defensa y Justicia,3107948,Thiago Lionel Martínez,M,,,ESPN roster,2025
 8950,Defensa y Justicia,40376,Leandro Miguel Fernandez,F,1991-03-12T08:00Z,,ESPN roster,2025
-8950,Defensa y Justicia,206740,Facundo Altamira,F,2001-08-03T07:00Z,,ESPN roster,2025
+8950,Defensa y Justicia,206740,Facundo Altamirano,G,1996-03-21T08:00Z,,ESPN roster,2025
 8950,Defensa y Justicia,284845,Juan Gutiérrez,F,2002-02-04T08:00Z,,ESPN roster,2025
 8950,Defensa y Justicia,301971,Agustin Hausch,F,2003-05-21T07:00Z,,ESPN roster,2025
-8950,Defensa y Justicia,361299,Tomás Pérez,M,2005-08-26T07:00Z,,ESPN roster,2025
+8950,Defensa y Justicia,361299,Tomas Perez,F,2006-04-27T07:00Z,,ESPN roster,2025
 8950,Defensa y Justicia,366938,Jeremías Lucco,F,2005-12-10T08:00Z,,ESPN roster,2025
 8950,Defensa y Justicia,406297,Tiziano Perrota,F,2006-11-25T08:00Z,,ESPN roster,2025
 8950,Defensa y Justicia,420695,Alan Coria,F,2007-06-18T07:00Z,,ESPN roster,2025
@@ -120,7 +110,6 @@
 10,Huracán,402646,Martín Soto,D,2007-12-01T08:00Z,,ESPN roster,2025
 10,Huracán,3119880,Fabrizio Martínez,D,,,ESPN roster,2025
 10,Huracán,139679,Leonardo Gil,M,1991-05-31T07:00Z,,ESPN roster,2025
-10,Huracán,147183,Rodrigo Fernández,F,2007-01-24T08:00Z,,ESPN roster,2025
 10,Huracán,192234,Óscar Romero,M,1992-07-04T07:00Z,,ESPN roster,2025
 10,Huracán,236365,Emmanuel Ojeda,M,1997-11-05T08:00Z,,ESPN roster,2025
 10,Huracán,241479,Facundo Waller,M,1997-04-09T07:00Z,,ESPN roster,2025
@@ -221,13 +210,11 @@
 8,Estudiantes de La Plata,250467,Santiago Arzamendia,D,1998-05-05T07:00Z,,ESPN roster,2025
 8,Estudiantes de La Plata,276020,Eric Meza,D,1999-04-08T07:00Z,,ESPN roster,2025
 8,Estudiantes de La Plata,301955,Gastón Benedetti,D,2001-03-29T08:00Z,,ESPN roster,2025
-8,Estudiantes de La Plata,318082,Eros Mancuso,D,1999-04-17T07:00Z,,ESPN roster,2025
 8,Estudiantes de La Plata,331043,Santiago Núñez,D,2000-04-29T07:00Z,,ESPN roster,2025
 8,Estudiantes de La Plata,376472,Valente Pierani,D,2006-02-22T08:00Z,,ESPN roster,2025
 8,Estudiantes de La Plata,383028,Faustino Messina,D,2006-05-04T07:00Z,,ESPN roster,2025
 8,Estudiantes de La Plata,383029,Matías Magdaleno,D,2007-02-06T08:00Z,,ESPN roster,2025
 8,Estudiantes de La Plata,402554,Máximo Desábato,D,2005-06-06T07:00Z,,ESPN roster,2025
-8,Estudiantes de La Plata,403329,Tomas Palacios,D,2003-04-28T07:00Z,,ESPN roster,2025
 8,Estudiantes de La Plata,3096791,Jorge Nivar Georgieff,D,,,ESPN roster,2025
 8,Estudiantes de La Plata,102240,José Sosa,M,1985-06-19T07:00Z,,ESPN roster,2025
 8,Estudiantes de La Plata,220094,Jalil Elías,M,1996-04-25T07:00Z,,ESPN roster,2025
@@ -238,7 +225,6 @@
 8,Estudiantes de La Plata,307659,Miguel Monsalve,M,2004-02-27T08:00Z,,ESPN roster,2025
 8,Estudiantes de La Plata,309429,Bautista Kociubinski,M,2001-04-26T07:00Z,,ESPN roster,2025
 8,Estudiantes de La Plata,339804,Baltasar Rodríguez,M,2003-07-09T07:00Z,,ESPN roster,2025
-8,Estudiantes de La Plata,361416,Thiago González,M,2007-05-16T07:00Z,,ESPN roster,2025
 8,Estudiantes de La Plata,361515,Axel Atum,M,2006-01-02T08:00Z,,ESPN roster,2025
 8,Estudiantes de La Plata,383026,Franco Basualdo,M,2007-02-05T08:00Z,,ESPN roster,2025
 8,Estudiantes de La Plata,402563,Bautista Molinari,M,2006-08-29T07:00Z,,ESPN roster,2025
@@ -251,7 +237,6 @@
 8,Estudiantes de La Plata,195638,Joaquín Correa,F,1994-08-13T07:00Z,,ESPN roster,2025
 8,Estudiantes de La Plata,264844,Edwin Cetre,F,1998-01-01T08:00Z,,ESPN roster,2025
 8,Estudiantes de La Plata,276024,Adolfo Gaich,F,1999-02-26T08:00Z,,ESPN roster,2025
-8,Estudiantes de La Plata,309131,Brian Aguirre,D,2000-07-28T07:00Z,,ESPN roster,2025
 8,Estudiantes de La Plata,316649,Fabricio Pérez,F,2005-12-07T08:00Z,,ESPN roster,2025
 8,Estudiantes de La Plata,383022,Joaquín Tobio Burgos,F,2004-12-14T08:00Z,,ESPN roster,2025
 8,Estudiantes de La Plata,383223,Benjamín Sagues,F,2007-01-22T08:00Z,,ESPN roster,2025
@@ -266,7 +251,7 @@
 7767,Tigre,421331,Máximo Leguizamón,G,2007-06-26T07:00Z,,ESPN roster,2025
 7767,Tigre,104108,Juan Villalba,D,2006-03-15T08:00Z,,ESPN roster,2025
 7767,Tigre,175964,Ramón Arias,D,1992-07-27T07:00Z,,ESPN roster,2025
-7767,Tigre,186572,Federico Álvarez,M,2001-04-05T07:00Z,,ESPN roster,2025
+7767,Tigre,186572,Federico Álvarez,D,1994-08-07T07:00Z,,ESPN roster,2025
 7767,Tigre,204887,Guillermo Soto,D,1994-01-19T08:00Z,,ESPN roster,2025
 7767,Tigre,215871,Joaquín Laso,D,1990-07-04T07:00Z,,ESPN roster,2025
 7767,Tigre,315722,Alan Barrionuevo,D,1997-01-02T08:00Z,,ESPN roster,2025
@@ -281,7 +266,7 @@
 7767,Tigre,3097410,Alex Emanuel González,D,,,ESPN roster,2025
 7767,Tigre,3097422,Lucas Gabriel Molas,D,,,ESPN roster,2025
 7767,Tigre,146941,Gonzalo Martínez,M,1993-06-13T07:00Z,,ESPN roster,2025
-7767,Tigre,163875,Marco Rivas,M,2008-05-15T07:00Z,,ESPN roster,2025
+7767,Tigre,163875,Marco Rivas,M,1991-04-20T07:00Z,,ESPN roster,2025
 7767,Tigre,292042,Hector Garay,M,1999-06-12T07:00Z,,ESPN roster,2025
 7767,Tigre,310747,Sebastián Medina,M,2000-03-15T08:00Z,,ESPN roster,2025
 7767,Tigre,323250,Bruno Leyes,M,2001-10-30T08:00Z,,ESPN roster,2025
@@ -342,6 +327,7 @@
 19,Talleres (Córdoba),396616,Valentín Dávila,F,2007-01-19T08:00Z,,ESPN roster,2025
 19,Talleres (Córdoba),402602,Ignacio Alastra,F,2007-10-29T07:00Z,,ESPN roster,2025
 19,Talleres (Córdoba),402606,Emiliano Chiavassa,F,2006-01-02T08:00Z,,ESPN roster,2025
+11,Independiente,5338687,Fernando Sebastián Da Rosa,-,,,ESPN roster,2025
 11,Independiente,154747,Rodrigo Rey,G,1991-03-08T08:00Z,,ESPN roster,2025
 11,Independiente,203067,Santiago Mele,G,1997-09-06T07:00Z,,ESPN roster,2025
 11,Independiente,276303,Joaquín Blázquez,G,2001-01-28T08:00Z,,ESPN roster,2025
@@ -392,13 +378,13 @@
 11989,Central Córdoba (Santiago del Estero),368151,Lucas Bernabéu,D,2004-01-07T08:00Z,,ESPN roster,2025
 11989,Central Córdoba (Santiago del Estero),382884,Yuri Casermeiro,D,2002-03-12T08:00Z,,ESPN roster,2025
 11989,Central Córdoba (Santiago del Estero),412316,Nicolás Garrido,D,2005-07-28T07:00Z,,ESPN roster,2025
-11989,Central Córdoba (Santiago del Estero),418045,Agustín Romero,F,2008-09-03T07:00Z,,ESPN roster,2025
+11989,Central Córdoba (Santiago del Estero),418045,Agustín Romero,D,2006-11-02T08:00Z,,ESPN roster,2025
 11989,Central Córdoba (Santiago del Estero),3144422,Enzo Tiziano Ramirez Suarez,D,,,ESPN roster,2025
 11989,Central Córdoba (Santiago del Estero),5328020,Facundo Alejandro Roldán,D,,,ESPN roster,2025
 11989,Central Córdoba (Santiago del Estero),5331961,Santiago Javier Noguera Jurevicius,D,,,ESPN roster,2025
-11989,Central Córdoba (Santiago del Estero),218440,Matias Vera,G,2006-02-07T08:00Z,,ESPN roster,2025
+11989,Central Córdoba (Santiago del Estero),218440,Matías Vera,M,1995-11-20T08:00Z,,ESPN roster,2025
 11989,Central Córdoba (Santiago del Estero),233324,Fernando Juárez,M,1998-08-23T07:00Z,,ESPN roster,2025
-11989,Central Córdoba (Santiago del Estero),276229,Lucas González,F,1997-10-18T07:00Z,,ESPN roster,2025
+11989,Central Córdoba (Santiago del Estero),276229,Lucas González,M,1999-10-31T07:00Z,,ESPN roster,2025
 11989,Central Córdoba (Santiago del Estero),292018,Marco Iacobellis,M,1999-12-27T08:00Z,,ESPN roster,2025
 11989,Central Córdoba (Santiago del Estero),318767,Thiago Cravero,M,2002-10-03T07:00Z,,ESPN roster,2025
 11989,Central Córdoba (Santiago del Estero),335363,Juan Cardozo,M,2004-02-24T08:00Z,,ESPN roster,2025
@@ -421,7 +407,7 @@
 16,River Plate,412313,Franco Jaroszewicz,G,2006-12-06T08:00Z,,ESPN roster,2025
 16,River Plate,119289,Nicolás Otamendi,D,1988-02-12T08:00Z,,ESPN roster,2025
 16,River Plate,157557,Marcos Acuña,D,1991-10-28T08:00Z,,ESPN roster,2025
-16,River Plate,184658,Juan Portillo,D,2000-05-18T07:00Z,,ESPN roster,2025
+16,River Plate,184658,Juan Carlos Portillo,M,1991-12-26T08:00Z,,ESPN roster,2025
 16,River Plate,208642,Giovanni González,D,1994-09-20T07:00Z,,ESPN roster,2025
 16,River Plate,219086,Lucas Martínez Quarta,D,1996-05-10T07:00Z,,ESPN roster,2025
 16,River Plate,228262,Gonzalo Montiel,D,1997-01-01T08:00Z,,ESPN roster,2025
@@ -436,12 +422,9 @@
 16,River Plate,5334175,Benjamín Rodríguez,D,,,ESPN roster,2025
 16,River Plate,164158,Juan Meza,M,2008-03-14T07:00Z,,ESPN roster,2025
 16,River Plate,199775,Mauro Arambarri,M,1995-09-30T07:00Z,,ESPN roster,2025
-16,River Plate,272319,Fausto Vera,M,2000-03-26T08:00Z,,ESPN roster,2025
 16,River Plate,277208,Thiago Almada,M,2001-04-26T07:00Z,,ESPN roster,2025
-16,River Plate,280381,Lucas Beltrán,M,2001-03-29T08:00Z,,ESPN roster,2025
 16,River Plate,286406,Aníbal Moreno,M,1999-05-13T07:00Z,,ESPN roster,2025
 16,River Plate,307332,Tomás Galván,M,2000-04-11T07:00Z,,ESPN roster,2025
-16,River Plate,411158,Thiago Acosta,M,2005-02-25T08:00Z,,ESPN roster,2025
 16,River Plate,413765,Santiago Espíndola,M,2008-03-17T07:00Z,,ESPN roster,2025
 16,River Plate,421515,Jonathan Spiff,M,2007-02-23T08:00Z,,ESPN roster,2025
 16,River Plate,421516,Lucas Silva,M,2007-02-26T08:00Z,,ESPN roster,2025
@@ -465,12 +448,9 @@
 7764,Platense,3518,Ignacio Vázquez,D,1997-05-15T07:00Z,,ESPN roster,2025
 7764,Platense,200303,Víctor Cuesta,D,1988-11-19T08:00Z,,ESPN roster,2025
 7764,Platense,255711,Gonzalo Goñi,D,1998-08-16T07:00Z,,ESPN roster,2025
-7764,Platense,292394,Agustín Lagos,D,2001-10-09T07:00Z,,ESPN roster,2025
 7764,Platense,319195,Juan Ignacio Saborido,D,1998-04-25T07:00Z,,ESPN roster,2025
 7764,Platense,335100,Tomas Silva,D,2003-03-08T08:00Z,,ESPN roster,2025
-7764,Platense,357498,Santiago Quirós,D,2003-03-04T08:00Z,,ESPN roster,2025
 7764,Platense,358106,Eugenio Raggio,D,2001-08-31T07:00Z,,ESPN roster,2025
-7764,Platense,382974,Mateo Mendia,D,2004-02-03T08:00Z,,ESPN roster,2025
 7764,Platense,393103,Fabricio Gabriel López,D,2002-11-21T08:00Z,,ESPN roster,2025
 7764,Platense,406528,Celías Ingenthron,D,2008-06-28T07:00Z,,ESPN roster,2025
 7764,Platense,409377,Agustín Maglione,D,2006-01-09T08:00Z,,ESPN roster,2025
@@ -479,14 +459,10 @@
 7764,Platense,3096827,Tomás Giménez Haase,D,,,ESPN roster,2025
 7764,Platense,3096878,Axel Joaquín Guzmán,D,,,ESPN roster,2025
 7764,Platense,166297,Ivan Gomez,M,1997-02-28T08:00Z,,ESPN roster,2025
-7764,Platense,204346,Leonardo Heredia,M,1996-01-11T08:00Z,,ESPN roster,2025
-7764,Platense,274441,Pablo Thomaz,F,1999-09-07T07:00Z,,ESPN roster,2025
-7764,Platense,287496,Martín Barrios,M,1999-01-24T08:00Z,,ESPN roster,2025
+7764,Platense,274441,Pablo Ferreira,M,2004-10-23T07:00Z,,ESPN roster,2025
 7764,Platense,318306,Agustín Funes,M,2004-01-27T08:00Z,,ESPN roster,2025
 7764,Platense,322911,Franco Zapiola,M,2001-02-19T08:00Z,,ESPN roster,2025
-7764,Platense,379729,Maximiliano Amarfil,M,2001-03-11T08:00Z,,ESPN roster,2025
 7764,Platense,379789,Franco Minerva,M,2006-01-31T08:00Z,,ESPN roster,2025
-7764,Platense,382979,Santiago Dalmasso,M,2004-06-18T07:00Z,,ESPN roster,2025
 7764,Platense,387782,Felipe Bussio,M,2004-06-16T07:00Z,,ESPN roster,2025
 7764,Platense,403332,Demian Troya,M,2005-03-22T08:00Z,,ESPN roster,2025
 7764,Platense,3096764,Santiago Agustin Bouhet,M,,,ESPN roster,2025
@@ -495,15 +471,10 @@
 7764,Platense,206681,Augusto Lotti,F,1996-06-10T07:00Z,,ESPN roster,2025
 7764,Platense,213170,Guido Mainero,F,1995-03-23T08:00Z,,ESPN roster,2025
 7764,Platense,233948,Bautista Merlini,F,1995-07-04T07:00Z,,ESPN roster,2025
-7764,Platense,252202,Gastón Togni,F,1997-09-20T07:00Z,,ESPN roster,2025
-7764,Platense,285245,Juan Gauto,F,2004-06-02T07:00Z,,ESPN roster,2025
 7764,Platense,285380,Gonzalo Lencina,F,1997-10-18T07:00Z,,ESPN roster,2025
 7764,Platense,287687,Bruno Sepúlveda,F,1992-09-17T07:00Z,,ESPN roster,2025
-7764,Platense,301515,Héctor Bobadilla,F,2001-06-08T07:00Z,,ESPN roster,2025
-7764,Platense,310736,Nicolas Retamar,F,1999-02-06T08:00Z,,ESPN roster,2025
 7764,Platense,335536,Luciano Giménez,F,2000-02-18T08:00Z,,ESPN roster,2025
 7764,Platense,377572,Manuel Tucker,F,2004-10-31T07:00Z,,ESPN roster,2025
-7764,Platense,382915,Tomás Nasif,F,2004-01-02T08:00Z,,ESPN roster,2025
 7764,Platense,421590,Fausto San Pedro,F,2008-02-23T08:00Z,,ESPN roster,2025
 7764,Platense,3096785,Alejandro Daniel Vera,F,,,ESPN roster,2025
 7764,Platense,3096810,Matías Ariel Ramírez,F,,,ESPN roster,2025
@@ -599,7 +570,7 @@
 12,Lanús,79072,Juan Mujica,M,2007-06-15T07:00Z,,ESPN roster,2025
 12,Lanús,114995,Felipe Peña,M,2001-04-05T07:00Z,,ESPN roster,2025
 12,Lanús,124364,Eduardo Salvio,M,1990-07-13T07:00Z,,ESPN roster,2025
-12,Lanús,179904,Matias Sepulveda,F,2006-05-19T07:00Z,,ESPN roster,2025
+12,Lanús,179904,Matías Sepúlveda,M,1999-03-12T08:00Z,,ESPN roster,2025
 12,Lanús,189810,Ramiro Carrera,M,1993-10-24T07:00Z,,ESPN roster,2025
 12,Lanús,197573,Raúl Loaiza,M,1994-06-08T07:00Z,,ESPN roster,2025
 12,Lanús,199651,Marcelino Moreno,M,1995-06-25T07:00Z,,ESPN roster,2025
@@ -608,7 +579,7 @@
 12,Lanús,336893,Ian López,M,2007-02-13T08:00Z,,ESPN roster,2025
 12,Lanús,376477,Thiago Laplace,M,2006-04-03T07:00Z,,ESPN roster,2025
 12,Lanús,382831,Agustín Medina,M,2006-10-24T07:00Z,,ESPN roster,2025
-12,Lanús,410593,Ragnheidur Jónsdóttir,D,2006-01-14T08:00Z,,ESPN roster,2025
+12,Lanús,410593,Ragnheidur Jónsdóttir,M,2008-07-26T07:00Z,,ESPN roster,2025
 12,Lanús,421453,Tiago Domínguez,M,2009-03-01T08:00Z,,ESPN roster,2025
 12,Lanús,265974,Alexis Duarte,F,2007-04-19T07:00Z,,ESPN roster,2025
 12,Lanús,307981,Allan Wlk,F,2003-03-01T08:00Z,,ESPN roster,2025
@@ -623,22 +594,16 @@
 2975,Instituto (Córdoba),213108,Marcos Ledesma,G,1996-09-15T07:00Z,,ESPN roster,2025
 2975,Instituto (Córdoba),292120,Emanuel Sittaro,G,1999-10-15T07:00Z,,ESPN roster,2025
 2975,Instituto (Córdoba),76156,Diego Sosa,D,1997-07-28T07:00Z,,ESPN roster,2025
-2975,Instituto (Córdoba),157500,Jonathan Galván,D,1992-06-25T07:00Z,,ESPN roster,2025
 2975,Instituto (Córdoba),157910,Fernando Alarcón,D,1994-06-16T07:00Z,,ESPN roster,2025
-2975,Instituto (Córdoba),229641,Leonel Mosevich,D,1997-02-04T08:00Z,,ESPN roster,2025
 2975,Instituto (Córdoba),268229,Hernán De La Fuente,D,1997-01-07T08:00Z,,ESPN roster,2025
 2975,Instituto (Córdoba),272725,Iván Erquiaga,D,1999-03-26T08:00Z,,ESPN roster,2025
-2975,Instituto (Córdoba),302030,Agustín Bravo,D,2001-05-11T07:00Z,,ESPN roster,2025
 2975,Instituto (Córdoba),309444,Juan Meli,D,2000-09-01T07:00Z,,ESPN roster,2025
 2975,Instituto (Córdoba),335865,Giuliano Cerato,D,1998-06-10T07:00Z,,ESPN roster,2025
 2975,Instituto (Córdoba),379694,Agustín Massaccesi,D,2002-09-17T07:00Z,,ESPN roster,2025
 2975,Instituto (Córdoba),418048,Genaro Ordóñez,D,2007-08-06T07:00Z,,ESPN roster,2025
 2975,Instituto (Córdoba),418049,Lucas Olviera,D,,,ESPN roster,2025
 2975,Instituto (Córdoba),70912,Alex Luna,M,2004-03-31T08:00Z,,ESPN roster,2025
-2975,Instituto (Córdoba),131717,Juan Mendez,M,1997-04-28T07:00Z,,ESPN roster,2025
-2975,Instituto (Córdoba),176058,Jhon Córdoba,F,1993-05-11T07:00Z,,ESPN roster,2025
-2975,Instituto (Córdoba),242672,Gustavo Abregú,M,1997-07-04T07:00Z,,ESPN roster,2025
-2975,Instituto (Córdoba),264514,Franco Moyano,M,1997-09-13T07:00Z,,ESPN roster,2025
+2975,Instituto (Córdoba),176058,Jhon Córdoba,M,2000-07-15T07:00Z,,ESPN roster,2025
 2975,Instituto (Córdoba),264953,Jonás Acevedo,M,1997-02-06T08:00Z,,ESPN roster,2025
 2975,Instituto (Córdoba),297325,Wilder Viera,M,2002-03-04T08:00Z,,ESPN roster,2025
 2975,Instituto (Córdoba),361003,Matías Gallardo,M,2003-11-23T08:00Z,,ESPN roster,2025
@@ -679,7 +644,7 @@
 10158,Sarmiento (Junín),379469,Osmar Giménez,M,2007-03-25T07:00Z,,ESPN roster,2025
 10158,Sarmiento (Junín),379769,Julián Mavilla,M,2000-04-27T07:00Z,,ESPN roster,2025
 10158,Sarmiento (Junín),399171,Elián Giménez,M,2004-03-23T08:00Z,,ESPN roster,2025
-10158,Sarmiento (Junín),402942,Jhon Rentería,D,2006-06-28T07:00Z,,ESPN roster,2025
+10158,Sarmiento (Junín),402942,Jhon Rentería,M,2005-10-24T07:00Z,,ESPN roster,2025
 10158,Sarmiento (Junín),418331,Facundo Alaggia,M,2005-06-01T07:00Z,,ESPN roster,2025
 10158,Sarmiento (Junín),5327193,Roque Martín Maisterra,M,,,ESPN roster,2025
 10158,Sarmiento (Junín),113309,Diego Churín,F,1989-12-01T08:00Z,,ESPN roster,2025
@@ -689,19 +654,20 @@
 10158,Sarmiento (Junín),288430,Gastón González,F,2001-06-27T07:00Z,,ESPN roster,2025
 10158,Sarmiento (Junín),356976,Santiago Salle,F,2004-06-14T07:00Z,,ESPN roster,2025
 10158,Sarmiento (Junín),385064,Brandon Márquez,F,2005-02-22T08:00Z,,ESPN roster,2025
+15,Racing Club,5338688,Matías Damián Acevedo,-,,,ESPN roster,2025
 15,Racing Club,233910,Facundo Cambeses,G,1997-04-09T07:00Z,,ESPN roster,2025
 15,Racing Club,258304,Matías Tagliamonte,G,1998-02-19T08:00Z,,ESPN roster,2025
 15,Racing Club,339802,Francisco Gómez,G,2004-04-06T07:00Z,,ESPN roster,2025
 15,Racing Club,383148,Thiago De Bellis,G,2005-02-01T08:00Z,,ESPN roster,2025
 15,Racing Club,199790,Pacha Espino,D,1992-01-05T08:00Z,,ESPN roster,2025
 15,Racing Club,268534,Nazareno Colombo,D,1999-03-20T08:00Z,,ESPN roster,2025
-15,Racing Club,285026,Juan Barinaga,M,2000-06-13T07:00Z,,ESPN roster,2025
+15,Racing Club,285026,Juan Barinaga,D,2000-10-10T07:00Z,,ESPN roster,2025
 15,Racing Club,290432,Matías Pérez,D,1999-03-03T08:00Z,,ESPN roster,2025
 15,Racing Club,301950,Marco Di Cesare,D,2002-01-30T08:00Z,,ESPN roster,2025
 15,Racing Club,311747,Ezequiel Cannavo,D,2002-06-12T07:00Z,,ESPN roster,2025
 15,Racing Club,361553,Gonzalo Escudero,D,2007-04-01T07:00Z,,ESPN roster,2025
-15,Racing Club,387733,Benjamín González,M,2004-06-29T07:00Z,,ESPN roster,2025
-15,Racing Club,400994,Mateo Martínez,M,2006-05-27T07:00Z,,ESPN roster,2025
+15,Racing Club,387733,Benjamín González,D,2007-05-24T07:00Z,,ESPN roster,2025
+15,Racing Club,400994,Mateo Martínez,D,2008-04-27T07:00Z,,ESPN roster,2025
 15,Racing Club,70303,Alejandro Tello,M,2008-02-08T08:00Z,,ESPN roster,2025
 15,Racing Club,195645,Matías Kranevitter,M,1993-05-21T07:00Z,,ESPN roster,2025
 15,Racing Club,241988,Matías Zaracho,M,1998-03-10T08:00Z,,ESPN roster,2025
@@ -716,7 +682,7 @@
 15,Racing Club,421288,Gonzalo Leiva,M,2007-01-19T08:00Z,,ESPN roster,2025
 15,Racing Club,3102498,Santino Benjamín Aguirre,M,,,ESPN roster,2025
 15,Racing Club,3125539,Alexis Ariel Yegros,M,,,ESPN roster,2025
-15,Racing Club,3038,Adrián Martínez,F,1992-07-07T07:00Z,,ESPN roster,2025
+15,Racing Club,3038,Adrián Nahuel Martínez,D,1992-02-13T08:00Z,,ESPN roster,2025
 15,Racing Club,226105,Duván Vergara,F,1996-09-09T07:00Z,,ESPN roster,2025
 15,Racing Club,228388,Tomás Conechny,F,1998-03-30T08:00Z,,ESPN roster,2025
 15,Racing Club,292041,Lautaro Díaz,F,1998-05-21T07:00Z,,ESPN roster,2025
@@ -727,7 +693,6 @@
 15,Racing Club,418960,Leandro Córdoba,F,2005-05-12T07:00Z,,ESPN roster,2025
 15,Racing Club,419792,Ezequiel Pérez,F,2008-05-23T07:00Z,,ESPN roster,2025
 15,Racing Club,3128149,Driden Alberto Campo Deusa,F,,,ESPN roster,2025
-4,Belgrano (Córdoba),194993,Thiago Cardozo,G,1996-07-31T07:00Z,,ESPN roster,2025
 4,Belgrano (Córdoba),195651,Manuel Vincentini,G,1990-08-29T07:00Z,,ESPN roster,2025
 4,Belgrano (Córdoba),382793,Matías Daniele,G,2004-01-02T08:00Z,,ESPN roster,2025
 4,Belgrano (Córdoba),389574,Santiago Ferez,G,2005-07-08T07:00Z,,ESPN roster,2025
@@ -818,7 +783,7 @@
 9785,Atlético Tucumán,264801,Juan Rodríguez,D,1994-02-28T08:00Z,,ESPN roster,2025
 9785,Atlético Tucumán,268526,Maxi Villa,D,1997-03-03T08:00Z,,ESPN roster,2025
 9785,Atlético Tucumán,277358,Gianluca Ferrari,D,1997-06-30T07:00Z,,ESPN roster,2025
-9785,Atlético Tucumán,313958,Ignacio Galván,D,2002-09-06T07:00Z,,ESPN roster,2025
+9785,Atlético Tucumán,313958,Ignacio Galván,M,2000-06-07T07:00Z,,ESPN roster,2025
 9785,Atlético Tucumán,331073,Moisés Brandán,D,2000-02-08T08:00Z,,ESPN roster,2025
 9785,Atlético Tucumán,381162,Clever Ferreira,D,2003-02-20T08:00Z,,ESPN roster,2025
 9785,Atlético Tucumán,399375,Luciano Vallejo,D,2004-05-29T07:00Z,,ESPN roster,2025
@@ -834,7 +799,7 @@
 9785,Atlético Tucumán,414543,Leonel Vega,M,2004-01-08T08:00Z,,ESPN roster,2025
 9785,Atlético Tucumán,3112470,Tomás Jung,M,,,ESPN roster,2025
 9785,Atlético Tucumán,167609,Pedro Canelo,F,1992-02-23T08:00Z,,ESPN roster,2025
-9785,Atlético Tucumán,206959,Leandro Díaz,D,1999-03-16T08:00Z,,ESPN roster,2025
+9785,Atlético Tucumán,206959,Leandro Díaz,F,1992-06-06T07:00Z,,ESPN roster,2025
 9785,Atlético Tucumán,273430,Ramiro Ruiz Rodriguez,F,2000-03-21T08:00Z,,ESPN roster,2025
 9785,Atlético Tucumán,276224,Nicolás Laméndola,F,1998-12-12T08:00Z,,ESPN roster,2025
 9785,Atlético Tucumán,335314,Franco Albanell,F,2002-04-18T07:00Z,,ESPN roster,2025
@@ -842,7 +807,6 @@
 9785,Atlético Tucumán,357495,Manuel Brondo,F,2002-02-25T08:00Z,,ESPN roster,2025
 9785,Atlético Tucumán,410727,Carlos Abeldano,F,2005-04-09T07:00Z,,ESPN roster,2025
 9785,Atlético Tucumán,420954,Rodrigo Granillo,F,2006-02-01T08:00Z,,ESPN roster,2025
-10060,Barracas Central,186085,Juan Espínola,G,1994-11-02T08:00Z,,ESPN roster,2025
 10060,Barracas Central,256553,Marcelo Miño,G,1997-08-21T07:00Z,,ESPN roster,2025
 10060,Barracas Central,400265,Juan Insúa,G,2005-01-04T08:00Z,,ESPN roster,2025
 10060,Barracas Central,418587,Luca Fernández,G,2005-08-29T07:00Z,,ESPN roster,2025
@@ -854,27 +818,21 @@
 10060,Barracas Central,262496,Nicolás De Martini,D,1999-11-04T08:00Z,,ESPN roster,2025
 10060,Barracas Central,269817,Elías Pereyra,D,1999-02-15T08:00Z,,ESPN roster,2025
 10060,Barracas Central,292094,Rodrigo Insúa,D,1997-12-16T08:00Z,,ESPN roster,2025
-10060,Barracas Central,341509,Kevin Jappert,D,2004-02-25T08:00Z,,ESPN roster,2025
 10060,Barracas Central,357496,Nicolás Capraro,D,1998-03-03T08:00Z,,ESPN roster,2025
 10060,Barracas Central,86163,Carlos Arce,M,1990-09-16T07:00Z,,ESPN roster,2025
 10060,Barracas Central,136483,Dardo Miloc,M,1990-10-16T07:00Z,,ESPN roster,2025
 10060,Barracas Central,147009,Yeison Gordillo,M,1992-06-25T07:00Z,,ESPN roster,2025
 10060,Barracas Central,217154,Rodrigo Bogarín,M,1997-05-24T07:00Z,,ESPN roster,2025
-10060,Barracas Central,224098,Gonzalo Maroni,M,1999-03-18T08:00Z,,ESPN roster,2025
 10060,Barracas Central,227730,Esteban Rolón,M,1995-03-25T08:00Z,,ESPN roster,2025
 10060,Barracas Central,292028,Iván Tapia,M,1998-11-23T08:00Z,,ESPN roster,2025
 10060,Barracas Central,312315,Maximiliano Puig,M,2000-09-18T07:00Z,,ESPN roster,2025
 10060,Barracas Central,315615,Tomás Porra,M,2004-01-09T08:00Z,,ESPN roster,2025
-10060,Barracas Central,316295,Enzo Taborda,M,2005-05-20T07:00Z,,ESPN roster,2025
 10060,Barracas Central,318201,Manuel Duarte,M,2001-08-23T07:00Z,,ESPN roster,2025
 10060,Barracas Central,397557,Iván Guaraz,M,2005-03-11T08:00Z,,ESPN roster,2025
-10060,Barracas Central,105868,Javier Morales,F,2003-03-04T08:00Z,,ESPN roster,2025
 10060,Barracas Central,137566,Lucas Gamba,F,1987-06-24T07:00Z,,ESPN roster,2025
 10060,Barracas Central,193531,Nicolás Orsini,F,1994-09-12T07:00Z,,ESPN roster,2025
-10060,Barracas Central,240421,Norberto Briasco,F,1996-02-29T08:00Z,,ESPN roster,2025
 10060,Barracas Central,252705,Jhonatan Candia,F,1995-03-15T08:00Z,,ESPN roster,2025
 10060,Barracas Central,264821,Facundo Bruera,F,1998-09-23T07:00Z,,ESPN roster,2025
-10060,Barracas Central,290714,Juan Ignacio Barbieri,F,1996-09-17T07:00Z,,ESPN roster,2025
 10060,Barracas Central,313285,Wilfredo Rivera,F,2003-10-14T07:00Z,,ESPN roster,2025
 10060,Barracas Central,395798,Valentino Gandín,F,2007-05-22T07:00Z,,ESPN roster,2025
 10060,Barracas Central,403467,Tomas Lavezzi,F,2005-05-11T07:00Z,,ESPN roster,2025
@@ -989,7 +947,6 @@
 9,Gimnasia La Plata,185458,Germán Conti,D,1994-06-03T07:00Z,,ESPN roster,2025
 9,Gimnasia La Plata,233913,Pedro Silva Torrejón,D,1997-01-25T08:00Z,,ESPN roster,2025
 9,Gimnasia La Plata,263085,Matías Melluso,D,1998-06-09T07:00Z,,ESPN roster,2025
-9,Gimnasia La Plata,307598,Renzo Giampaoli,D,2000-01-07T08:00Z,,ESPN roster,2025
 9,Gimnasia La Plata,307982,Gonzalo Errecalde,D,2000-03-30T08:00Z,,ESPN roster,2025
 9,Gimnasia La Plata,309128,Bautista Barros Schelotto,D,2000-01-13T08:00Z,,ESPN roster,2025
 9,Gimnasia La Plata,379658,Juan Cortazzo,D,2005-10-18T07:00Z,,ESPN roster,2025
@@ -1003,10 +960,8 @@
 9,Gimnasia La Plata,233952,Santiago Villarreal,M,2005-11-20T08:00Z,,ESPN roster,2025
 9,Gimnasia La Plata,302037,Agustín Martínez,M,2002-09-05T07:00Z,,ESPN roster,2025
 9,Gimnasia La Plata,309442,Leandro Mamut,M,2003-12-31T08:00Z,,ESPN roster,2025
-9,Gimnasia La Plata,310476,Ignacio Miramon,M,2003-06-12T07:00Z,,ESPN roster,2025
 9,Gimnasia La Plata,336537,Mateo Seoane,M,2004-02-09T08:00Z,,ESPN roster,2025
 9,Gimnasia La Plata,346867,Alexis Steimbach,M,2002-07-25T07:00Z,,ESPN roster,2025
-9,Gimnasia La Plata,359265,Juan Perez,M,2004-07-25T07:00Z,,ESPN roster,2025
 9,Gimnasia La Plata,366024,Nicolas Schelotto,M,2006-09-22T07:00Z,,ESPN roster,2025
 9,Gimnasia La Plata,387564,Jeremias Merlo,M,2006-06-20T07:00Z,,ESPN roster,2025
 9,Gimnasia La Plata,397601,Facundo Di Biasi,M,2005-06-22T07:00Z,,ESPN roster,2025
@@ -1014,12 +969,10 @@
 9,Gimnasia La Plata,5323423,Sergio Troncoso,M,,,ESPN roster,2025
 9,Gimnasia La Plata,85513,Marcelo Torres,F,1997-11-06T08:00Z,,ESPN roster,2025
 9,Gimnasia La Plata,176813,Lucas Janson,F,1994-08-16T07:00Z,,ESPN roster,2025
-9,Gimnasia La Plata,307925,Maximiliano Zalazar,F,2001-03-08T08:00Z,,ESPN roster,2025
 9,Gimnasia La Plata,309117,Manuel Panaro,F,2002-12-28T08:00Z,,ESPN roster,2025
 9,Gimnasia La Plata,309443,Ivo Mammini,F,2003-04-15T07:00Z,,ESPN roster,2025
 9,Gimnasia La Plata,310879,Agustin Colazo,F,2000-11-15T08:00Z,,ESPN roster,2025
 9,Gimnasia La Plata,312612,Franco Torres,F,1999-05-25T07:00Z,,ESPN roster,2025
-9,Gimnasia La Plata,334165,Agustín Auzmendi,F,1997-02-01T08:00Z,,ESPN roster,2025
 17702,Deportivo Riestra,146637,Ignacio Arce,G,1992-04-08T07:00Z,,ESPN roster,2025
 17702,Deportivo Riestra,235821,Iván López,G,1996-02-17T08:00Z,,ESPN roster,2025
 17702,Deportivo Riestra,251884,Marino Arzamendia,G,1998-01-19T08:00Z,,ESPN roster,2025
@@ -1041,7 +994,7 @@
 17702,Deportivo Riestra,283894,Nicólas Watson,M,1998-05-22T07:00Z,,ESPN roster,2025
 17702,Deportivo Riestra,335356,Ángel Almada,M,2000-09-21T07:00Z,,ESPN roster,2025
 17702,Deportivo Riestra,337014,Pablo Monje,M,1997-02-06T08:00Z,,ESPN roster,2025
-17702,Deportivo Riestra,372010,Benjamin Pérez,M,2007-07-22T07:00Z,,ESPN roster,2025
+17702,Deportivo Riestra,372010,Benjamín Pérez,M,2006-06-03T07:00Z,,ESPN roster,2025
 17702,Deportivo Riestra,379677,Gabriel Obredor,M,1997-01-06T08:00Z,,ESPN roster,2025
 17702,Deportivo Riestra,379995,Thiago Lauro,M,2005-05-24T07:00Z,,ESPN roster,2025
 17702,Deportivo Riestra,418070,Dariel Ganly,M,2006-03-05T08:00Z,,ESPN roster,2025
@@ -1053,15 +1006,11 @@
 17702,Deportivo Riestra,336568,Tomás González,F,2003-05-18T07:00Z,,ESPN roster,2025
 17702,Deportivo Riestra,365825,Mauro Smarra,F,1999-04-30T07:00Z,,ESPN roster,2025
 17702,Deportivo Riestra,418709,Lautaro Duarte,F,2005-03-20T08:00Z,,ESPN roster,2025
-9744,Independiente Rivadavia,227881,Ramiro Macagno,G,1997-03-18T08:00Z,,ESPN roster,2025
-9744,Independiente Rivadavia,301990,Emmanuel Gómez Riga,G,2001-09-14T07:00Z,,ESPN roster,2025
 9744,Independiente Rivadavia,414351,Nicolás Bolcato,G,2004-05-06T07:00Z,,ESPN roster,2025
 9744,Independiente Rivadavia,421353,Fernando Bravo,G,2006-07-12T07:00Z,,ESPN roster,2025
 9744,Independiente Rivadavia,421359,Kevin Pagliaroli,G,2008-01-07T08:00Z,,ESPN roster,2025
 9744,Independiente Rivadavia,180967,Alexander Lucero,D,2008-05-18T07:00Z,,ESPN roster,2025
 9744,Independiente Rivadavia,207235,Ezequiel Bonifacio,D,1994-05-09T07:00Z,,ESPN roster,2025
-9744,Independiente Rivadavia,233841,Luciano Gómez,D,1996-03-22T08:00Z,,ESPN roster,2025
-9744,Independiente Rivadavia,236006,Juan Manuel Elordi,D,1994-08-21T07:00Z,,ESPN roster,2025
 9744,Independiente Rivadavia,252053,Ivan Villalba,D,1995-01-19T08:00Z,,ESPN roster,2025
 9744,Independiente Rivadavia,276021,Alex Vigo,D,1999-04-28T07:00Z,,ESPN roster,2025
 9744,Independiente Rivadavia,301978,Sheyko Studer,D,2002-11-12T08:00Z,,ESPN roster,2025
@@ -1071,17 +1020,12 @@
 9744,Independiente Rivadavia,421296,Matías Salvo,D,2004-11-11T08:00Z,,ESPN roster,2025
 9744,Independiente Rivadavia,421364,Tiago Sosa,D,2008-01-22T08:00Z,,ESPN roster,2025
 9744,Independiente Rivadavia,3107532,Gabriel Maya,D,,,ESPN roster,2025
-9744,Independiente Rivadavia,185434,Matías Fernández,D,1995-08-14T07:00Z,,ESPN roster,2025
-9744,Independiente Rivadavia,213509,Luis Sequeira,M,2003-01-08T08:00Z,,ESPN roster,2025
+9744,Independiente Rivadavia,185434,Matías Fernández,M,2001-06-23T07:00Z,,ESPN roster,2025
 9744,Independiente Rivadavia,217153,José Florentín,M,1996-07-05T07:00Z,,ESPN roster,2025
-9744,Independiente Rivadavia,219074,Kevin Vázquez,M,2001-03-19T08:00Z,,ESPN roster,2025
 9744,Independiente Rivadavia,274495,Sebastián Muñoz,M,2007-01-29T08:00Z,,ESPN roster,2025
 9744,Independiente Rivadavia,290595,Leonel Bucca,M,1999-03-20T08:00Z,,ESPN roster,2025
-9744,Independiente Rivadavia,290741,Diego Crego,M,1997-06-19T07:00Z,,ESPN roster,2025
 9744,Independiente Rivadavia,302053,Tomás Bottari,M,2001-04-26T07:00Z,,ESPN roster,2025
-9744,Independiente Rivadavia,309424,Stefano Moreyra,M,2001-09-19T07:00Z,,ESPN roster,2025
 9744,Independiente Rivadavia,315719,Gonzalo Rios,M,1999-01-27T08:00Z,,ESPN roster,2025
-9744,Independiente Rivadavia,321195,Alessandro Riep,M,2003-07-03T07:00Z,,ESPN roster,2025
 9744,Independiente Rivadavia,353534,Alex Aguado,M,2003-05-27T07:00Z,,ESPN roster,2025
 9744,Independiente Rivadavia,402562,Tobías Ganduglia,M,2005-04-24T07:00Z,,ESPN roster,2025
 9744,Independiente Rivadavia,421295,Facundo Ortiz,M,2006-03-03T08:00Z,,ESPN roster,2025
@@ -1095,15 +1039,14 @@
 9744,Independiente Rivadavia,257754,Alex Arce,F,1995-06-16T07:00Z,,ESPN roster,2025
 9744,Independiente Rivadavia,309496,Fabrizio Sartori Prieto,F,2002-07-15T07:00Z,,ESPN roster,2025
 9744,Independiente Rivadavia,335510,Matías Reali,F,1997-11-14T08:00Z,,ESPN roster,2025
-9744,Independiente Rivadavia,338874,Rodrigo Atencio,F,2002-06-30T07:00Z,,ESPN roster,2025
 9744,Independiente Rivadavia,341790,Luis Díaz,F,2004-04-24T07:00Z,,ESPN roster,2025
 9744,Independiente Rivadavia,382761,Lautaro Torres,F,2003-08-11T07:00Z,,ESPN roster,2025
 9744,Independiente Rivadavia,417947,Luciano Sábato,F,2008-05-26T07:00Z,,ESPN roster,2025
 9744,Independiente Rivadavia,421361,Román Ruíz,F,2006-07-03T07:00Z,,ESPN roster,2025
 9744,Independiente Rivadavia,3107531,Alex Leiva,F,,,ESPN roster,2025
 9744,Independiente Rivadavia,3125512,Jan Díaz Inzirillo,F,,,ESPN roster,2025
-7845,San Martín (San Juan),235161,Leonel Álvarez,D,1996-03-25T08:00Z,,ESPN roster,2025
-9739,Aldosivi,84273,Lucas Acosta,M,2002-01-26T08:00Z,,ESPN roster,2025
+7845,San Martín (San Juan),235161,Leonel Álvarez,M,1995-03-22T08:00Z,,ESPN roster,2025
+9739,Aldosivi,84273,Lucas Acosta,G,1995-03-12T08:00Z,,ESPN roster,2025
 9739,Aldosivi,195760,Sebastian Moyano,G,1990-08-26T07:00Z,,ESPN roster,2025
 9739,Aldosivi,233918,Ignacio Chicco,G,1996-06-30T07:00Z,,ESPN roster,2025
 9739,Aldosivi,418039,Kevin Báez,G,2009-03-20T07:00Z,,ESPN roster,2025
@@ -1132,7 +1075,7 @@
 9739,Aldosivi,3136380,Pablo Argoytia,M,,,ESPN roster,2025
 9739,Aldosivi,75887,Augusto Fernández,F,2006-01-06T08:00Z,,ESPN roster,2025
 9739,Aldosivi,200259,Andrés Chávez,F,1991-03-21T08:00Z,,ESPN roster,2025
-9739,Aldosivi,204737,Alan Sosa,M,1994-03-18T08:00Z,,ESPN roster,2025
+9739,Aldosivi,204737,Alan Sosa,F,2003-05-05T07:00Z,,ESPN roster,2025
 9739,Aldosivi,212843,Andrés Vombergar,F,1994-11-20T08:00Z,,ESPN roster,2025
 9739,Aldosivi,240423,Nicolás Cordero,F,1999-04-11T07:00Z,,ESPN roster,2025
 9739,Aldosivi,272678,Matias Godoy,F,2002-01-10T08:00Z,,ESPN roster,2025

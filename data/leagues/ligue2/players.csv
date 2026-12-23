@@ -18,7 +18,7 @@
 2927,Caen,144018,Mathias Autret,M,1991-03-01T08:00Z,,ESPN roster,2025
 2927,Caen,256549,Lorenzo Rajot,M,1997-10-13T07:00Z,,ESPN roster,2025
 2927,Caen,276970,Yassin Benrahou,M,1999-01-24T08:00Z,,ESPN roster,2025
-2927,Caen,279137,Bilal Brahimi,F,2000-03-14T08:00Z,,ESPN roster,2025
+2927,Caen,279137,Brahimi Bilal,M,2000-03-28T08:00Z,,ESPN roster,2025
 2927,Caen,340685,Noé Lebreton,M,2004-04-22T07:00Z,,ESPN roster,2025
 2927,Caen,356300,Daouda Koné,D,2003-10-10T07:00Z,,ESPN roster,2025
 2927,Caen,388893,Zoumana Bagbema,M,2004-01-13T08:00Z,,ESPN roster,2025
@@ -125,7 +125,7 @@
 272,Sochaux,397408,Honoré Bayanginisa,M,2006-04-27T07:00Z,,ESPN roster,2025
 272,Sochaux,416029,Pape Yatma Diop,M,,,ESPN roster,2025
 272,Sochaux,176914,Boubacar Fofana,F,1998-09-07T07:00Z,,ESPN roster,2025
-272,Sochaux,269237,Bakary Diawara,D,2003-09-01T07:00Z,,ESPN roster,2025
+272,Sochaux,269237,Bakary Diawara,F,2003-09-01T07:00Z,,ESPN roster,2025
 272,Sochaux,269306,Kapitbafan Djoco,F,1995-09-09T07:00Z,,ESPN roster,2025
 272,Sochaux,270188,Samy Baghdadi,F,1997-07-11T07:00Z,,ESPN roster,2025
 272,Sochaux,270564,Benjamin Gomel,F,1998-05-14T07:00Z,,ESPN roster,2025
@@ -277,7 +277,7 @@
 10678,Pau,207002,Jessy Benet,M,1995-06-24T07:00Z,,ESPN roster,2025
 10678,Pau,245912,Quentin Daubin,M,1995-07-03T07:00Z,,ESPN roster,2025
 10678,Pau,256549,Lorenzo Rajot,M,1997-10-13T07:00Z,,ESPN roster,2025
-10678,Pau,279137,Bilal Brahimi,F,2000-03-14T08:00Z,,ESPN roster,2025
+10678,Pau,279137,Brahimi Bilal,M,2000-03-28T08:00Z,,ESPN roster,2025
 10678,Pau,344519,Tom Pouilly,M,2003-06-18T07:00Z,,ESPN roster,2025
 10678,Pau,390612,Kylian Gasnier,M,2002-06-30T07:00Z,,ESPN roster,2025
 10678,Pau,408785,Luan Gadegbeku,M,2007-03-13T07:00Z,,ESPN roster,2025
@@ -324,7 +324,7 @@
 7719,Rodez Aveyron,231381,Quentin Braat,G,1997-07-06T07:00Z,,ESPN roster,2025
 7719,Rodez Aveyron,304184,Lucas Margueron,G,2001-02-12T08:00Z,,ESPN roster,2025
 7719,Rodez Aveyron,364748,Enzo Crombez,G,2003-03-23T08:00Z,,ESPN roster,2025
-7719,Rodez Aveyron,161735,Mohamed Sylla,D,2009-02-01T08:00Z,,ESPN roster,2025
+7719,Rodez Aveyron,161735,Mohamed Sylla,D,2004-01-30T08:00Z,,ESPN roster,2025
 7719,Rodez Aveyron,291263,Steven Luyambulabiwa,D,2002-10-09T07:00Z,,ESPN roster,2025
 7719,Rodez Aveyron,291714,Jean Lambert Evans,D,1998-12-17T08:00Z,,ESPN roster,2025
 7719,Rodez Aveyron,301249,Ryan Ponti,D,1998-06-22T07:00Z,,ESPN roster,2025
@@ -617,7 +617,7 @@
 6732,Valenciennes,345606,Yacine El Amri,F,2004-07-22T07:00Z,,ESPN roster,2025
 18066,Annecy,227304,Florian Escales,G,1996-02-03T08:00Z,,ESPN roster,2025
 18066,Annecy,276130,Thomas Callens,G,1998-09-06T07:00Z,,ESPN roster,2025
-18066,Annecy,388238,Matéo Gonzalez,G,2005-09-17T07:00Z,,ESPN roster,2025
+18066,Annecy,388238,Mateo González,D,2005-05-24T07:00Z,,ESPN roster,2025
 18066,Annecy,219151,Francois Lajugie,D,1996-01-31T08:00Z,,ESPN roster,2025
 18066,Annecy,309629,Matteo Veillon,D,2002-03-01T08:00Z,,ESPN roster,2025
 18066,Annecy,367197,Thibault Delphis,D,2002-10-05T07:00Z,,ESPN roster,2025
@@ -1020,7 +1020,7 @@
 3267,AS Nancy Lorraine,388894,Heliodino Tavares,D,2004-10-14T07:00Z,,ESPN roster,2025
 3267,AS Nancy Lorraine,406421,Enzo Tacafred,D,2005-04-08T07:00Z,,ESPN roster,2025
 3267,AS Nancy Lorraine,415055,Evan Diamalunda,D,2006-07-22T07:00Z,,ESPN roster,2025
-3267,AS Nancy Lorraine,164551,Mamadou Fofana,M,2000-09-17T07:00Z,,ESPN roster,2025
+3267,AS Nancy Lorraine,164551,Mamadou Fofana,D,1998-01-21T08:00Z,,ESPN roster,2025
 3267,AS Nancy Lorraine,227888,Jérémy Gelin,M,1997-04-24T07:00Z,,ESPN roster,2025
 3267,AS Nancy Lorraine,399287,Joel-Emmanuel Coulibaly,M,2007-05-11T07:00Z,,ESPN roster,2025
 3267,AS Nancy Lorraine,408534,Chafik El Hansar,M,2005-04-13T07:00Z,,ESPN roster,2025
@@ -1077,7 +1077,7 @@
 3243,Stade de Reims,418590,Lenny Sylla,F,2006-11-25T08:00Z,,ESPN roster,2025
 3243,Stade de Reims,3121042,Amine Kashi,F,,,ESPN roster,2025
 3243,Stade de Reims,3144205,Papus Naser Ouattara,F,,,ESPN roster,2025
-7869,Boulogne,41549,Ibrahim Kone,M,2002-01-21T08:00Z,,ESPN roster,2025
+7869,Boulogne,41549,Ibrahim Koné,G,1989-12-05T08:00Z,,ESPN roster,2025
 7869,Boulogne,224795,Xavier Lenogue,G,1996-12-27T08:00Z,,ESPN roster,2025
 7869,Boulogne,304207,Blondy Nna Noukeu,G,2001-05-31T07:00Z,,ESPN roster,2025
 7869,Boulogne,250460,Demba Thiam,D,1989-12-02T08:00Z,,ESPN roster,2025
