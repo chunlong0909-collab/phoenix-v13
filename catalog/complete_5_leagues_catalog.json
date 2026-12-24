@@ -2,7 +2,7 @@
   "英超": {
     "target_teams": 20,
     "competition_code": "PL",
-    "updated_at": "2026-12-23T06:33:16.688414+00:00",
+    "updated_at": "2026-12-24T06:42:12.777017+00:00",
     "teams": [
       {
         "team_id": "1044",
@@ -3205,7 +3205,7 @@
             "player_id": "221783",
             "name": "Ji-soo Kim",
             "pos": "Defence",
-            "age": 21,
+            "age": 22,
             "goals": null,
             "assists": null,
             "apps": null,
@@ -8273,7 +8273,7 @@
             "player_id": "45681",
             "name": "Alexis Mac Allister",
             "pos": "Midfield",
-            "age": 27,
+            "age": 28,
             "goals": null,
             "assists": null,
             "apps": null,
@@ -77174,7 +77174,7 @@
   "J1聯賽": {
     "target_teams": 20,
     "competition_code": "J1",
-    "updated_at": "2026-12-23T10:03:34.657137+00:00",
+    "updated_at": "2026-12-24T10:25:12.314459+00:00",
     "teams": [
       {
         "team_id": "albirex-niigata",
