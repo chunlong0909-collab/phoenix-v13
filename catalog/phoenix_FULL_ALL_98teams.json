@@ -2,7 +2,7 @@
   "英超": {
     "target_teams": 20,
     "competition_code": "PL",
-    "updated_at": "2026-12-24T19:14:53.835178+00:00",
+    "updated_at": "2026-12-25T06:53:09.935036+00:00",
     "teams": [
       {
         "team_id": "1044",
@@ -2407,7 +2407,7 @@
             "player_id": "31941",
             "name": "Emiliano Buendía",
             "pos": "Midfield",
-            "age": 29,
+            "age": 30,
             "goals": null,
             "assists": null,
             "apps": null,
