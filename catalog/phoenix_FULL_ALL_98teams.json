@@ -2,7 +2,7 @@
   "英超": {
     "target_teams": 20,
     "competition_code": "PL",
-    "updated_at": "2026-12-25T19:04:02.296854+00:00",
+    "updated_at": "2026-12-26T06:36:19.106741+00:00",
     "teams": [
       {
         "team_id": "1044",
@@ -16293,7 +16293,7 @@
             "player_id": "46491",
             "name": "Omar Alderete",
             "pos": "Defence",
-            "age": 29,
+            "age": 30,
             "goals": null,
             "assists": null,
             "apps": null,
