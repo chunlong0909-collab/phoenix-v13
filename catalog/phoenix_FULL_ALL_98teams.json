@@ -2,7 +2,7 @@
   "英超": {
     "target_teams": 20,
     "competition_code": "PL",
-    "updated_at": "2026-12-26T22:24:12.938329+00:00",
+    "updated_at": "2026-12-27T06:26:34.457377+00:00",
     "teams": [
       {
         "team_id": "1044",
@@ -13989,7 +13989,7 @@
             "player_id": "37432",
             "name": "Ghislain Konan",
             "pos": "Defence",
-            "age": 30,
+            "age": 31,
             "goals": null,
             "assists": null,
             "apps": null,
