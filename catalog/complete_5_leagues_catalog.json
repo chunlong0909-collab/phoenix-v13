@@ -2,7 +2,7 @@
   "英超": {
     "target_teams": 20,
     "competition_code": "PL",
-    "updated_at": "2026-12-26T06:36:19.106741+00:00",
+    "updated_at": "2026-12-27T06:26:34.457377+00:00",
     "teams": [
       {
         "team_id": "1044",
@@ -13989,7 +13989,7 @@
             "player_id": "37432",
             "name": "Ghislain Konan",
             "pos": "Defence",
-            "age": 30,
+            "age": 31,
             "goals": null,
             "assists": null,
             "apps": null,
@@ -15740,10 +15740,20 @@
             "assists": null,
             "apps": null,
             "source": "football-data.org"
+          },
+          {
+            "player_id": "304986",
+            "name": "Callum Mills",
+            "pos": null,
+            "age": 18,
+            "goals": null,
+            "assists": null,
+            "apps": null,
+            "source": "football-data.org"
           }
         ],
         "match_count": 38,
-        "player_count": 24,
+        "player_count": 25,
         "status": "complete"
       },
       {
@@ -77174,7 +77184,7 @@
   "J1聯賽": {
     "target_teams": 20,
     "competition_code": "J1",
-    "updated_at": "2026-12-26T10:01:13.900463+00:00",
+    "updated_at": "2026-12-27T10:21:07.643910+00:00",
     "teams": [
       {
         "team_id": "albirex-niigata",
