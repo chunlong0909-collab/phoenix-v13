@@ -1,15 +1,23 @@
 {
   "season": "2025-2026 + 2024-2025",
   "source_policy": "football-data.org then WorldFootball; never FBref",
-  "updated_at": "2026-12-28T03:32:52.965084+00:00",
+  "updated_at": "2026-12-28T14:55:32.298471+00:00",
   "mode": "real",
   "leagues": {
     "巴甲": {
       "competition_code": "BSA",
       "source": "football-data.org",
-      "discovered_teams": 24,
+      "discovered_teams": 20,
       "target_teams": 10,
       "teams": [
+        {
+          "team_id": "ac-goianiense",
+          "name": "AC Goianiense",
+          "league": "巴甲",
+          "matches": 36,
+          "players": 0,
+          "status": "complete"
+        },
         {
           "team_id": "botafogo-fr",
           "name": "Botafogo FR",
@@ -21,6 +29,14 @@
         {
           "team_id": "ca-mineiro",
           "name": "CA Mineiro",
+          "league": "巴甲",
+          "matches": 36,
+          "players": 0,
+          "status": "complete"
+        },
+        {
+          "team_id": "ca-paranaense",
+          "name": "CA Paranaense",
           "league": "巴甲",
           "matches": 36,
           "players": 0,
@@ -43,8 +59,24 @@
           "status": "complete"
         },
         {
+          "team_id": "crici-ma-ec",
+          "name": "Criciúma EC",
+          "league": "巴甲",
+          "matches": 36,
+          "players": 0,
+          "status": "complete"
+        },
+        {
           "team_id": "cruzeiro-ec",
           "name": "Cruzeiro EC",
+          "league": "巴甲",
+          "matches": 36,
+          "players": 0,
+          "status": "complete"
+        },
+        {
+          "team_id": "cuiab-ec",
+          "name": "Cuiabá EC",
           "league": "巴甲",
           "matches": 36,
           "players": 0,
@@ -57,41 +89,11 @@
           "matches": 36,
           "players": 0,
           "status": "complete"
-        },
-        {
-          "team_id": "ec-juventude",
-          "name": "EC Juventude",
-          "league": "巴甲",
-          "matches": 36,
-          "players": 0,
-          "status": "complete"
-        },
-        {
-          "team_id": "ec-vit-ria",
-          "name": "EC Vitória",
-          "league": "巴甲",
-          "matches": 36,
-          "players": 0,
-          "status": "complete"
-        },
-        {
-          "team_id": "fluminense-fc",
-          "name": "Fluminense FC",
-          "league": "巴甲",
-          "matches": 36,
-          "players": 0,
-          "status": "complete"
-        },
-        {
-          "team_id": "fortaleza-ec",
-          "name": "Fortaleza EC",
-          "league": "巴甲",
-          "matches": 36,
-          "players": 0,
-          "status": "complete"
         }
       ],
-      "errors": []
+      "errors": [
+        "2025:HTTP 500"
+      ]
     },
     "英超": {
       "competition_code": "PL",
@@ -563,7 +565,14 @@
       "errors": []
     }
   },
-  "errors": [],
+  "errors": [
+    {
+      "league": "巴甲",
+      "errors": [
+        "2025:HTTP 500"
+      ]
+    }
+  ],
   "batch": 3,
   "totals": {
     "teams": 63,

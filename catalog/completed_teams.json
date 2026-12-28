@@ -1,5 +1,13 @@
 [
   {
+    "team_id": "ac-goianiense",
+    "name": "AC Goianiense",
+    "league": "巴甲",
+    "matches": 36,
+    "players": 0,
+    "status": "complete"
+  },
+  {
     "team_id": "botafogo-fr",
     "name": "Botafogo FR",
     "league": "巴甲",
@@ -10,6 +18,14 @@
   {
     "team_id": "ca-mineiro",
     "name": "CA Mineiro",
+    "league": "巴甲",
+    "matches": 36,
+    "players": 0,
+    "status": "complete"
+  },
+  {
+    "team_id": "ca-paranaense",
+    "name": "CA Paranaense",
     "league": "巴甲",
     "matches": 36,
     "players": 0,
@@ -32,6 +48,14 @@
     "status": "complete"
   },
   {
+    "team_id": "crici-ma-ec",
+    "name": "Criciúma EC",
+    "league": "巴甲",
+    "matches": 36,
+    "players": 0,
+    "status": "complete"
+  },
+  {
     "team_id": "cruzeiro-ec",
     "name": "Cruzeiro EC",
     "league": "巴甲",
@@ -40,40 +64,16 @@
     "status": "complete"
   },
   {
+    "team_id": "cuiab-ec",
+    "name": "Cuiabá EC",
+    "league": "巴甲",
+    "matches": 36,
+    "players": 0,
+    "status": "complete"
+  },
+  {
     "team_id": "ec-bahia",
     "name": "EC Bahia",
-    "league": "巴甲",
-    "matches": 36,
-    "players": 0,
-    "status": "complete"
-  },
-  {
-    "team_id": "ec-juventude",
-    "name": "EC Juventude",
-    "league": "巴甲",
-    "matches": 36,
-    "players": 0,
-    "status": "complete"
-  },
-  {
-    "team_id": "ec-vit-ria",
-    "name": "EC Vitória",
-    "league": "巴甲",
-    "matches": 36,
-    "players": 0,
-    "status": "complete"
-  },
-  {
-    "team_id": "fluminense-fc",
-    "name": "Fluminense FC",
-    "league": "巴甲",
-    "matches": 36,
-    "players": 0,
-    "status": "complete"
-  },
-  {
-    "team_id": "fortaleza-ec",
-    "name": "Fortaleza EC",
     "league": "巴甲",
     "matches": 36,
     "players": 0,
