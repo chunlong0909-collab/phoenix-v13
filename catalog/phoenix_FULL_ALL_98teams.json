@@ -77184,7 +77184,7 @@
   "J1聯賽": {
     "target_teams": 20,
     "competition_code": "J1",
-    "updated_at": "2026-12-28T11:30:48.266328+00:00",
+    "updated_at": "2026-12-29T11:03:05.634500+00:00",
     "teams": [
       {
         "team_id": "albirex-niigata",
@@ -87321,8 +87321,8 @@
       "Consadole Sapporo:players:HTTP 400",
       "FC Tokyo:players:HTTP 400",
       "Gamba Osaka:players:HTTP 400",
-      "Jubilo Iwata:players:HTTP 500",
-      "Kashima Antlers:players:HTTP 400",
+      "Jubilo Iwata:players:HTTP 400",
+      "Kashima Antlers:players:HTTP 500",
       "Kashiwa Reysol:players:HTTP 400",
       "Kawasaki Frontale:players:HTTP 400",
       "Kyoto Sanga:players:HTTP 400",
@@ -87334,7 +87334,7 @@
       "Tokyo Verdy:players:HTTP 400",
       "Urawa Reds:players:HTTP 400",
       "Vissel Kobe:players:HTTP 400",
-      "Yokohama F Marinos:players:HTTP 500"
+      "Yokohama F Marinos:players:HTTP 400"
     ],
     "source_policy": "local checked-in J1 2024 real FT dump; no inferred HT"
   }
