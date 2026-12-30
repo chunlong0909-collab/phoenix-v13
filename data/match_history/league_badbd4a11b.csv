@@ -1,12 +1,4 @@
 ﻿date,home_team,away_team,home_goals,away_goals,home_corners,away_corners,league,season
-2026-12-19,AFC Wimbledon,Oxford Utd,0,0,,,英甲,2026
-2026-12-19,Blackpool,Burton,0,0,,,英甲,2026
-2026-12-19,Bromley,Bradford City,0,0,,,英甲,2026
-2026-12-19,Leyton Orient,Notts County,0,0,,,英甲,2026
-2026-12-19,Plymouth,Mansfield,2,0,,,英甲,2026
-2026-12-19,Reading,Leicester,2,0,,,英甲,2026
-2026-12-19,Stockport County,MK Dons,2,0,,,英甲,2026
-2026-12-22,Mansfield,Leyton Orient,1,0,,,英甲,2026
 2026-12-26,Bradford City,Stockport County,0,0,,,英甲,2026
 2026-12-26,Burton,Sheffield Wed,1,0,,,英甲,2026
 2026-12-26,Doncaster,Wigan,2,0,,,英甲,2026
@@ -15,7 +7,15 @@
 2026-12-26,Luton,Bromley,5,0,,,英甲,2026
 2026-12-26,Mansfield,Barnsley,1,0,,,英甲,2026
 2026-12-26,MK Dons,Leyton Orient,3,0,,,英甲,2026
-2026-12-26,Notts County,Cambridge Utd,2,0,,,英甲,2026
-2026-12-26,Oxford Utd,Plymouth,0,0,,,英甲,2026
-2026-12-26,Peterborough,Wycombe,2,0,,,英甲,2026
-2026-12-26,Stevenage,Reading,0,0,,,英甲,2026
+2026-12-29,Reading,Peterborough,1,0,,,英甲,2026
+2026-12-29,AFC Wimbledon,Luton,1,0,,,英甲,2026
+2026-12-29,Barnsley,Burton,4,0,,,英甲,2026
+2026-12-29,Blackpool,Bradford City,0,0,,,英甲,2026
+2026-12-29,Bromley,Oxford Utd,2,0,,,英甲,2026
+2026-12-29,Cambridge Utd,Doncaster,1,0,,,英甲,2026
+2026-12-29,Leyton Orient,Leicester,1,0,,,英甲,2026
+2026-12-29,Plymouth,MK Dons,1,0,,,英甲,2026
+2026-12-29,Sheffield Wed,Mansfield,5,0,,,英甲,2026
+2026-12-29,Stockport County,Huddersfield,1,0,,,英甲,2026
+2026-12-29,Wigan,Notts County,1,0,,,英甲,2026
+2026-12-29,Wycombe,Stevenage,4,0,,,英甲,2026

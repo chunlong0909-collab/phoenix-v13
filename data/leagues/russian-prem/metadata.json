@@ -1,10 +1,10 @@
 {
   "league_id": "russian-prem",
   "name_zh": "俄超",
-  "updated_at": "2026-12-27T23:35:10.364815+00:00",
+  "updated_at": "2026-12-30T01:12:41.189545+00:00",
   "fixtures": 728,
   "teams": 20,
-  "players": 589,
+  "players": 588,
   "corner_fixtures": 0,
   "sources": [
     "ESPN scoreboard"
