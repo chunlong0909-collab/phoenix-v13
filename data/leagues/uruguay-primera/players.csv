@@ -1,4 +1,25 @@
 ﻿team_id,team_name,player_id,player_name,position,date_born,nationality,source,season
+5490,Cerro,102015,Yonatan Irrazabal,G,1988-02-12T08:00Z,,ESPN roster,2025
+5490,Cerro,164160,Darío Denis,G,1991-12-16T08:00Z,,ESPN roster,2025
+5490,Cerro,380669,Diego Capdevila,G,2003-01-19T08:00Z,,ESPN roster,2025
+5490,Cerro,104899,Damián Suárez,D,1988-04-27T07:00Z,,ESPN roster,2025
+5490,Cerro,159034,Gianni Rodríguez,D,1994-06-07T07:00Z,,ESPN roster,2025
+5490,Cerro,254180,Nahuel Arena,D,1998-06-02T07:00Z,,ESPN roster,2025
+5490,Cerro,336486,Mauro Villar,D,2001-01-11T08:00Z,,ESPN roster,2025
+5490,Cerro,336884,Francisco Bregante,D,2004-04-18T07:00Z,,ESPN roster,2025
+5490,Cerro,3100754,Facundo Iraola Jaureguiverry,D,,,ESPN roster,2025
+5490,Cerro,80308,Agustín Miranda,M,1992-11-28T08:00Z,,ESPN roster,2025
+5490,Cerro,131591,Brahian Alemán,M,1989-12-23T08:00Z,,ESPN roster,2025
+5490,Cerro,167197,Leonardo Pais,M,1994-07-07T07:00Z,,ESPN roster,2025
+5490,Cerro,358760,Emiliano Sosa,M,1998-02-18T08:00Z,,ESPN roster,2025
+5490,Cerro,360001,Jairo Amaro,M,2003-01-27T08:00Z,,ESPN roster,2025
+5490,Cerro,399499,Rodolfo Sena,M,2004-07-04T07:00Z,,ESPN roster,2025
+5490,Cerro,3100750,Brian Agustín Quinteros Curbelo,M,,,ESPN roster,2025
+5490,Cerro,3100753,Jeison Iván Cubas Tarrillo,M,,,ESPN roster,2025
+5490,Cerro,118291,Cristian Barros,F,2000-04-09T07:00Z,,ESPN roster,2025
+5490,Cerro,358753,Emiliano Rodríguez,F,2003-07-16T07:00Z,,ESPN roster,2025
+5490,Cerro,3100756,Alan Guzmán Zamurio Pereyra,F,,,ESPN roster,2025
+5490,Cerro,3100757,Bruno Daniel Morales Rodríguez,F,,,ESPN roster,2025
 9902,Cerro Largo,314058,Pedro González,G,1999-02-21T08:00Z,,ESPN roster,2025
 9902,Cerro Largo,3098469,Lukas Maximiliano González Jackson,G,,,ESPN roster,2025
 9902,Cerro Largo,95569,Lucas Correa,D,1996-05-07T07:00Z,,ESPN roster,2025
@@ -50,6 +71,65 @@
 5498,River Plate,270717,Matías Rigoleto,F,1995-06-02T07:00Z,,ESPN roster,2025
 5498,River Plate,336903,Tiziano Correa,F,2004-08-31T07:00Z,,ESPN roster,2025
 5498,River Plate,359914,Faustino Barone,F,2006-05-11T07:00Z,,ESPN roster,2025
+5501,Montevideo Wanderers,400990,Gerónimo Govea,G,2008-04-10T07:00Z,,ESPN roster,2025
+5501,Montevideo Wanderers,3096145,Agustín Buffa Pedrouzo,G,,,ESPN roster,2025
+5501,Montevideo Wanderers,80854,Paulo Lima,D,1992-01-20T08:00Z,,ESPN roster,2025
+5501,Montevideo Wanderers,165494,Fabricio Formiliano,D,1993-01-14T08:00Z,,ESPN roster,2025
+5501,Montevideo Wanderers,285812,Alan García,D,1999-09-14T07:00Z,,ESPN roster,2025
+5501,Montevideo Wanderers,286901,Lucas Furtado,D,1998-03-20T08:00Z,,ESPN roster,2025
+5501,Montevideo Wanderers,287139,Nicolás Cabral,D,1999-10-09T07:00Z,,ESPN roster,2025
+5501,Montevideo Wanderers,383122,Santiago Benítez,D,2003-08-12T07:00Z,,ESPN roster,2025
+5501,Montevideo Wanderers,400989,Guillermo Borthagaray,D,2005-07-31T07:00Z,,ESPN roster,2025
+5501,Montevideo Wanderers,3134989,Tomás Joaquín Hernández Oliveira,D,,,ESPN roster,2025
+5501,Montevideo Wanderers,164162,Gonzalo Freitas,M,1991-10-02T07:00Z,,ESPN roster,2025
+5501,Montevideo Wanderers,217555,Nicolás Queiroz,M,1996-05-07T07:00Z,,ESPN roster,2025
+5501,Montevideo Wanderers,307761,Santiago Guzmán,M,2004-03-08T08:00Z,,ESPN roster,2025
+5501,Montevideo Wanderers,356338,José Alberti,M,1997-03-29T08:00Z,,ESPN roster,2025
+5501,Montevideo Wanderers,400994,Mateo Martínez,M,2006-05-27T07:00Z,,ESPN roster,2025
+5501,Montevideo Wanderers,422504,Lautaro Blengio,M,2009-08-14T07:00Z,,ESPN roster,2025
+5501,Montevideo Wanderers,254143,Facundo Labandeira,F,1996-03-03T08:00Z,,ESPN roster,2025
+5501,Montevideo Wanderers,379849,Jonás Luna,F,2005-05-10T07:00Z,,ESPN roster,2025
+5501,Montevideo Wanderers,381381,Luciano Cosentino,F,2001-05-18T07:00Z,,ESPN roster,2025
+5501,Montevideo Wanderers,3096084,Roque Ricca Gayol,F,,,ESPN roster,2025
+5501,Montevideo Wanderers,5326387,Joaquín Blanco Baladón,F,,,ESPN roster,2025
+19002,Montevideo City Torque,159030,Gastón Rodríguez,G,1994-02-12T08:00Z,,ESPN roster,2025
+19002,Montevideo City Torque,208073,Franco Torgnascioli,G,1990-08-24T07:00Z,,ESPN roster,2025
+19002,Montevideo City Torque,419675,Martín Almeida,G,2006-03-28T08:00Z,,ESPN roster,2025
+19002,Montevideo City Torque,419720,Mathías Aguiar,G,2006-07-22T07:00Z,,ESPN roster,2025
+19002,Montevideo City Torque,130585,Nicolás Pérez,D,2008-06-06T07:00Z,,ESPN roster,2025
+19002,Montevideo City Torque,135584,Gary Kagelmacher,D,1988-04-21T07:00Z,,ESPN roster,2025
+19002,Montevideo City Torque,140739,Jean López,D,2008-02-06T08:00Z,,ESPN roster,2025
+19002,Montevideo City Torque,225602,Kevin Silva,D,2003-04-16T07:00Z,,ESPN roster,2025
+19002,Montevideo City Torque,286067,Facundo Silvera,D,1997-01-20T08:00Z,,ESPN roster,2025
+19002,Montevideo City Torque,286479,Ezequiel Busquets,D,2000-10-24T07:00Z,,ESPN roster,2025
+19002,Montevideo City Torque,303577,Brian Gutiérrez,D,2007-01-21T08:00Z,,ESPN roster,2025
+19002,Montevideo City Torque,318145,Benjamín García,D,2007-02-04T08:00Z,,ESPN roster,2025
+19002,Montevideo City Torque,335308,Eduardo Agüero,D,2004-02-14T08:00Z,,ESPN roster,2025
+19002,Montevideo City Torque,419682,Lautaro Silveira,D,2008-10-22T07:00Z,,ESPN roster,2025
+19002,Montevideo City Torque,419721,Valentino Würth,D,2007-05-22T07:00Z,,ESPN roster,2025
+19002,Montevideo City Torque,419724,Nahuel Leivas,D,2006-06-29T07:00Z,,ESPN roster,2025
+19002,Montevideo City Torque,173570,Gonzalo Montes,M,1994-12-22T08:00Z,,ESPN roster,2025
+19002,Montevideo City Torque,195006,Franco Pizzichillo,M,1996-01-03T08:00Z,,ESPN roster,2025
+19002,Montevideo City Torque,250443,Juan Quintana,M,2000-01-04T08:00Z,,ESPN roster,2025
+19002,Montevideo City Torque,270825,Pablo Siles,M,1997-07-15T07:00Z,,ESPN roster,2025
+19002,Montevideo City Torque,378752,Diogo Guzmán,M,2005-11-29T08:00Z,,ESPN roster,2025
+19002,Montevideo City Torque,400361,Santiago Zampieri,M,2007-04-10T07:00Z,,ESPN roster,2025
+19002,Montevideo City Torque,419677,José Tarán,M,2005-09-24T07:00Z,,ESPN roster,2025
+19002,Montevideo City Torque,419678,Lucas Duré,M,2005-10-21T07:00Z,,ESPN roster,2025
+19002,Montevideo City Torque,419698,Facundo Rodríguez,M,2010-01-12T08:00Z,,ESPN roster,2025
+19002,Montevideo City Torque,419699,Ignacio Melián,M,2009-01-12T08:00Z,,ESPN roster,2025
+19002,Montevideo City Torque,419722,Sebastián Cáceres,M,2000-01-15T08:00Z,,ESPN roster,2025
+19002,Montevideo City Torque,419723,Alexander Silvera,M,2008-05-22T07:00Z,,ESPN roster,2025
+19002,Montevideo City Torque,3129789,Tomás Shaw Cafaro,M,,,ESPN roster,2025
+19002,Montevideo City Torque,155032,Alexander Da Silva,F,2005-04-09T07:00Z,,ESPN roster,2025
+19002,Montevideo City Torque,205593,Facundo Martínez,F,2008-02-04T08:00Z,,ESPN roster,2025
+19002,Montevideo City Torque,309438,Esteban Obregon,F,2001-10-24T07:00Z,,ESPN roster,2025
+19002,Montevideo City Torque,317955,Salomón Rodríguez,F,2000-02-16T08:00Z,,ESPN roster,2025
+19002,Montevideo City Torque,419676,Luka Andrade,F,2007-01-03T08:00Z,,ESPN roster,2025
+19002,Montevideo City Torque,419683,Ignacio Molina,F,2007-12-06T08:00Z,,ESPN roster,2025
+19002,Montevideo City Torque,419684,Ramiro Lecchini,F,2007-07-24T07:00Z,,ESPN roster,2025
+19002,Montevideo City Torque,419696,Alessio Cartagena,F,2010-07-31T07:00Z,,ESPN roster,2025
+19002,Montevideo City Torque,419697,Yonatan Muñoz,F,2006-07-30T07:00Z,,ESPN roster,2025
 4817,Danubio,178782,Mauro Goicoechea,G,1988-03-27T08:00Z,,ESPN roster,2025
 4817,Danubio,360000,Kevin Martínez,G,2005-11-27T08:00Z,,ESPN roster,2025
 4817,Danubio,193886,Emiliano Velázquez,D,1994-04-30T07:00Z,,ESPN roster,2025
@@ -82,6 +162,32 @@
 4817,Danubio,381357,Diego Piriz,F,2006-02-22T08:00Z,,ESPN roster,2025
 4817,Danubio,3098447,Enzo Cabrera Mauri,F,,,ESPN roster,2025
 4817,Danubio,3098450,Benjamín Azambuja Vargas,F,,,ESPN roster,2025
+1007,Defensor Sporting,5152,Kevin Dawson,G,1992-02-08T08:00Z,,ESPN roster,2025
+1007,Defensor Sporting,245841,Lucas Machado,G,1998-04-10T07:00Z,,ESPN roster,2025
+1007,Defensor Sporting,380125,Bruno Simone,G,2004-06-27T07:00Z,,ESPN roster,2025
+1007,Defensor Sporting,419680,Fabián Cristaldo,G,2008-02-15T08:00Z,,ESPN roster,2025
+1007,Defensor Sporting,266040,Edgar Elizalde,D,2000-02-27T08:00Z,,ESPN roster,2025
+1007,Defensor Sporting,380135,Geanfranco Rodríguez,D,2006-08-03T07:00Z,,ESPN roster,2025
+1007,Defensor Sporting,381350,Axel Frugone,D,2005-04-01T08:00Z,,ESPN roster,2025
+1007,Defensor Sporting,419390,Francisco Sorondo,D,2008-08-14T07:00Z,,ESPN roster,2025
+1007,Defensor Sporting,419392,Mateo Caballero,D,2007-08-26T07:00Z,,ESPN roster,2025
+1007,Defensor Sporting,224156,Martin Rabuñal,M,1994-04-22T07:00Z,,ESPN roster,2025
+1007,Defensor Sporting,271238,Lucas de los Santos,M,2001-07-26T07:00Z,,ESPN roster,2025
+1007,Defensor Sporting,277267,Diego Abella,M,2007-08-21T07:00Z,,ESPN roster,2025
+1007,Defensor Sporting,309451,Tomás Pozzo,M,2000-09-27T07:00Z,,ESPN roster,2025
+1007,Defensor Sporting,359928,Lucas Agazzi,M,2005-05-02T07:00Z,,ESPN roster,2025
+1007,Defensor Sporting,359929,Erico Cuello,M,2005-05-25T07:00Z,,ESPN roster,2025
+1007,Defensor Sporting,380128,Nicolás Wunsch,M,2003-06-14T07:00Z,,ESPN roster,2025
+1007,Defensor Sporting,380130,Xavier Biscayzacú,M,2005-03-28T08:00Z,,ESPN roster,2025
+1007,Defensor Sporting,419679,Bruno Pereira,M,,,ESPN roster,2025
+1007,Defensor Sporting,3143674,Lorenzo Cafaro Fodéré,M,,,ESPN roster,2025
+1007,Defensor Sporting,144645,Brian Montenegro,F,1993-06-10T07:00Z,,ESPN roster,2025
+1007,Defensor Sporting,399500,Alan Torterolo,F,2008-01-03T08:00Z,,ESPN roster,2025
+1007,Defensor Sporting,399501,Lautaro Navarro,F,2008-02-10T08:00Z,,ESPN roster,2025
+1007,Defensor Sporting,419689,Juan Díaz,F,2006-01-10T08:00Z,,ESPN roster,2025
+1007,Defensor Sporting,419692,Nicolás Scotti,F,2009-11-26T08:00Z,,ESPN roster,2025
+1007,Defensor Sporting,3094808,Emiliano Alonso Segura,F,,,ESPN roster,2025
+1007,Defensor Sporting,3099304,Álex Emanuel Perdomo Nebu,F,,,ESPN roster,2025
 2689,Fénix ,302198,Francisco Casanova,G,1997-03-04T08:00Z,,ESPN roster,2025
 2689,Fénix ,302202,Agustín Requena,G,1998-12-09T08:00Z,,ESPN roster,2025
 2689,Fénix ,317373,Aaron Soria,G,1999-01-06T08:00Z,,ESPN roster,2025
@@ -181,3 +287,29 @@
 5496,Rampla Juniors,270830,Damián Cabrera,F,1998-11-23T08:00Z,,ESPN roster,2025
 5496,Rampla Juniors,270840,Dylan Garat,F,2002-02-10T08:00Z,,ESPN roster,2025
 5496,Rampla Juniors,393552,Brahian Ferreira,F,2002-07-04T07:00Z,,ESPN roster,2025
+8416,Juventud,113213,Sebastián Sosa,G,1986-08-19T07:00Z,,ESPN roster,2025
+8416,Juventud,302629,Fabrizio Correa,G,2001-01-18T08:00Z,,ESPN roster,2025
+8416,Juventud,418574,Nicolás Ruotola,G,2004-10-28T07:00Z,,ESPN roster,2025
+8416,Juventud,418576,Manuel Idiarte,G,2005-12-05T08:00Z,,ESPN roster,2025
+8416,Juventud,314827,Kevin Rolon,D,2001-03-02T08:00Z,,ESPN roster,2025
+8416,Juventud,318107,Franco Risso,D,2003-05-15T07:00Z,,ESPN roster,2025
+8416,Juventud,381377,Renzo Rabino,D,1997-12-19T08:00Z,,ESPN roster,2025
+8416,Juventud,418569,Angel Morosini,D,2004-02-18T08:00Z,,ESPN roster,2025
+8416,Juventud,418572,Ignacio Mujica,D,2006-06-07T07:00Z,,ESPN roster,2025
+8416,Juventud,418575,Diego Simoes,D,2005-10-08T07:00Z,,ESPN roster,2025
+8416,Juventud,421670,Valentin Barrios Figueredo,D,2007-06-15T07:00Z,,ESPN roster,2025
+8416,Juventud,3097585,Lucas Agustín Pérez Álvarez,D,,,ESPN roster,2025
+8416,Juventud,3097586,Mauricio Rodríguez Luján,D,,,ESPN roster,2025
+8416,Juventud,183507,Gastón Pereiro,M,1995-06-11T07:00Z,,ESPN roster,2025
+8416,Juventud,187337,Emanuel Cecchini,M,1996-12-24T08:00Z,,ESPN roster,2025
+8416,Juventud,318286,Ramiro Peralta,M,2003-04-22T07:00Z,,ESPN roster,2025
+8416,Juventud,322681,Rodrigo Chagas,M,2003-08-20T07:00Z,,ESPN roster,2025
+8416,Juventud,407280,Mirko Díaz,M,2006-07-11T07:00Z,,ESPN roster,2025
+8416,Juventud,418571,Pablo Lago,M,2006-11-16T08:00Z,,ESPN roster,2025
+8416,Juventud,418573,Gonzalo Gómez,M,2004-12-13T08:00Z,,ESPN roster,2025
+8416,Juventud,309505,Alejo Cruz Techera,F,2000-09-01T07:00Z,,ESPN roster,2025
+8416,Juventud,316152,Agustín Rodríguez,F,1998-02-10T08:00Z,,ESPN roster,2025
+8416,Juventud,381352,Bruno Arady,F,2007-07-01T07:00Z,,ESPN roster,2025
+8416,Juventud,381389,Agustín Alaniz,F,2002-05-16T07:00Z,,ESPN roster,2025
+8416,Juventud,398456,Fernando Mimbacas,F,2002-03-26T08:00Z,,ESPN roster,2025
+8416,Juventud,407830,Bruno Larregui,F,2001-03-07T08:00Z,,ESPN roster,2025

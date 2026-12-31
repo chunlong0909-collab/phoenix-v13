@@ -1,10 +1,10 @@
 {
   "league_id": "eliteserien",
   "name_zh": "挪超",
-  "updated_at": "2026-12-30T01:12:33.648308+00:00",
+  "updated_at": "2026-12-31T00:56:30.689786+00:00",
   "fixtures": 720,
   "teams": 20,
-  "players": 119,
+  "players": 149,
   "corner_fixtures": 0,
   "sources": [
     "ESPN scoreboard"

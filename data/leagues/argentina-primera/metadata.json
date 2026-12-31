@@ -1,10 +1,10 @@
 {
   "league_id": "argentina-primera",
   "name_zh": "阿甲",
-  "updated_at": "2026-12-30T01:13:05.003675+00:00",
+  "updated_at": "2026-12-31T00:57:00.840587+00:00",
   "fixtures": 1266,
   "teams": 32,
-  "players": 1115,
+  "players": 1116,
   "corner_fixtures": 0,
   "sources": [
     "ESPN scoreboard"
