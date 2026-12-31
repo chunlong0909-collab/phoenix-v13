@@ -2,7 +2,7 @@
   "英超": {
     "target_teams": 20,
     "competition_code": "PL",
-    "updated_at": "2026-12-30T19:59:10.047352+00:00",
+    "updated_at": "2026-12-31T07:12:27.247550+00:00",
     "teams": [
       {
         "team_id": "1044",
@@ -1659,7 +1659,7 @@
             "player_id": "285128",
             "name": "Max Dowman",
             "pos": "Offence",
-            "age": 16,
+            "age": 17,
             "goals": null,
             "assists": null,
             "apps": null,
@@ -7355,7 +7355,7 @@
             "player_id": "146154",
             "name": "Calvin Bassey",
             "pos": "Defence",
-            "age": 26,
+            "age": 27,
             "goals": null,
             "assists": null,
             "apps": null,
