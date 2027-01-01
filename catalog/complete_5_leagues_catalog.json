@@ -2,7 +2,7 @@
   "英超": {
     "target_teams": 20,
     "competition_code": "PL",
-    "updated_at": "2026-12-31T07:12:27.247550+00:00",
+    "updated_at": "2027-01-01T07:36:25.186026+00:00",
     "teams": [
       {
         "team_id": "1044",
@@ -3155,7 +3155,7 @@
             "player_id": "101111",
             "name": "Aaron Hickey",
             "pos": "Defence",
-            "age": 24,
+            "age": 25,
             "goals": null,
             "assists": null,
             "apps": null,
@@ -3255,7 +3255,7 @@
             "player_id": "10194",
             "name": "Mathias Jensen",
             "pos": "Midfield",
-            "age": 30,
+            "age": 31,
             "goals": null,
             "assists": null,
             "apps": null,
@@ -13321,7 +13321,7 @@
             "player_id": "11414",
             "name": "Jarrod Bowen",
             "pos": "Offence",
-            "age": 30,
+            "age": 31,
             "goals": null,
             "assists": null,
             "apps": null,
@@ -77184,7 +77184,7 @@
   "J1聯賽": {
     "target_teams": 20,
     "competition_code": "J1",
-    "updated_at": "2026-12-31T10:56:37.327357+00:00",
+    "updated_at": "2027-01-01T11:08:24.375785+00:00",
     "teams": [
       {
         "team_id": "albirex-niigata",
