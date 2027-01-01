@@ -1,10 +1,10 @@
 {
   "league_id": "danish-superliga",
   "name_zh": "丹超",
-  "updated_at": "2026-12-31T00:55:57.912522+00:00",
+  "updated_at": "2027-01-01T01:12:05.411576+00:00",
   "fixtures": 585,
   "teams": 16,
-  "players": 459,
+  "players": 458,
   "corner_fixtures": 0,
   "sources": [
     "ESPN scoreboard"

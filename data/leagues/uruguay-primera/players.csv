@@ -1,4 +1,32 @@
 ﻿team_id,team_name,player_id,player_name,position,date_born,nationality,source,season
+2683,Peñarol,172956,Washington Aguerre,G,1993-04-23T07:00Z,,ESPN roster,2025
+2683,Peñarol,215994,Sebastian Britos Rodriguez,G,1988-01-02T08:00Z,,ESPN roster,2025
+2683,Peñarol,383124,Luis Díaz,G,2006-05-28T07:00Z,,ESPN roster,2025
+2683,Peñarol,138341,Germán Pezzella,D,1991-06-27T07:00Z,,ESPN roster,2025
+2683,Peñarol,154373,Maximiliano Olivera,D,1992-03-05T08:00Z,,ESPN roster,2025
+2683,Peñarol,338901,Nahuel Herrera,D,2004-12-01T08:00Z,,ESPN roster,2025
+2683,Peñarol,381391,Thiago Espinosa,D,2004-11-09T08:00Z,,ESPN roster,2025
+2683,Peñarol,383119,Ignacio Alegre,D,2006-06-07T07:00Z,,ESPN roster,2025
+2683,Peñarol,402484,Facundo Álvez,D,2007-04-28T07:00Z,,ESPN roster,2025
+2683,Peñarol,207238,Eric Remedi,M,1995-06-04T07:00Z,,ESPN roster,2025
+2683,Peñarol,241211,Leonardo Fernández,M,1998-11-08T08:00Z,,ESPN roster,2025
+2683,Peñarol,241215,Roberto Fernández,M,1998-03-02T08:00Z,,ESPN roster,2025
+2683,Peñarol,284858,Jesús Trindade,M,1993-07-10T07:00Z,,ESPN roster,2025
+2683,Peñarol,288186,Franco González,M,2004-06-22T07:00Z,,ESPN roster,2025
+2683,Peñarol,356347,Eduardo Darias,M,1998-02-28T08:00Z,,ESPN roster,2025
+2683,Peñarol,359897,Leandro Umpiérrez,M,2004-03-20T08:00Z,,ESPN roster,2025
+2683,Peñarol,359898,Tomás Olase,M,2004-02-17T08:00Z,,ESPN roster,2025
+2683,Peñarol,383120,Stiven Mülhethaler,M,2006-01-30T08:00Z,,ESPN roster,2025
+2683,Peñarol,383129,Germán Barbas,M,2007-09-17T07:00Z,,ESPN roster,2025
+2683,Peñarol,402483,Julio Daguer,M,2008-02-22T08:00Z,,ESPN roster,2025
+2683,Peñarol,129395,Jonathan Rodríguez,F,1993-07-06T07:00Z,,ESPN roster,2025
+2683,Peñarol,131430,Abel Hernández,F,1990-08-08T07:00Z,,ESPN roster,2025
+2683,Peñarol,287029,Douglas Arezo,F,2002-11-21T08:00Z,,ESPN roster,2025
+2683,Peñarol,287036,Facundo Batista,F,1999-01-16T08:00Z,,ESPN roster,2025
+2683,Peñarol,382777,Luciano González,F,2006-01-01T08:00Z,,ESPN roster,2025
+2683,Peñarol,402490,Brandon Álvarez,F,2007-10-14T07:00Z,,ESPN roster,2025
+2683,Peñarol,412315,Cristian Jaime,F,2006-07-14T07:00Z,,ESPN roster,2025
+2683,Peñarol,418278,Gonzalo Gelini,F,2006-12-15T08:00Z,,ESPN roster,2025
 5490,Cerro,102015,Yonatan Irrazabal,G,1988-02-12T08:00Z,,ESPN roster,2025
 5490,Cerro,164160,Darío Denis,G,1991-12-16T08:00Z,,ESPN roster,2025
 5490,Cerro,380669,Diego Capdevila,G,2003-01-19T08:00Z,,ESPN roster,2025
@@ -40,7 +68,7 @@
 9902,Cerro Largo,3098477,Axel Michele Pandiani Quaglia,M,,,ESPN roster,2025
 9902,Cerro Largo,3111343,Ezequiel Cabral Palacio,M,,,ESPN roster,2025
 9902,Cerro Largo,3138992,Martín Ezequiel Rivadavia,M,,,ESPN roster,2025
-9902,Cerro Largo,174830,Gustavo Viera,M,1995-08-28T07:00Z,,ESPN roster,2025
+9902,Cerro Largo,174830,Gustavo Viera,F,2000-10-21T07:00Z,,ESPN roster,2025
 9902,Cerro Largo,211301,Brian Lozano,F,1994-02-23T08:00Z,,ESPN roster,2025
 9902,Cerro Largo,266490,Borys Barone,F,1994-05-31T07:00Z,,ESPN roster,2025
 9902,Cerro Largo,336900,Bruno Hernández,F,2004-09-17T07:00Z,,ESPN roster,2025
@@ -81,7 +109,6 @@
 5501,Montevideo Wanderers,383122,Santiago Benítez,D,2003-08-12T07:00Z,,ESPN roster,2025
 5501,Montevideo Wanderers,400989,Guillermo Borthagaray,D,2005-07-31T07:00Z,,ESPN roster,2025
 5501,Montevideo Wanderers,3134989,Tomás Joaquín Hernández Oliveira,D,,,ESPN roster,2025
-5501,Montevideo Wanderers,164162,Gonzalo Freitas,M,1991-10-02T07:00Z,,ESPN roster,2025
 5501,Montevideo Wanderers,217555,Nicolás Queiroz,M,1996-05-07T07:00Z,,ESPN roster,2025
 5501,Montevideo Wanderers,307761,Santiago Guzmán,M,2004-03-08T08:00Z,,ESPN roster,2025
 5501,Montevideo Wanderers,356338,José Alberti,M,1997-03-29T08:00Z,,ESPN roster,2025
@@ -122,7 +149,7 @@
 19002,Montevideo City Torque,419723,Alexander Silvera,M,2008-05-22T07:00Z,,ESPN roster,2025
 19002,Montevideo City Torque,3129789,Tomás Shaw Cafaro,M,,,ESPN roster,2025
 19002,Montevideo City Torque,155032,Alexander Da Silva,F,2005-04-09T07:00Z,,ESPN roster,2025
-19002,Montevideo City Torque,205593,Facundo Martínez,F,2008-02-04T08:00Z,,ESPN roster,2025
+19002,Montevideo City Torque,205593,Facundo Martinez,M,1985-04-02T08:00Z,,ESPN roster,2025
 19002,Montevideo City Torque,309438,Esteban Obregon,F,2001-10-24T07:00Z,,ESPN roster,2025
 19002,Montevideo City Torque,317955,Salomón Rodríguez,F,2000-02-16T08:00Z,,ESPN roster,2025
 19002,Montevideo City Torque,419676,Luka Andrade,F,2007-01-03T08:00Z,,ESPN roster,2025
@@ -134,7 +161,7 @@
 4817,Danubio,360000,Kevin Martínez,G,2005-11-27T08:00Z,,ESPN roster,2025
 4817,Danubio,193886,Emiliano Velázquez,D,1994-04-30T07:00Z,,ESPN roster,2025
 4817,Danubio,270835,Mauro Brasil,D,1999-04-27T07:00Z,,ESPN roster,2025
-4817,Danubio,271473,Santiago Sosa,M,1999-05-03T07:00Z,,ESPN roster,2025
+4817,Danubio,271473,Santiago Sosa,M,2005-01-30T08:00Z,,ESPN roster,2025
 4817,Danubio,309239,Tomás Cavanagh,D,2001-01-05T08:00Z,,ESPN roster,2025
 4817,Danubio,401114,Gonzalo Rodríguez,D,2005-01-22T08:00Z,,ESPN roster,2025
 4817,Danubio,401117,Facundo Balatti,D,2008-06-09T07:00Z,,ESPN roster,2025
@@ -162,6 +189,39 @@
 4817,Danubio,381357,Diego Piriz,F,2006-02-22T08:00Z,,ESPN roster,2025
 4817,Danubio,3098447,Enzo Cabrera Mauri,F,,,ESPN roster,2025
 4817,Danubio,3098450,Benjamín Azambuja Vargas,F,,,ESPN roster,2025
+5495,Plaza Colonia,107806,Kevin Morgan,G,2004-02-11T08:00Z,,ESPN roster,2025
+5495,Plaza Colonia,5338496,Said Méndez Bidegaray,G,,,ESPN roster,2025
+5495,Plaza Colonia,5338498,Núbel Joaquín Silva González,G,,,ESPN roster,2025
+5495,Plaza Colonia,241508,Facundo Kidd,D,1997-08-04T07:00Z,,ESPN roster,2025
+5495,Plaza Colonia,407276,Luciano Barros,D,2005-01-17T08:00Z,,ESPN roster,2025
+5495,Plaza Colonia,5338485,Miqueas Gabriel Redín Morales,D,,,ESPN roster,2025
+5495,Plaza Colonia,5338488,Diego Benjamín Ruiz Díaz Pereyra,D,,,ESPN roster,2025
+5495,Plaza Colonia,5338490,Juan Pablo Hernández Deleón,D,,,ESPN roster,2025
+5495,Plaza Colonia,5338492,Matías Exequiel Velázquez Maldonado,D,,,ESPN roster,2025
+5495,Plaza Colonia,5338495,Pablo Javier Adorno Martínez,D,,,ESPN roster,2025
+5495,Plaza Colonia,5338502,Cayetano Carro Crotti,D,,,ESPN roster,2025
+5495,Plaza Colonia,5338504,Haibrany Nick Ruíz Díaz Minervino,D,,,ESPN roster,2025
+5495,Plaza Colonia,5338507,Máximo Lorenzi Gómez,D,,,ESPN roster,2025
+5495,Plaza Colonia,5338510,Santiago Otegui Ferreira,D,,,ESPN roster,2025
+5495,Plaza Colonia,302157,Tomás Escalante,M,1999-07-02T07:00Z,,ESPN roster,2025
+5495,Plaza Colonia,5338486,Jacinto Andrada González,M,,,ESPN roster,2025
+5495,Plaza Colonia,5338487,Thiago Luciano Rodríguez González,M,,,ESPN roster,2025
+5495,Plaza Colonia,5338491,Bruno Aberastegui Alaniz,M,,,ESPN roster,2025
+5495,Plaza Colonia,5338494,Ezequias Emanuel Redín Morales,M,,,ESPN roster,2025
+5495,Plaza Colonia,5338497,Carlos Segundo Pachamé,M,,,ESPN roster,2025
+5495,Plaza Colonia,5338499,Lucas Mateo Cayafa Castrillón,M,,,ESPN roster,2025
+5495,Plaza Colonia,5338505,Diego Sebastián Villalba Martucci,M,,,ESPN roster,2025
+5495,Plaza Colonia,5338508,Lucas Daniel Morgan Spuntone,M,,,ESPN roster,2025
+5495,Plaza Colonia,5338509,Lucas Nicolás Carrizo Peombo,M,,,ESPN roster,2025
+5495,Plaza Colonia,5338512,Facundo Julián Píriz González,M,,,ESPN roster,2025
+5495,Plaza Colonia,5338514,Pablo Javier García Lafluf,M,,,ESPN roster,2025
+5495,Plaza Colonia,5338493,Ezequiel Ricca Fioritto,F,,,ESPN roster,2025
+5495,Plaza Colonia,5338500,Ignacio Agustín Pereira González,F,,,ESPN roster,2025
+5495,Plaza Colonia,5338501,Daniel Nicolás González Álvarez,F,,,ESPN roster,2025
+5495,Plaza Colonia,5338503,Joaquín García Porley,F,,,ESPN roster,2025
+5495,Plaza Colonia,5338506,Junior Joao Maleck Robles,F,,,ESPN roster,2025
+5495,Plaza Colonia,5338511,Fabricio Nahuel Bargas Álvarez,F,,,ESPN roster,2025
+5495,Plaza Colonia,5338513,Michael Steven López,F,,,ESPN roster,2025
 1007,Defensor Sporting,5152,Kevin Dawson,G,1992-02-08T08:00Z,,ESPN roster,2025
 1007,Defensor Sporting,245841,Lucas Machado,G,1998-04-10T07:00Z,,ESPN roster,2025
 1007,Defensor Sporting,380125,Bruno Simone,G,2004-06-27T07:00Z,,ESPN roster,2025
@@ -177,6 +237,7 @@
 1007,Defensor Sporting,309451,Tomás Pozzo,M,2000-09-27T07:00Z,,ESPN roster,2025
 1007,Defensor Sporting,359928,Lucas Agazzi,M,2005-05-02T07:00Z,,ESPN roster,2025
 1007,Defensor Sporting,359929,Erico Cuello,M,2005-05-25T07:00Z,,ESPN roster,2025
+1007,Defensor Sporting,380126,Germán Barrios,M,2004-01-26T08:00Z,,ESPN roster,2025
 1007,Defensor Sporting,380128,Nicolás Wunsch,M,2003-06-14T07:00Z,,ESPN roster,2025
 1007,Defensor Sporting,380130,Xavier Biscayzacú,M,2005-03-28T08:00Z,,ESPN roster,2025
 1007,Defensor Sporting,419679,Bruno Pereira,M,,,ESPN roster,2025
@@ -281,13 +342,12 @@
 5496,Rampla Juniors,338907,Tomás Adoryan,M,2001-09-22T07:00Z,,ESPN roster,2025
 5496,Rampla Juniors,393548,Gastón Gorrostorrazo,M,1998-05-22T07:00Z,,ESPN roster,2025
 5496,Rampla Juniors,77688,Julián Lalinde,F,1985-12-18T08:00Z,,ESPN roster,2025
-5496,Rampla Juniors,108090,Santiago González,F,1992-06-11T07:00Z,,ESPN roster,2025
+5496,Rampla Juniors,108090,Santiago González,F,1999-07-25T07:00Z,,ESPN roster,2025
 5496,Rampla Juniors,143406,Leonardo Melazzi,F,1991-02-04T08:00Z,,ESPN roster,2025
 5496,Rampla Juniors,224194,Delis Vargas,F,1994-08-25T07:00Z,,ESPN roster,2025
 5496,Rampla Juniors,270830,Damián Cabrera,F,1998-11-23T08:00Z,,ESPN roster,2025
 5496,Rampla Juniors,270840,Dylan Garat,F,2002-02-10T08:00Z,,ESPN roster,2025
 5496,Rampla Juniors,393552,Brahian Ferreira,F,2002-07-04T07:00Z,,ESPN roster,2025
-8416,Juventud,113213,Sebastián Sosa,G,1986-08-19T07:00Z,,ESPN roster,2025
 8416,Juventud,302629,Fabrizio Correa,G,2001-01-18T08:00Z,,ESPN roster,2025
 8416,Juventud,418574,Nicolás Ruotola,G,2004-10-28T07:00Z,,ESPN roster,2025
 8416,Juventud,418576,Manuel Idiarte,G,2005-12-05T08:00Z,,ESPN roster,2025

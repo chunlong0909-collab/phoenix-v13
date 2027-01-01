@@ -1,10 +1,10 @@
 {
   "league_id": "expansion-mx",
   "name_zh": "墨甲",
-  "updated_at": "2026-12-31T00:56:50.409527+00:00",
+  "updated_at": "2027-01-01T01:12:43.789143+00:00",
   "fixtures": 778,
   "teams": 20,
-  "players": 454,
+  "players": 452,
   "corner_fixtures": 0,
   "sources": [
     "ESPN scoreboard"
