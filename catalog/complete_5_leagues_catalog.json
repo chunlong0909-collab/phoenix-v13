@@ -2,7 +2,7 @@
   "英超": {
     "target_teams": 20,
     "competition_code": "PL",
-    "updated_at": "2027-01-01T07:36:25.186026+00:00",
+    "updated_at": "2027-01-02T07:05:08.442226+00:00",
     "teams": [
       {
         "team_id": "1044",
@@ -77184,7 +77184,7 @@
   "J1聯賽": {
     "target_teams": 20,
     "competition_code": "J1",
-    "updated_at": "2027-01-01T11:08:24.375785+00:00",
+    "updated_at": "2027-01-02T10:26:23.855117+00:00",
     "teams": [
       {
         "team_id": "albirex-niigata",
